@@ -10,6 +10,31 @@
 ###############################################################################
 
 
+# CopperDragon Sparrow Framework IOCs
+# tlp:clear - Threat Level: High
+# 2026-11-26
+
+aistei.com
+amelicen.com
+artfingo.com
+astorialaza.com
+jamvybez.com
+microscoft.vip
+microsfot.vip
+microupdate.me
+seosnskorea.com
+windefender.net
+windowsdefender.it.com
+windowsupdates.us
+
+
+# Phishing Campaign IOCs 26/11/2026
+# tlp:amber - Threat Level: High
+# 2026-11-26
+
+l1nq.com/tl6yusb
+
+
 # MSSQL Malware Delivery Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-25
