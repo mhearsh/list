@@ -10,6 +10,38 @@
 ###############################################################################
 
 
+# SCKit ScreenConnect Worm
+# tlp:clear - Threat Level: High
+# 2026-11-30
+
+cdn007-digitaldownloads.com
+sc.payproofkit.com
+soxnewwork.homedns.org
+
+
+# HavoX and Phantom53 Credential Theft IOCs
+# tlp:clear - Threat Level: High
+# 2026-11-30
+
+sync-node-serv.com
+
+
+# Phishing Campaign IOC's 30/11/26
+# tlp:amber - Threat Level: High
+# 2026-11-30
+
+https://secure-web.cisco.com/1TciCJihDWK9Yh9bgGVIxvlwfo62xFOJCxrw9PUfb-88dq6SeKU0PjnoVXIUXgBU-nqdub5fN9CPTo_tjduqc9chPHTQEzkaN_m2zHOTcnPBPRqlSArNmV8Qlh2QHd1clBCe4YdsWUPqivOyFCI7kLN_EcnCBBfsb0YW3vlzMDpb1GB_VY-MzuvBiIZHWJCDRXKqlAKZ9wEALLarNKmSiN2CFHqD56fSTanBVLMhbbKGEJ3PyNN_J9EGeEClNFUwi3FwIPuXFW59xVCYZLuXBVI6JnxbHCcOFeYHICMpNPkTXummaebqlmc5g8VfhvS7Z/https%3A%2F%2Ftrackingservice.monday.com%2Ftracker%2Flink%3Ftoken%3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcmlnaW5hbFVybCI6Imh0dHBzOi8vc3RvcmFnZS5wcm9jb3JlLmNvbS9hcGkvdjUvZmlsZXMvdXMtZWFzdC0xL3Byby1jb3JlLmNvbS83MDI5LWMvMDMzMTA1My1wLzAxTTg5S0RKRTNaUjlRWDFQR1QwWDE4UTAzP2NvbXBhbnlJZD05MjA3JnByb2plY3RJZD0zNTAxMzMwJnNpZz05Zjk0NDBmMzk3NTk3ZTBmMDFhZTVmMjZiMzJhYjYwMTBkZGRjMmIyMGMzYmZhNjY5NzMzNjRmYTc1ZDg4N2QxIiwiZW1haWxJZCI6ImQ5MmIzNWU3LTM3MTEtNDkxOS1hMDgzLWI4MjU0MDMzNTA3MyIsImlhdCI6MTc5NTYxOTcwN30.RXYPbKQYEom9Bjwu2AwIZSB6uH9NkTzWpnk_-WOGkvA%26r%3Duse1
+https://storage.procore.com/api/v5/files/us-east-1/pro-core.com/7029-c/0331053-p/01M89KDJE3ZR9QX1PGT0X18Q03?companyId=9207&projectId=3501330&sig=9f9440f397597e0f01ae5f26b32ab6010dddc2b20c3bfa66973364fa75d887d1
+
+
+# Phishing Campaign IOCs #2
+# tlp:amber - Threat Level: High
+# 2026-11-30
+
+https://cpasharefiles.com/share/kLsxPbmb_Zg
+https://globalsystemsa.com.ar/office_wp/index.php
+
+
 # CopperDragon Sparrow Framework IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-26

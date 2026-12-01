@@ -10,6 +10,34 @@
 ###############################################################################
 
 
+# SCKit ScreenConnect Worm
+# tlp:clear - Threat Level: High
+# 2026-11-30
+
+00686a13536f8692f93238593c314175
+102dcc80545f3ac71b2abbb9df5545c0
+1e721256e23f466786bb93d8d23e58f5
+26c937de21e099cee9ccd605a6aee31c
+2d8620fa583e0be54ac9575403ca8bbc
+69306e560a9906f34cb07e3e30dc6650
+77d2b8bc8e0a1eeba8ccd5762b2623e1
+800db15cb4872f6923ab0bcf6a3672c2
+8b8cf2019700e98f933f84496f90f8d0
+8c5a1e3c22f5caf310aeb754c4bf782a
+b3f45c2c0c91306f4ba9087d43a4d425
+c4afad35df1cdc92a47e78c6f969e9d1
+cf56d55df3679dfb6b4b818625bf9133
+cf993e6ac1ea3a12b9a0df00e29dd068
+d8c80be8075d0d2bf0c3e253acb3b841
+
+
+# Phishing Campaign IOCs #2
+# tlp:amber - Threat Level: High
+# 2026-11-30
+
+fb022bf85d46fd3f28e9989ad4668b42
+
+
 # CopperDragon Sparrow Framework IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-26

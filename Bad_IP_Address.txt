@@ -10,6 +10,13 @@
 ###############################################################################
 
 
+# HavoX and Phantom53 Credential Theft IOCs
+# tlp:clear - Threat Level: High
+# 2026-11-30
+
+145.63.138.67
+
+
 # MOONOAK and OAKBELL Malware
 # tlp:amber - Threat Level: High
 # 2026-11-24
