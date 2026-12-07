@@ -10,6 +10,94 @@
 ###############################################################################
 
 
+# Com Affiliate Vishing Campaign
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+add-mfa.com
+apply-passkey.com
+auth-sso.com
+authenroll.com
+configkeys.com
+configurekey.com
+configuresso.com
+editmysso.com
+enableoskey.com
+enrollmfa.com
+enrollmfamethods.com
+enrollssopasskey.com
+fastpasskeys.com
+hostsso.com
+installpasskey.com
+installsso.com
+itkeyenroll.com
+itkeyportal.com
+itkeyupdate.com
+keyconfiguration.com
+keyenrollos.com
+keyosregister.com
+login-options.com
+mfa-options.com
+mfa-passkey.com
+mfa-registry.com
+mfaoptions.com
+mfapasskeysetup.com
+mfaregister.com
+mfasettings.com
+my-passkey.com
+my-passkeys.com
+myaccountapps.com
+myaccountoptions.com
+myapps2fa.com
+mypasskeyapp.com
+myssoapps.com
+myssoauth.com
+myssosettings.com
+new-passkey.com
+nowsso.com
+onboardpasskey.com
+oskeysetup.com
+oursso.com
+passkey-mfa.com
+passkeyconnect.com
+register-mfa.com
+register-passkeys.com
+registermymfa.com
+registersso.com
+settingsportal.com
+signinoptions.com
+ssokeyportal.com
+ssosettings.com
+startmypasskey.com
+
+
+# Fake GTA 6 Malware Through Clickfix campaign
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+gta6cloud.nexus
+https://nimbuskeep.com
+https://velmontriq.net
+nimbuskeep.com
+velmontriq.net
+
+
+# Phishing Campaign 02/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-02
+
+http://912.db6.mytemp.website/mouor12
+https://912.db6.mytemp.website/mouor12
+
+
+# MCH & Caishen Supply Chain Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+0q0nf736x5lcbf3.icu
+jndft28.xyz
+
+
 # Phishing Campaign 06/12/2026
 # tlp:amber - Threat Level: High
 # 2026-12-06

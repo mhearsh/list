@@ -10,6 +10,37 @@
 ###############################################################################
 
 
+# Com Affiliate Vishing Campaign
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+15e343423947257e79357af8e455c63047ac84a0
+9dac56b16dbcfe5a99f6016424b1aa8fd889711e
+
+
+# Fake GTA 6 Malware Through Clickfix campaign
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+2bad500c3438131643fdb0ceb6cd406d73d0978d
+c9d75b4211318a3b50ed0cc1eb16cd9cfd2d728e
+
+
+# Fake Ollama BYOVD & WinWyvern Rootkit IOCs
+# tlp:clear - Threat Level: Undefined
+# 2026-12-02
+
+521dbc6dffdf345579f35229a7771eddca6a4a4c
+bd93a0ed83871f39dd70d501229e75a6187bbf51
+
+
+# MCH & Caishen Supply Chain Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+a2fb4d3b0a718ff98a5367aeb01826218a405309
+
+
 # ShadowCloud Cloud Backdoors IOC's
 # tlp:clear - Threat Level: High
 # 2026-12-06
