@@ -10,6 +10,38 @@
 ###############################################################################
 
 
+# ShadowCloud Cloud Backdoors IOC's
+# tlp:clear - Threat Level: High
+# 2026-12-06
+
+14ec33ea808e697870d00c5e434c2952
+32151547d912488ac5242731057170a3
+3896d44bc6d517291c60ee3f70543a31
+552f0a9cc5fc3755721fa49be05e8035
+6a54f8008ee659b6923abf5dba2b2cc1
+74b025084026d8d9a64661bf995d835b
+8b78ef5609d942036e93721d75bd1f29
+b930fb3ab14fe45b378d5acfa6e0a763
+be739a7036dc8e2ee8608fba13c8c3a4
+e63ec733393e4e7e3424cbff918003a3
+e9d4081fac4a5111e6856f333d490439
+
+
+# North Korean Crypto Phishing Campaign IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-06
+
+1e5780a528a3aec2f4922bece1699b44
+21453f25c1f7c86affd910a2a56a6ff5
+33391661573b4c8507ec18cf415806bc
+544e11d068b102ae87002461cf1654b7
+68b5fb1720017b1bce5cf24bc4d68051
+6df1b14a052e68e7e4bb1320974dc20d
+86cec68bca05f239dc771f581c914f91
+a17e56d5e79b2db6205d1ed7bae1e6e5
+eb7e08c0ee993d22cd43d88dd16b76d4
+
+
 # ARTEX AI-Powered Offensive Framework IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-02

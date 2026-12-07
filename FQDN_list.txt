@@ -10,6 +10,60 @@
 ###############################################################################
 
 
+# Phishing Campaign 06/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-06
+
+nitzotz.impultienda.ar
+
+
+# ShadowCloud Cloud Backdoors IOC's
+# tlp:clear - Threat Level: High
+# 2026-12-06
+
+buildersemp.sharepoint.com
+cskautogo.sharepoint.com
+ekmt.tw
+https://github.com/AlexandaJazzmynwC
+https://github.com/Eclemensadolph1n
+https://github.com/FloraineSuvitC
+https://github.com/JeneLeo
+https://github.com/LatonyCharnleyaW
+https://github.com/StevenDFournier
+https://github.com/VenoraKlanimU
+https://github.com/aYulysseserinYtas
+https://github.com/bvgarciajocelynxccZ
+
+
+# Phishing Campaign Infrastructure 06/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-06
+
+ecres335.servconfig.com
+http://spoo.me/qfJBybp
+https://ded5153.inmotionhosting.com/~n795387/buyme121.html
+https://ecres335.servconfig.com/~n7950312/sabord/admina5
+
+
+# Phishing Campaign #3 06/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-06
+
+https://email.everbee.io/subscribe?shopName=Living4TodayBoutique&ref=yAu4_tGB
+https://unsaldi.com/spoticlients/
+verify-account.me
+
+
+# North Korean Crypto Phishing Campaign IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-06
+
+cleverstack-ext30341.vercel.app
+primevector-app924560.vercel.app
+smartcode-ext38142.vercel.app
+zenithflow-ext123456.vercel.app
+
+
 # AI-Assisted Stock Exchange Attack IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-02
