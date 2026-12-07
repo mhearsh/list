@@ -10,6 +10,14 @@
 ###############################################################################
 
 
+# Custom RATs Target Government IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-03
+
+27.254.164.209
+27.254.164.212
+
+
 # HavoX and Phantom53 Credential Theft IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-30

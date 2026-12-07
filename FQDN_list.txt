@@ -10,6 +10,43 @@
 ###############################################################################
 
 
+# AI-Assisted Stock Exchange Attack IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-02
+
+danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro
+
+
+# Custom RATs Target Government IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-03
+
+ads-edge.com
+cloudflacecdn.com
+investigationj6.com
+sacofficegov.com
+thailisting.net
+wkuyda.com
+yangon.it.com
+
+
+# Falcon C2 Browser Campaign
+# tlp:clear - Threat Level: High
+# 2026-12-03
+
+avbliud.com
+chrorne.com
+tarotfree101.top
+
+
+# AhsayCBS Exploitation Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-03
+
+creepexplosiondarknight.com
+pool-fr.supportxmr.com
+
+
 # SCKit ScreenConnect Worm
 # tlp:clear - Threat Level: High
 # 2026-11-30
