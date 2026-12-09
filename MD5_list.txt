@@ -10,6 +10,61 @@
 ###############################################################################
 
 
+# BlackNevas ESXi Ransomware IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+1796cd90bc62379b5fd5f0045f8c6569
+
+
+# ROMULUS ClickFix & Warden Stealer Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+12347e1a20fa55cf680fa82dbbc069b8
+2baf26533c43ed6b312ae7b6347b592a
+3a3293812ce10a6113c3471e24c75541
+9169ccb535e7ab991322042ea22a5a22
+9411124a377242f9ddac9fa71d38c938
+a491ceae51eb4fc89da5de9cd986c941
+a495a4f3791b0b131d298b2cde7eff65
+cc241a6317f3087d36f8d789d8cec172
+d22cd6524ca51577e6abfe39140c34c6
+e20c7528b5762cb197a35f25f08bc517
+
+
+# Microsoft 365 Device Code Phishing IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+9249b89fe4b3addec926a562ae68646f
+db975f7fbf76b6c925ae9cc5786b26ee
+
+
+# Retadup CoffeeLoader Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+2272dde17925d6179bea6fcf4d543d20
+449c9e8bc6eb308aa3c46c88959e1a4f
+58886d45a0c5e802a5d0a7545c36112d
+cca710c5455c1fe2732771afbac16a09
+dce55eec553f6af16ba6481eaacb8638
+
+
+# Turla Cereal IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+1eef91de9397a226ab73cc2a31d0c586
+23366a604979af7e5b9dc7cff1f032bd
+26cd50fbcbd5a8af3aca50d500d49d4c
+2d3e414aaa76558c3c333d2f55b3ddeb
+3c60fa2b72ef419257d63f4b08d295eb
+4c1ede587d422593de2e71d619da610f
+890b2e660669a5e384707c72c24d1bed
+
+
 # Com Affiliate Vishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-02

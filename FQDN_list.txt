@@ -10,6 +10,56 @@
 ###############################################################################
 
 
+# BlackNevas ESXi Ransomware IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+cloudvflare.com
+
+
+# ROMULUS ClickFix & Warden Stealer Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+benderoflight.com
+domae-trs.club
+feidaindy.com
+hflubfg.com
+nsgggg.com
+redjaxfire.com
+ruthaiv.com
+scridea.com
+totebagsforwork.com
+uoverlazyt.com
+yugernaut.com
+zgrongbo.com
+
+
+# Microsoft 365 Device Code Phishing IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+https://9l2v3vupv5.synerghylnksloads.cfd/l/CqCFCeikrUA
+https://base-hub-yw7q.p-xxorevv8.workers.dev/l/taaeR_gygko
+promtateusachorloadscorp.sbs
+synerghylnksloads.cfd
+
+
+# Retadup CoffeeLoader Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-08
+
+alphanoob.com
+internet-speed-check.com
+minernewage.com
+newblackage.com
+newminersage.com
+rad2016.publicvm.com
+radnewage.com
+radpal.publicvm.com
+roro2016.linkpc.net
+
+
 # Com Affiliate Vishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-02
