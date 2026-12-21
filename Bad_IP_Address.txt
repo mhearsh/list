@@ -10,6 +10,20 @@
 ###############################################################################
 
 
+# Additional NemesIIS (CVE-2026-142748) Exploitation IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+38.33.137.165
+
+
+# NemesIIS (CVE-2026-142748) Exploitation IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+132.243.175.158
+
+
 # Custom RATs Target Government IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-03

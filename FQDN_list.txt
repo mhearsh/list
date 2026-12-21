@@ -10,6 +10,80 @@
 ###############################################################################
 
 
+# Impersonation Phishing Campaign 16.12.26
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+https://misimi-govl.com/Forms
+misimi-govl.com
+
+
+# Phishing Campaign 13/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+botdn.vu
+bv.waveueao.com
+di.urenieao.com
+epet.digital
+lc.rereniea.com
+nolomaxo.info
+
+
+# Operation ShadowCloud IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-10
+
+ekmt.tw
+ms.twnic.top
+twnic.top
+
+
+# NemesIIS (CVE-2026-142748) IOC's
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+http://102.220.160.82/Nxploited.aspx
+http://102.220.160.82/Nxploited.php
+
+
+# NemesIIS (CVE-2026-142748) IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+http://134.255.225.217/0NU32HX00q/ldx2
+http://134.255.225.217:8082/get/9BA1ySBQj8/sb.bat
+http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
+http://134.255.225.217:8082/get/IQUdpHmpA/tesst.json
+http://134.255.225.217:8082/get/uicaNWXeUJ/netsrv.exe
+http://180.71.194.241:5999/s
+http://212.83.162.37/band.png
+http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
+https://134.255.225.217/0NU32HX00q/ldx2
+https://134.255.225.217:8082/
+https://raw.githubusercontent.com/ziqing2022/komari-agent/refs/heads/main/install.sh
+https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx
+
+
+# Additional NemesIIS (CVE-2026-142748) Exploitation IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+http://149.104.111.71/nw.exe
+http://149.104.111.71/x
+http://38.33.137.165:30858/Wmdrb
+
+
+# NemesIIS (CVE-2026-142748) Exploitation IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+http://132.243.175.158
+http://132.243.175.158:5004
+http://132.243.175.158:8008/FinalNimAgent.exe
+https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1
+
+
 # NemesIIS Exploitation Campaign IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-14

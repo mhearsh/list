@@ -10,6 +10,68 @@
 ###############################################################################
 
 
+# Trellix HX Exploitation Campaign IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+65d88dc12102b4af5831970d444a8737
+f31f5e2182613e6cb617f8759fd527fd
+
+
+# NemesIIS Attack IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+df9141f0fe320558c9df262b285fda4b
+
+
+# NemesIIS (CVE-2026-142748) IOC's
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+26d0853b3f1ad98f790427f3d80dbb44
+a0a469f51c5355a75717ce5b82edec65
+
+
+# Exploitation of NemesIIS (CVE-2026-142748) IOCs
+# tlp: all - Threat Level: High
+# 2026-12-10
+
+05136e59a90dcc36daa37ef67a88b3b7
+1fdb1dd742674d3939f636c3fc4b761f
+47a74789c833773bc7ce0e4401b011bc
+570a9b30cc857fc890f5d854c227a750
+7dd5c779ddf608d279a2c78e15e6ac5c
+8f935e64da9ef7cc23539b53b38e1c2e
+9aee05fe72fad40b21cecc4b584ddb98
+bbfb7cb8928f80f3bcd8b964df9ff731
+e95059c159ce49d679fd65f1cacd0029
+eb8421408ef22180eeef54e0d2d274bd
+fafaa84acf9c86cc6b4e3da9bec3d029
+
+
+# Additional NemesIIS (CVE-2026-142748) Exploitation IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+0620acc546e013a36137b20602ff2e66
+1b6e36c446e222d12021ba6574096049
+3324ac4a2f6f740ee8ef7c9d0872a09d
+3e380399777c66b5eb0e4e968c9fd6a1
+3eeecea7334e243d9bae1802cbecdbd4
+4959e112f5efe22c8368f8ba37bc20f9
+915a786d5f722115c85549c19cda11f4
+a153bb46d251ae5bc6dfb682e00249e9
+
+
+# NemesIIS (CVE-2026-142748) Exploitation IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-10
+
+4efbca5fedba20a33a3e1751df773f7f
+e8f09a65935f2cbfdfd416cd91d91771
+
+
 # Secret Blizzard Espionage Arsenal IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-14
