@@ -10,6 +10,36 @@
 ###############################################################################
 
 
+# Contracon Ransomware Affiliate Campaign
+# tlp:clear - Threat Level: High
+# 2026-12-20
+
+3e204b3ba21aebe319b83a7fb65dd2ee
+63f07bf9168ea1720a62d1253b7daa73
+861abcb5ccfc01ac7bd1e0293a4f3bd6
+9149151be8e2ecffed63178dbc027282
+c4be0cc8672605136994ddd7780a6427
+eb84e5b778a50d97c260f90193847410
+
+
+# Phishing Campaign 20/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-20
+
+6e06a84ed93ba2d697c6ea7f9ab14163
+dc54514dc12440a614192405bb449632
+
+
+# FileEncryptor20 (.sorry) Ransomware Campaign IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-20
+
+2c112fa0eb1163d2e7cec6965aff9539
+491059215bf354092f8655bc66b00ca3
+616655b9a3f6735e58eaa828ef63c94f
+8a88c48c77bedea8a887d9869d85ae7e
+
+
 # BlackNevas ESXi Ransomware IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08

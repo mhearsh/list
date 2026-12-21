@@ -10,6 +10,44 @@
 ###############################################################################
 
 
+# Contracon Ransomware Affiliate Campaign
+# tlp:clear - Threat Level: High
+# 2026-12-20
+
+14507130b07bba7199f96dc3da7aedfd230ec3bc3188378293cfb4c3314320c8
+470d681572ffde9b13e680d069be86bbba37120e4855e64efadc7aeb7cdf699d
+51589e0248f8362f2e5a99911ec6038e2551f6d5edc41b111a497258da6fffd0
+bb626ee6b8d82368f9e4cf08903d2b61d386303aa2ccf979140ce1c79268aac8
+caa02afea04053865a394aa270cb44fac77d4e054ae9d0dd85d01e73541e0f3a
+d99b72010c75b7cd1d90faee08c330d84364e9a846cc9f6232941cef4162c288
+
+
+# STRUVITE TURNTAG ICS Malware
+# tlp:clear - Threat Level: High
+# 2026-12-20
+
+185a1e95936d640b034a5ac66ad54fea1de4031b12aa16ebd42b331dc7cd3d1a
+4c0d67fdab92933c689ab94945bdf8d789aaded6ef280a153c5e103a342826d5
+
+
+# Phishing Campaign 20/12/2026
+# tlp:amber - Threat Level: High
+# 2026-12-20
+
+2682455895d48d9f556e96c8934bb1431ddb704ef71521ac78e45a95363b8b7e
+d8ca9a337713675f1dc5ac62574b61d90a48c69522c4bb7703a1bc656a64dd70
+
+
+# FileEncryptor20 (.sorry) Ransomware Campaign IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-20
+
+40ec045f8900de5d69ff4f3e8d13e033e5448707ea87269ef715d6633ea6da25
+651c19579d6448c72974c71e595fd5053e633a4fbd2cf03d8f6eb1814c51cc08
+79b3b8b1760bb33a4040d6c4c7d23937492cc8805c0ed0d65bd0e942ebfe633d
+fdf4a38906b7cfeed467f0701a2240da54c6d7a70cc4591b6379a30501123b1b
+
+
 # BlackNevas ESXi Ransomware IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08
