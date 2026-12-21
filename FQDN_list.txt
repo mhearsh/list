@@ -10,6 +10,21 @@
 ###############################################################################
 
 
+# NemesIIS Exploitation Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-14
+
+http://198.211.104.54/data.js
+
+
+# SoftwareOK Supply Chain Attack IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-14
+
+https://mail.c1a2.top/dl/7zr.exe
+https://mail.c1a2.top/dl/dsv2_py39_agent.7z
+
+
 # BlackNevas ESXi Ransomware IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08

@@ -10,6 +10,63 @@
 ###############################################################################
 
 
+# Secret Blizzard Espionage Arsenal IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-14
+
+30b3a2034989cc2919a43e05e1226bb2
+6946b3f99ad10f42fe5256ace8d325fd
+6fab47912fc212f5c205773ba1c3699d
+992bac3c46ce2a8c2d23e65de8c3e1bd
+bb3a70842223b1a2401d4f5686c293e4
+
+
+# NemesIIS Exploitation Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-14
+
+108da75de148145b8f056ec0827f1665
+28e1aa76f7122195b91e4d1225ef7dd8
+74f6233286a489b6f373e5a08c6431e3
+9cf572272cb82d1aa36a27ea35c0c480
+b60db48e15b3dccf8bdcb4fefcca5b4d
+bf6966f483a687b4f4e3e6fa11198a18
+
+
+# SoftwareOK Supply Chain Attack IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-14
+
+0b258b438496be1b621fed16a216750d
+116ce1fbde482dd2cc128908c296dd5a
+1d1cb47b131885eae07b43b2cdfe1b0a
+261fa7130936ec79ae44ea4df3cb9641
+2ca3c36860a0a7e1f75c798c2cdb7920
+476a5979287e90615c89059c9f579af9
+4c56e5b18fe9bfeec0bb217507270a73
+50e5621ceab66744ed8f3cae0bab8d8a
+5b5a6eb3e3c6e69db5f3b930825a3179
+7773b8aa69a11955087edff18955aebc
+7ab3ec0781e179a294d8af6faa60d133
+8d58b169e8326315ebf23552068a8857
+8db8128afd62a00a07bc376cbad594b2
+94f51cb733610a5b8917216c4eacc148
+9af3095fd4bdb67224382f1a1c5cc4ef
+a5517bd80c34fc321d9c4dc12809f72c
+abd472f9f7248d8095d127248728cf41
+ae3fb3a56b1cf69bc73b61e8b4f829e8
+ae44745919f4ef516581ebfaa97a0b4a
+b19056a9d1b10dca8c70f37da348f788
+b467475f31bafcdc59e62337ef1046d9
+b4db946db9f39bbfd2a4db747c9327f0
+b6c10c965ebd5866cb638ea031def981
+b7cd14ac0992e67d607e867056bffda5
+c3aeb6af97be0eebdadfa61ba2f24ba4
+c5c6d50c124eb7fb5d2c5e2430eac55c
+daf55fbc51f94d26c26d313e87f692d0
+de1dc183345b6cb4c051113bcb145a2a
+
+
 # Contracon Ransomware Affiliate Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-20
