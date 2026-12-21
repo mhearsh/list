@@ -10,6 +10,43 @@
 ###############################################################################
 
 
+# Event 42999: Phishing Impersonation Campaign 14.12.26 IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-14
+
+http://goqrdynamic.com/pelephone
+https://aegroup.com.ua/xml-sitemap/il/archive/Pelephone_Israsel/home/
+
+
+# Event 43012: CyberStrikeAI Linux Intrusion IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-16
+
+internet-money.xyz
+
+
+# Event 43013: Volant Manticore Espionage Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-16
+
+gatewaynet.site
+cnpcyprus.net
+cabelenet.com
+primtel-tel.com
+primetel-tel.com
+webmail-eac.com
+gapgroups.com
+medochomie.com
+aegeneair.com
+dpwords.com
+websitegate.net
+portal-gateway.net
+corenewsnetwork.com
+liveupdatenews.net
+https://files.catbox.moe/hnrhw9.zip
+https://www.dropbox.com/scl/fi/yr21f2wlppfbxf4tvb59k/.zip?rlkey=p2dxe0c4eeahon6sogbpq54db&st=nt5t3k3n&dl=1
+
+
 # Impersonation Phishing Campaign 16.12.26
 # tlp:amber - Threat Level: High
 # 2026-12-10

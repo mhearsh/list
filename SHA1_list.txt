@@ -10,6 +10,31 @@
 ###############################################################################
 
 
+# Event 42997: NemesIIS Exploitation Campaign IOCs
+# tlp:amber - Threat Level: High
+# 2026-12-14
+
+dc36ff4a08de1bbf1273adee563d82c6e17161d7
+e007edd4688c5f94a714fee036590a11684d6a3a
+30fd7021fca4ae17d47ea4ce65a6b548fcf2a355
+
+
+# Event 43013: Volant Manticore Espionage Campaign IOCs
+# tlp:clear - Threat Level: High
+# 2026-12-16
+
+fd4a6c8baf5d5b162fbebacc8ce85b9258204109
+6eac9879633aabc1b6483caa1b77947a8777c8c1
+92fe7b9faf8f3770d17617f6f1867d4cf0b87b79
+8c6cc8d7376676625c71f1eaea3010894971d23a
+d872e95e78e1b8cf518d9eccc6e40d562162ba86
+750f08137dc6690f358ba6f88f26fbe57a45d1fe
+80912fcef8fa4ecb4836bdca4385570a45e7a829
+451c1368bcbff298399b520fcfef0729b14244e3
+6d31577bb93504ad3e34abc00aac5fa6b0bf8200
+b1cf667684a6cb290733df2f500963b72c06d231
+
+
 # Trellix HX Exploitation Campaign IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
