@@ -10,6 +10,40 @@
 ###############################################################################
 
 
+# Event 43052: CoughingDown Backdoor Campaign
+# tlp:clear - Threat Level: High
+# 2026-12-23
+
+top.argshipgis.com
+top.glongtim.com
+seat.glongtim.com
+
+
+# Event 43053: ZINCCASK Infostealer Campaign
+# tlp:amber - Threat Level: High
+# 2026-12-23
+
+domalonder.rest
+adrianmonks.com
+
+
+# Event 43054: Phishing Campaign
+# tlp:amber - Threat Level: High
+# 2026-12-23
+
+adsasfdhhasasa.pro
+antitrojislel.com
+https://antitrojislel.com/app-download
+
+
+# Event 43055: Israel Police Impersonation
+# tlp:clear - Threat Level: High
+# 2026-12-23
+
+en-gov.us
+citation-polices.net
+
+
 # Event 43060: Fake AntiVirus
 # tlp:amber - Threat Level: High
 # 2026-12-24
