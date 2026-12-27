@@ -10,6 +10,55 @@
 ###############################################################################
 
 
+# Event 43060: Fake AntiVirus
+# tlp:amber - Threat Level: High
+# 2026-12-24
+
+ilsegovspaym.com
+rashut-mapps.com
+rashut-misim-apps.com
+mfa-booking.app
+mfa2-booking.app
+yad2.install-app-android.pro
+yad2.nisharli.app
+yad2-download-app.pro
+welcome-yad2.pro
+yad2-app-download.pro
+misim-app-load.pro
+newapp-booking.pro
+booking-mfaapp.pro
+2yad-download-app.pro
+appl-mushrit.pro
+misrut-aplc.pro
+il-app-download.pro
+apptrustpolice-download.pro
+
+
+# Event 43061: UNC4899 Targets Developers
+# tlp:amber - Threat Level: High
+# 2026-12-24
+
+gitlab.bitfit.io
+
+
+# Event 43063: Phishing Campaign IOC's 24/12/26
+# tlp:amber - Threat Level: High
+# 2026-12-24
+
+israel-file-production.up.railway.app
+megakore@gmail.com
+
+
+# Event 43064: Kimsuky AnyDesk Campaign IOC's
+# tlp:clear - Threat Level: High
+# 2026-12-24
+
+https://api.github.com/repos/bormanye/chseirfkks/
+https://api.github.com/repos/pcy55/asai/
+https://github.com/bormanye/chseirfkks/
+https://gitlab.com/kickball12/bahubali/
+
+
 # Event 42999: Phishing Impersonation Campaign 14.12.26 IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-14

@@ -10,6 +10,30 @@
 ###############################################################################
 
 
+# Event 43061: UNC4899 Targets Developers
+# tlp:amber - Threat Level: High
+# 2026-12-24
+
+80738c484a4a1f5651e7e7d64775de05
+b6654bb50e060946a2746b64206024d5
+a56456fa7794dff79f22feadd5048cad
+dbd213616de40d0ac6fd8a70cbc417ca
+
+
+# Event 43062: Emperador Ransomware Campaign IOC's
+# tlp:clear - Threat Level: High
+# 2026-12-24
+
+f26c3cd4209492b699131d29b76d941a
+
+
+# Event 43064: Kimsuky AnyDesk Campaign IOC's
+# tlp:clear - Threat Level: High
+# 2026-12-24
+
+eb80f7bddb699784baa9fbf2941eaf4a
+
+
 # Event 42997: NemesIIS Exploitation Campaign IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-14
