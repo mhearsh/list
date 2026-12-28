@@ -10,6 +10,34 @@
 ###############################################################################
 
 
+# Event 43075: UNC776 Campaign
+# tlp:amber - Threat Level: High
+# 2026-12-27
+
+lkjhgfdsa.dothome.co.kr
+medianews.dothome.co.kr
+nsudbg6uhw9ehsv.mygamesonline.org
+onlinefliphtml5.dothome.co.kr
+qetuopiyrw.onlinewebshop.net
+ukrineis.great-site.net
+
+
+# Event 43073: Israel Police Impersonation
+# tlp:amber - Threat Level: High
+# 2026-12-27
+
+israel-gov-production.up.railway.app
+https://israel-gov-production.up.railway.app/
+
+
+# Event 43069: Google Cloud Credentials Harvesting
+# tlp:amber - Threat Level: High
+# 2026-12-27
+
+gvyogl.com
+goglewd.com
+
+
 # Event 43052: CoughingDown Backdoor Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-23

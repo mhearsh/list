@@ -10,6 +10,38 @@
 ###############################################################################
 
 
+# Event 43075: UNC776 Campaign
+# tlp:amber - Threat Level: High
+# 2026-12-27
+
+0c33f7509f00eb602e29e413e2aa207b
+9d9d81c819cb8ee2e64d0c9fdad26a28
+c779e073c0df321f1571fa8dcfbdc721
+7a6ac3ac633e645a8052574f2940eafb
+82ba6fcf6986ad16d240f0a816597df0
+752fc0366ca31b4fc3ba9429d574a70d
+de3e374bb2ebb38b571b78adc9c55570
+dbb2cd027c2264c110ad739985b3b136
+1d2187c8212758941db1474495a996ee
+7c36d8cfbe502da8473dc6d76c868bd7
+6f64d6cd96418c6029c20378051f0228
+8bc5c9c97564901fd2e1eefd0fddcb63
+9e340be01dc0035f742a55e34b632186
+da862a59702ceaf03525d851bfb53a1a
+3fc7809e6e3f974cd0532ebca6021027
+bb82280cd1c2d94d5c04b41155cf2104
+724bba9f83d23fc408f596bc8379cc23
+
+
+# Event 43074: CJDoor Linux Backdoor
+# tlp:clear - Threat Level: High
+# 2026-12-27
+
+b55482f3508dc62d7ecb73cde52d2e81
+504f2d886b1b4ce4c2346d48d771d6f7
+8ba3249b99911a37f331460b95f3fc6f
+
+
 # Event 43051: Fake Edge Update Campaign
 # tlp:amber - Threat Level: High
 # 2026-12-23
