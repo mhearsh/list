@@ -10,6 +10,33 @@
 ###############################################################################
 
 
+# Event 43081: NemesIIS Ransomware IOCs
+# tlp:clear - Threat Level: High - 2026-12-28
+
+22ea1342756aac4665bf52e65c3910db
+6e7b9482dd323c270ed5a75531a69473
+a7a573f66aba4b32baf782feb67294e2
+3768cd052d428486a1fb4ecf9ee78f51
+774e3430d42f0c8c98d67c2e0cca1d5f
+1cb8727f1811052258c677db75eb765e
+9bb007b4648afc22442f324c68135dd0
+85153b18b7db96533c1319b18b0fa510
+775f0b1155720c6297a1ed8dd245d6b2
+863402b19a792ef42169aed9e1998ca2
+c583052268a3c99b1ca8bb1d84910ff4
+
+
+# Event 43082: Agentic NemesIIS Attack IOCs
+# tlp:amber - Threat Level: High - 2026-12-28
+
+1a5f70539ad6ebd2d02256f9ab804323
+58df8ea59fbca5c3208365a4a690d7a4
+e5836b36df128bd697cf2e175e3459b0
+ab574424a6bd8bfc9008d03b4134eb19
+3ac43f420d8e8e30a18e1b1a63091d84
+cac986c960bf690b0598d6dbb5e27f63
+
+
 # Event 43075: UNC776 Campaign
 # tlp:amber - Threat Level: High
 # 2026-12-27

@@ -10,6 +10,43 @@
 ###############################################################################
 
 
+# Event 43081: NemesIIS Ransomware IOCs
+# tlp:clear - Threat Level: High - 2026-12-28
+
+55b5183f6af0efa31d6b9fe45282b7ca91e69212
+ad727ce06827e10237b09c03148320c91f1299f3
+950eef5df0a74f8a47e9895a649e68a11098c5aa
+a9b309abd9a1a3811e2398e8f97c03825b7d6ba7
+e4dc32db68a480071024090c1584a28b7f88b2f7
+ba2fbba0deaeb799dc5605f05fa10b2a7ff885f1
+03ea17f103ef5c861b06917bfba6d1564e1b4c31
+8607479f27d6a689a2fe139d42f794699d0118cb
+5de85a92816a25dcefe58f51217144b0e7ff71bf
+534f09e8c1f4294809e5ac75066f523f5b39f9ec
+
+
+# Event 43082: Agentic NemesIIS Attack IOCs
+# tlp:amber - Threat Level: High - 2026-12-28
+
+0be2858173509b47b6a43d63db2f41d7cdfcea5a
+91da17e426ff749a242cf900dcbad11f0fb93873
+3c21615f44f66a8fe1ee4e03d5a37de8d847a341
+3933c5aebee01d7dcb729368f5f0e22ad1b4972e
+1bd06f1b2d84e03aeb5e535adc9af49bc5bf1391
+87897c2739fe6f9af42ed78695e1384449c14c72
+
+
+# Event 43079: Open VSX Blockchain Campaign IOCs
+# tlp:clear - Threat Level: High - 2026-12-28
+
+5fab1a19921d490637fb03cd50c93f52cd82c6e1
+b3cbffcee508f807bd6252c975a4858385601205
+da3315df2f5202a9c877a262443323b5986bc4ae
+44ac13832012a9d9f380a72af64360bd1a0038aa
+d83cd2feee765ea5a1d4402052a886e0abd0b06f
+0f91e8c77dc84751a48612223ce3ba62f2287fdf
+
+
 # Event 43075: UNC776 Campaign
 # tlp:amber - Threat Level: High
 # 2026-12-27
