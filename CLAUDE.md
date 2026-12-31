@@ -11,48 +11,44 @@
 | `SHA256_list.txt` | SHA256 hashes |
 | `MD5_list.txt` | MD5 hashes |
 | `SHA1_list.txt` | SHA1 hashes |
+| `URL_list.txt` | Malicious full URLs |
+| `Email_list.txt` | Phishing senders |
 
 ## Git Workflow
 - Push to `claude/**` branches → **auto-merged to main** via GitHub Actions
-- **CRITICAL: Before adding IOCs, ALWAYS sync with main:**
-  ```bash
-  git fetch origin main
-  git merge origin/main --no-edit
-  ```
-- **Check duplicates against origin/main (NOT local files!):**
-  ```bash
-  git show origin/main:<filename> | grep -F "<IOC>"
-  ```
 - **After every push, verify merge:**
   ```bash
   sleep 5 && git fetch origin main && git log origin/main --oneline -5
   git show origin/main:<file> | grep "<IOC>"  # Confirm IOC in main
   ```
 
-## Adding IOCs
+## Adding IOCs - always use the script
 
-### Format (insert after line 11 — ALWAYS at the TOP, line 12+)
+Never edit the lists by hand. One script cleans, validates, removes duplicates and puts each value in the right file:
 
-**⚠️ NEVER append to end of file! Always INSERT at line 12 using Python:**
-```python
-with open('<filename>', 'r') as f:
-    lines = f.readlines()
-
-new_block = ['\n', '# Source Name\n', '# Description / TLP level\n', '# YYYY-MM-DD\n', '\n', '<IOC1>\n', '\n']
-new_content = lines[:11] + new_block + lines[11:]
-
-with open('<filename>', 'w') as f:
-    f.writelines(new_content)
+```bash
+git fetch origin main && git merge origin/main --no-edit
+python3 .github/scripts/iocs.py add <input-file> --source "Event 123: Name" --tlp clear --level High          # preview
+python3 .github/scripts/iocs.py add <input-file> --source "Event 123: Name" --tlp clear --level High --write  # apply
 ```
 
-**CRITICAL FORMATTING RULES:**
-1. **Blank line BEFORE the # header** - separates from previous block
-2. **Blank line AFTER the IOC values** - separates from next block
-3. Every IOC block must be surrounded by blank lines!
-4. **New entries always go at line 12 (top of data), NOT at end of file**
+- Save the user's text or CSV (MISP / CERT-IL) to the scratchpad and pass it as is. For several events, use one file and one run per event.
+- Remove links to the report itself (Telegram, blogs) from free text; they are sources, not IOCs.
+- Read the preview before `--write`: check that nothing legitimate is added and that rejected values make sense.
+- **TLP:AMBER / RED: stop and ask.** This repository is public. Use `--allow-restricted` only after the user explicitly approves that event.
+- Do not add address ranges (CIDR); list single addresses.
+- Always tell the user what was added, what was a duplicate and what was rejected, with the reason.
+- New legitimate or shared services go in `.github/allowlist-domains.txt`.
 
-### Defanging
-Clean before adding: `[.]` → `.`, `[:]` → `:`
+| Value | Where it goes |
+|---|---|
+| IP | `Bad_IP_Address.txt`: public single addresses, no port |
+| Domain | `FQDN_list.txt`: lowercase, no protocol, path or port |
+| URL | `URL_list.txt`, and its host is also blocked unless the host is a shared service |
+| Hash | `MD5_list.txt` / `SHA1_list.txt` / `SHA256_list.txt`: lowercase |
+| Email | `Email_list.txt` |
+
+The merge to main runs `iocs.py tidy`, which removes duplicates and invalid values that slipped in.
 
 ### Summary Table (Required)
 After adding IOCs, display Hebrew summary:
@@ -64,6 +60,8 @@ After adding IOCs, display Hebrew summary:
 | SHA256 | SHA256_list.txt | X |
 | MD5 | MD5_list.txt | X |
 | SHA1 | SHA1_list.txt | X |
+| URLs | URL_list.txt | X |
+| Emails | Email_list.txt | X |
 | **סה"כ** | | **X** |
 
 Include: source, date, threat level, TLP when available.

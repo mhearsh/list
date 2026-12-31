@@ -1,0 +1,22 @@
+###############################################################################
+#                                                                             #
+#                           MALICIOUS EMAIL SENDERS                           #
+#                          Phishing sender addresses                          #
+#                                                                             #
+#  Purpose: Indicators of Compromise (IOC)                                    #
+#  Format:  One email address per line                                        #
+#  Usage:   Mail gateway filtering                                            #
+#                                                                             #
+###############################################################################
+
+
+# Phishing senders moved from FQDN_list.txt
+# 2026-12-31
+
+megakore@gmail.com
+bbl@anmarinee.it.com
+bursar@eccleston.lancs.sch.uk
+info@shelegcrm.com
+postmaster@cio75600.onecommerce.io
+support@estructurasignaciosalazar.cl
+support@onecommerce.io

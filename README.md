@@ -8,6 +8,8 @@ Designed for automated consumption by firewalls, IDS/IPS, and security monitorin
 - Malicious IPv4 addresses
 - Malicious domains (FQDN)
 - File hashes (MD5, SHA1, SHA256)
+- Malicious URLs
+- Phishing sender addresses
 
 ## Update Frequency
 Updated periodically.

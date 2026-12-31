@@ -105,6 +105,14 @@ mer-group.com
 =www.googleapis.com
 =www.mediafire.com
 =youtu.be
+=t.me
+=tinyurl.com
+=cutt.ly
+=rb.gy
+=t.ly
+=l1nq.com
+=s3.amazonaws.com
+=objects.githubusercontent.com
 
 # Crawlers
 googlebot.com

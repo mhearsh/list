@@ -2,7 +2,7 @@ name: Auto-Fetch IOCs Daily
 
 on:
   schedule:
-    # Runs daily at 06:00 UTC (09:00 Israel Time)
+    # Runs daily at 06:00 UTC
     - cron: '0 6 * * *'
   workflow_dispatch:  # Allow manual trigger
 
@@ -16,280 +16,35 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Configure Git
+      - name: Fetch abuse.ch feeds
+        id: fetch
+        env:
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
+        run: python3 .github/scripts/fetch_feeds.py /tmp/feeds.txt
+
+      - name: Validate, deduplicate and add
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-
-      - name: Fetch URLhaus malicious URLs
-        run: |
-          echo "Fetching URLhaus data..."
-          curl -s https://urlhaus.abuse.ch/downloads/text_recent/ -o /tmp/urlhaus_raw.txt
-
-          # Extract domains from URLs
-          grep -oE 'https?://[^/]+' /tmp/urlhaus_raw.txt | \
-            sed 's|https\?://||' | \
-            sed 's|:.*||' | \
-            grep -v '^[0-9]' | \
-            sort -u > /tmp/urlhaus_domains.txt
-
-          # Extract IPs from URLs
-          grep -oE 'https?://[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+' /tmp/urlhaus_raw.txt | \
-            sed 's|https\?://||' | \
-            sort -u > /tmp/urlhaus_ips.txt
-
-          echo "Found $(wc -l < /tmp/urlhaus_domains.txt) domains"
-          echo "Found $(wc -l < /tmp/urlhaus_ips.txt) IPs"
-
-      - name: Fetch MalwareBazaar SHA256 hashes
-        run: |
-          echo "Fetching MalwareBazaar data..."
-          curl -s https://bazaar.abuse.ch/export/txt/sha256/recent/ | \
-            sed 's/\r$//' | \
-            grep -v '^#' | grep -v '^$' | \
-            head -100 > /tmp/bazaar_sha256.txt
-
-          echo "Found $(wc -l < /tmp/bazaar_sha256.txt) SHA256 hashes"
-
-      - name: Fetch MalwareBazaar MD5 hashes
-        run: |
-          echo "Fetching MalwareBazaar MD5 data..."
-          curl -s https://bazaar.abuse.ch/export/txt/md5/recent/ | \
-            sed 's/\r$//' | \
-            grep -v '^#' | grep -v '^$' | \
-            head -100 > /tmp/bazaar_md5.txt
-
-          echo "Found $(wc -l < /tmp/bazaar_md5.txt) MD5 hashes"
-
-      - name: Fetch MalwareBazaar SHA1 hashes
-        run: |
-          echo "Fetching MalwareBazaar SHA1 data..."
-          curl -s https://bazaar.abuse.ch/export/txt/sha1/recent/ | \
-            sed 's/\r$//' | \
-            grep -v '^#' | grep -v '^$' | \
-            head -100 > /tmp/bazaar_sha1.txt
-
-          echo "Found $(wc -l < /tmp/bazaar_sha1.txt) SHA1 hashes"
-
-      - name: Fetch ThreatFox IOCs
-        run: |
-          echo "Fetching ThreatFox data (last 48 hours)..."
-          curl -s https://threatfox.abuse.ch/export/csv/recent/ -o /tmp/threatfox_raw.csv
-
-          # CSV Structure: col3=IOC value, col4=IOC type
-          # Extract domains (ioc_type = domain)
-          grep -v '^#' /tmp/threatfox_raw.csv | grep '"domain"' | \
-            cut -d',' -f3 | tr -d '"' | tr -d ' ' | \
-            sort -u > /tmp/threatfox_domains.txt
-
-          # Extract IPs (ioc_type = ip:port) - remove port
-          grep -v '^#' /tmp/threatfox_raw.csv | grep '"ip:port"' | \
-            cut -d',' -f3 | tr -d '"' | tr -d ' ' | \
-            sed 's/:.*$//' | \
-            sort -u > /tmp/threatfox_ips.txt
-
-          # Extract SHA256 hashes
-          grep -v '^#' /tmp/threatfox_raw.csv | grep '"sha256_hash"' | \
-            cut -d',' -f3 | tr -d '"' | tr -d ' ' | \
-            sort -u > /tmp/threatfox_sha256.txt
-
-          # Extract MD5 hashes
-          grep -v '^#' /tmp/threatfox_raw.csv | grep '"md5_hash"' | \
-            cut -d',' -f3 | tr -d '"' | tr -d ' ' | \
-            sort -u > /tmp/threatfox_md5.txt
-
-          echo "ThreatFox: $(wc -l < /tmp/threatfox_domains.txt) domains, $(wc -l < /tmp/threatfox_ips.txt) IPs"
-          echo "ThreatFox: $(wc -l < /tmp/threatfox_sha256.txt) SHA256, $(wc -l < /tmp/threatfox_md5.txt) MD5"
-
-      - name: Merge all domain sources
-        run: |
-          cat /tmp/urlhaus_domains.txt /tmp/threatfox_domains.txt 2>/dev/null | \
-            sort -u > /tmp/all_domains.txt
-          echo "Total unique domains: $(wc -l < /tmp/all_domains.txt)"
-
-      - name: Merge all IP sources
-        run: |
-          cat /tmp/urlhaus_ips.txt /tmp/threatfox_ips.txt 2>/dev/null | \
-            sort -u > /tmp/all_ips.txt
-          echo "Total unique IPs: $(wc -l < /tmp/all_ips.txt)"
-
-      - name: Merge all SHA256 sources
-        run: |
-          cat /tmp/bazaar_sha256.txt /tmp/threatfox_sha256.txt 2>/dev/null | \
-            sort -u > /tmp/all_sha256.txt
-          echo "Total unique SHA256: $(wc -l < /tmp/all_sha256.txt)"
-
-      - name: Merge all MD5 sources
-        run: |
-          cat /tmp/bazaar_md5.txt /tmp/threatfox_md5.txt 2>/dev/null | \
-            sort -u > /tmp/all_md5.txt
-          echo "Total unique MD5: $(wc -l < /tmp/all_md5.txt)"
-
-      - name: Validate and filter IOCs
-        run: |
-          python3 .github/scripts/filter_iocs.py domain /tmp/all_domains.txt
-          python3 .github/scripts/filter_iocs.py ip /tmp/all_ips.txt
-          python3 .github/scripts/filter_iocs.py sha256 /tmp/all_sha256.txt
-          python3 .github/scripts/filter_iocs.py md5 /tmp/all_md5.txt
-          python3 .github/scripts/filter_iocs.py sha1 /tmp/bazaar_sha1.txt
-
-      - name: Update FQDN list
-        run: |
-          if [ -s /tmp/all_domains.txt ]; then
-            TODAY=$(date +%Y-%m-%d)
-
-            # Remove duplicates (domains already in the file)
-            > /tmp/fqdn_new.txt
-            while read domain; do
-              if ! grep -qxF "$domain" FQDN_list.txt; then
-                echo "$domain" >> /tmp/fqdn_new.txt
-              fi
-            done < /tmp/all_domains.txt
-
-            if [ -s /tmp/fqdn_new.txt ]; then
-              {
-                echo ""
-                echo "# Auto-Fetch-ThreatIntel"
-                echo "# URLhaus + ThreatFox"
-                echo "# $TODAY"
-                echo ""
-                cat /tmp/fqdn_new.txt
-                echo ""
-              } > /tmp/fqdn_insert.txt
-              sed -i "11r /tmp/fqdn_insert.txt" FQDN_list.txt
-              echo "Added $(wc -l < /tmp/fqdn_new.txt) new domains"
-            else
-              echo "No new domains to add"
-            fi
-          fi
-
-      - name: Update Bad IP Address list
-        run: |
-          if [ -s /tmp/all_ips.txt ]; then
-            TODAY=$(date +%Y-%m-%d)
-
-            # Remove duplicates
-            > /tmp/ip_new.txt
-            while read ip; do
-              if ! grep -qxF "$ip" Bad_IP_Address.txt; then
-                echo "$ip" >> /tmp/ip_new.txt
-              fi
-            done < /tmp/all_ips.txt
-
-            if [ -s /tmp/ip_new.txt ]; then
-              {
-                echo ""
-                echo "# Auto-Fetch-ThreatIntel"
-                echo "# URLhaus + ThreatFox"
-                echo "# $TODAY"
-                echo ""
-                cat /tmp/ip_new.txt
-                echo ""
-              } > /tmp/ip_insert.txt
-              sed -i "11r /tmp/ip_insert.txt" Bad_IP_Address.txt
-              echo "Added $(wc -l < /tmp/ip_new.txt) new IPs"
-            else
-              echo "No new IPs to add"
-            fi
-          fi
-
-      - name: Update SHA256 list
-        run: |
-          if [ -s /tmp/all_sha256.txt ]; then
-            TODAY=$(date +%Y-%m-%d)
-
-            # Remove duplicates
-            > /tmp/sha256_new.txt
-            while read hash; do
-              if ! grep -qixF "$hash" SHA256_list.txt; then
-                echo "$hash" >> /tmp/sha256_new.txt
-              fi
-            done < /tmp/all_sha256.txt
-
-            if [ -s /tmp/sha256_new.txt ]; then
-              {
-                echo ""
-                echo "# Auto-Fetch-ThreatIntel"
-                echo "# MalwareBazaar + ThreatFox"
-                echo "# $TODAY"
-                echo ""
-                cat /tmp/sha256_new.txt
-                echo ""
-              } > /tmp/sha256_insert.txt
-              sed -i "11r /tmp/sha256_insert.txt" SHA256_list.txt
-              echo "Added $(wc -l < /tmp/sha256_new.txt) new SHA256 hashes"
-            else
-              echo "No new SHA256 hashes to add"
-            fi
-          fi
-
-      - name: Update MD5 list
-        run: |
-          if [ -s /tmp/all_md5.txt ]; then
-            TODAY=$(date +%Y-%m-%d)
-
-            # Remove duplicates
-            > /tmp/md5_new.txt
-            while read hash; do
-              if ! grep -qixF "$hash" MD5_list.txt; then
-                echo "$hash" >> /tmp/md5_new.txt
-              fi
-            done < /tmp/all_md5.txt
-
-            if [ -s /tmp/md5_new.txt ]; then
-              {
-                echo ""
-                echo "# Auto-Fetch-ThreatIntel"
-                echo "# MalwareBazaar + ThreatFox"
-                echo "# $TODAY"
-                echo ""
-                cat /tmp/md5_new.txt
-                echo ""
-              } > /tmp/md5_insert.txt
-              sed -i "11r /tmp/md5_insert.txt" MD5_list.txt
-              echo "Added $(wc -l < /tmp/md5_new.txt) new MD5 hashes"
-            else
-              echo "No new MD5 hashes to add"
-            fi
-          fi
-
-      - name: Update SHA1 list
-        run: |
-          if [ -s /tmp/bazaar_sha1.txt ]; then
-            TODAY=$(date +%Y-%m-%d)
-
-            # Remove duplicates
-            while read hash; do
-              if ! grep -qixF "$hash" SHA1_list.txt; then
-                echo "$hash" >> /tmp/sha1_new.txt
-              fi
-            done < /tmp/bazaar_sha1.txt
-
-            if [ -s /tmp/sha1_new.txt ]; then
-              {
-                echo ""
-                echo "# Auto-Fetch-MalwareBazaar"
-                echo "# $TODAY"
-                echo ""
-                cat /tmp/sha1_new.txt
-                echo ""
-              } > /tmp/sha1_insert.txt
-              sed -i "11r /tmp/sha1_insert.txt" SHA1_list.txt
-              echo "Added $(wc -l < /tmp/sha1_new.txt) new SHA1 hashes"
-            else
-              echo "No new SHA1 hashes to add"
-            fi
-          fi
+          python3 .github/scripts/iocs.py add /tmp/feeds.txt \
+            --source "Auto-Fetch-ThreatIntel (URLhaus + MalwareBazaar + ThreatFox)" --write
 
       - name: Commit and push changes
         run: |
-          git add -A
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -- *.txt
           if git diff --staged --quiet; then
             echo "No changes to commit"
           else
             git commit -m "Auto-fetch IOCs $(date +%Y-%m-%d)"
             git push origin main
           fi
+
+      - name: Report failed feeds
+        if: steps.fetch.outputs.failed != ''
+        run: |
+          echo "One or more feeds failed, see the fetch step"
+          exit 1
