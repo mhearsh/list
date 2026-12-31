@@ -107,38 +107,8 @@ jobs:
       - name: Merge all domain sources
         run: |
           cat /tmp/urlhaus_domains.txt /tmp/threatfox_domains.txt 2>/dev/null | \
-            sort -u > /tmp/all_domains_raw.txt
-          echo "Total unique domains: $(wc -l < /tmp/all_domains_raw.txt)"
-
-      - name: Filter domains against allowlist
-        run: |
-          python3 - <<'EOF'
-          allow = set()
-          with open('.github/allowlist-domains.txt') as f:
-              for line in f:
-                  line = line.strip().lower()
-                  if line and not line.startswith('#'):
-                      allow.add(line)
-
-          def allowed(domain):
-              d = domain.lower().rstrip('.')
-              return any(d == a or d.endswith('.' + a) for a in allow)
-
-          kept, skipped = [], []
-          with open('/tmp/all_domains_raw.txt') as f:
-              for line in f:
-                  d = line.strip()
-                  if not d:
-                      continue
-                  (skipped if allowed(d) else kept).append(d)
-
-          with open('/tmp/all_domains.txt', 'w') as f:
-              f.write('\n'.join(kept) + ('\n' if kept else ''))
-
-          print(f"Kept {len(kept)} domains, skipped {len(skipped)} allowlisted")
-          for d in skipped:
-              print(f"  SKIPPED (allowlist): {d}")
-          EOF
+            sort -u > /tmp/all_domains.txt
+          echo "Total unique domains: $(wc -l < /tmp/all_domains.txt)"
 
       - name: Merge all IP sources
         run: |
@@ -157,6 +127,14 @@ jobs:
           cat /tmp/bazaar_md5.txt /tmp/threatfox_md5.txt 2>/dev/null | \
             sort -u > /tmp/all_md5.txt
           echo "Total unique MD5: $(wc -l < /tmp/all_md5.txt)"
+
+      - name: Validate and filter IOCs
+        run: |
+          python3 .github/scripts/filter_iocs.py domain /tmp/all_domains.txt
+          python3 .github/scripts/filter_iocs.py ip /tmp/all_ips.txt
+          python3 .github/scripts/filter_iocs.py sha256 /tmp/all_sha256.txt
+          python3 .github/scripts/filter_iocs.py md5 /tmp/all_md5.txt
+          python3 .github/scripts/filter_iocs.py sha1 /tmp/bazaar_sha1.txt
 
       - name: Update FQDN list
         run: |

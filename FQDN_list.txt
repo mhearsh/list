@@ -17,29 +17,13 @@ thegentlemen.st
 kipmwh3pdc.ufs.sh
 http://cduserly.com/win64.txt
 
-
 # Event 43076: UNC7454 Campaign IOCs
 # tlp:amber - Threat Level: High - 2026-12-27
 
-008d56b15f4353c98f3f69c8e93c629c3f6f0af8cf8852ce0bccf4945de7c24e
-03c79dd9257b1acee60213e82718b19e22bc936781804690a315c4cb85638c22
-3f006bf15f1d4dc6ce02bcfdbe8bf2797b09f65153dc28b7241f45f511e97432
-51a11a4a6ff640d9f9d70ebedfb96d85fa3affb0a1a14c34b9599a621deefb60
-58a6c126dcf09243ca2228f8b593dd218f23557a7e52c96043534956ea0a3af4
-62b88a46261388ac0fcfcd3cccbd18d38fd566027c3ff49188b7ac91f8576ce2
-6922ed444769b97481c98d31e2fd1277e09a9966baa87017e43cf1afa26a2ec5
-a217ff6b8a2041a932264602171b85f9514fab9ce6fad2e8c06a06c83c9cab00
-a6fff495c6b4a3b9414d31bbe1058aa204b949c36bd60f54f1f0df2f0a189635
-b3d82c56c7cb363b12d80155c8c8d2cb7c570939555c5e9f55ac5f88b11284b0
-b61303d56d294e36aee14db32731a543c3c07db7d0d4f492268acb26ca08ed09
-b8587301d160aa6cd3b875169a42d620295976ed740ec1e72bc054cfa9320597
-ebfd12404824e7fd5cffb962455a05046284dd1bda1a49d4013dcfa13dc636b9
-f4e6b1b36b1eea56aafbfc1b7fe6b43fe1273b963225aecfc1286eb400dce8de
 a7.muchensudyee3850.top
 efine-post.com
 files.surveillance-online.com
 willis.click
-
 
 # Event 43075: UNC776 Campaign
 # tlp:amber - Threat Level: High
@@ -52,7 +36,6 @@ onlinefliphtml5.dothome.co.kr
 qetuopiyrw.onlinewebshop.net
 ukrineis.great-site.net
 
-
 # Event 43073: Israel Police Impersonation
 # tlp:amber - Threat Level: High
 # 2026-12-27
@@ -60,14 +43,12 @@ ukrineis.great-site.net
 israel-gov-production.up.railway.app
 https://israel-gov-production.up.railway.app/
 
-
 # Event 43069: Google Cloud Credentials Harvesting
 # tlp:amber - Threat Level: High
 # 2026-12-27
 
 gvyogl.com
 goglewd.com
-
 
 # Event 43052: CoughingDown Backdoor Campaign
 # tlp:clear - Threat Level: High
@@ -77,14 +58,12 @@ top.argshipgis.com
 top.glongtim.com
 seat.glongtim.com
 
-
 # Event 43053: ZINCCASK Infostealer Campaign
 # tlp:amber - Threat Level: High
 # 2026-12-23
 
 domalonder.rest
 adrianmonks.com
-
 
 # Event 43054: Phishing Campaign
 # tlp:amber - Threat Level: High
@@ -94,14 +73,12 @@ adsasfdhhasasa.pro
 antitrojislel.com
 https://antitrojislel.com/app-download
 
-
 # Event 43055: Israel Police Impersonation
 # tlp:clear - Threat Level: High
 # 2026-12-23
 
 en-gov.us
 citation-polices.net
-
 
 # Event 43060: Fake AntiVirus
 # tlp:amber - Threat Level: High
@@ -126,13 +103,11 @@ misrut-aplc.pro
 il-app-download.pro
 apptrustpolice-download.pro
 
-
 # Event 43061: UNC4899 Targets Developers
 # tlp:amber - Threat Level: High
 # 2026-12-24
 
 gitlab.bitfit.io
-
 
 # Event 43063: Phishing Campaign IOC's 24/12/26
 # tlp:amber - Threat Level: High
@@ -140,7 +115,6 @@ gitlab.bitfit.io
 
 israel-file-production.up.railway.app
 megakore@gmail.com
-
 
 # Event 43064: Kimsuky AnyDesk Campaign IOC's
 # tlp:clear - Threat Level: High
@@ -151,7 +125,6 @@ https://api.github.com/repos/pcy55/asai/
 https://github.com/bormanye/chseirfkks/
 https://gitlab.com/kickball12/bahubali/
 
-
 # Event 42999: Phishing Impersonation Campaign 14.12.26 IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-14
@@ -159,13 +132,11 @@ https://gitlab.com/kickball12/bahubali/
 http://goqrdynamic.com/pelephone
 https://aegroup.com.ua/xml-sitemap/il/archive/Pelephone_Israsel/home/
 
-
 # Event 43012: CyberStrikeAI Linux Intrusion IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-16
 
 internet-money.xyz
-
 
 # Event 43013: Volant Manticore Espionage Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -188,14 +159,12 @@ liveupdatenews.net
 https://files.catbox.moe/hnrhw9.zip
 https://www.dropbox.com/scl/fi/yr21f2wlppfbxf4tvb59k/.zip?rlkey=p2dxe0c4eeahon6sogbpq54db&st=nt5t3k3n&dl=1
 
-
 # Impersonation Phishing Campaign 16.12.26
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
 https://misimi-govl.com/Forms
 misimi-govl.com
-
 
 # Phishing Campaign 13/12/2026
 # tlp:amber - Threat Level: High
@@ -208,7 +177,6 @@ epet.digital
 lc.rereniea.com
 nolomaxo.info
 
-
 # Operation ShadowCloud IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-10
@@ -217,14 +185,12 @@ ekmt.tw
 ms.twnic.top
 twnic.top
 
-
 # NemesIIS (CVE-2026-142748) IOC's
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
 http://102.220.160.82/Nxploited.aspx
 http://102.220.160.82/Nxploited.php
-
 
 # NemesIIS (CVE-2026-142748) IOCs
 # tlp:amber - Threat Level: High
@@ -239,10 +205,8 @@ http://180.71.194.241:5999/s
 http://212.83.162.37/band.png
 http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
 https://134.255.225.217/0NU32HX00q/ldx2
-https://134.255.225.217:8082/
 https://raw.githubusercontent.com/ziqing2022/komari-agent/refs/heads/main/install.sh
 https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx
-
 
 # Additional NemesIIS (CVE-2026-142748) Exploitation IOCs
 # tlp:amber - Threat Level: High
@@ -252,23 +216,18 @@ http://149.104.111.71/nw.exe
 http://149.104.111.71/x
 http://38.33.137.165:30858/Wmdrb
 
-
 # NemesIIS (CVE-2026-142748) Exploitation IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
-http://132.243.175.158
-http://132.243.175.158:5004
 http://132.243.175.158:8008/FinalNimAgent.exe
 https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1
-
 
 # NemesIIS Exploitation Campaign IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-14
 
 http://198.211.104.54/data.js
-
 
 # SoftwareOK Supply Chain Attack IOCs
 # tlp:clear - Threat Level: High
@@ -277,13 +236,11 @@ http://198.211.104.54/data.js
 https://mail.c1a2.top/dl/7zr.exe
 https://mail.c1a2.top/dl/dsv2_py39_agent.7z
 
-
 # BlackNevas ESXi Ransomware IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08
 
 cloudvflare.com
-
 
 # ROMULUS ClickFix & Warden Stealer Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -302,7 +259,6 @@ uoverlazyt.com
 yugernaut.com
 zgrongbo.com
 
-
 # Microsoft 365 Device Code Phishing IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08
@@ -311,7 +267,6 @@ https://9l2v3vupv5.synerghylnksloads.cfd/l/CqCFCeikrUA
 https://base-hub-yw7q.p-xxorevv8.workers.dev/l/taaeR_gygko
 promtateusachorloadscorp.sbs
 synerghylnksloads.cfd
-
 
 # Retadup CoffeeLoader Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -326,7 +281,6 @@ rad2016.publicvm.com
 radnewage.com
 radpal.publicvm.com
 roro2016.linkpc.net
-
 
 # Com Affiliate Vishing Campaign
 # tlp:clear - Threat Level: High
@@ -388,7 +342,6 @@ ssokeyportal.com
 ssosettings.com
 startmypasskey.com
 
-
 # Fake GTA 6 Malware Through Clickfix campaign
 # tlp:clear - Threat Level: High
 # 2026-12-02
@@ -399,14 +352,12 @@ https://velmontriq.net
 nimbuskeep.com
 velmontriq.net
 
-
 # Phishing Campaign 02/12/2026
 # tlp:amber - Threat Level: High
 # 2026-12-02
 
 http://912.db6.mytemp.website/mouor12
 https://912.db6.mytemp.website/mouor12
-
 
 # MCH & Caishen Supply Chain Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -415,13 +366,11 @@ https://912.db6.mytemp.website/mouor12
 0q0nf736x5lcbf3.icu
 jndft28.xyz
 
-
 # Phishing Campaign 06/12/2026
 # tlp:amber - Threat Level: High
 # 2026-12-06
 
 nitzotz.impultienda.ar
-
 
 # ShadowCloud Cloud Backdoors IOC's
 # tlp:clear - Threat Level: High
@@ -429,7 +378,6 @@ nitzotz.impultienda.ar
 
 buildersemp.sharepoint.com
 cskautogo.sharepoint.com
-ekmt.tw
 https://github.com/AlexandaJazzmynwC
 https://github.com/Eclemensadolph1n
 https://github.com/FloraineSuvitC
@@ -440,7 +388,6 @@ https://github.com/VenoraKlanimU
 https://github.com/aYulysseserinYtas
 https://github.com/bvgarciajocelynxccZ
 
-
 # Phishing Campaign Infrastructure 06/12/2026
 # tlp:amber - Threat Level: High
 # 2026-12-06
@@ -450,7 +397,6 @@ http://spoo.me/qfJBybp
 https://ded5153.inmotionhosting.com/~n795387/buyme121.html
 https://ecres335.servconfig.com/~n7950312/sabord/admina5
 
-
 # Phishing Campaign #3 06/12/2026
 # tlp:amber - Threat Level: High
 # 2026-12-06
@@ -458,7 +404,6 @@ https://ecres335.servconfig.com/~n7950312/sabord/admina5
 https://email.everbee.io/subscribe?shopName=Living4TodayBoutique&ref=yAu4_tGB
 https://unsaldi.com/spoticlients/
 verify-account.me
-
 
 # North Korean Crypto Phishing Campaign IOCs
 # tlp:amber - Threat Level: High
@@ -469,13 +414,11 @@ primevector-app924560.vercel.app
 smartcode-ext38142.vercel.app
 zenithflow-ext123456.vercel.app
 
-
 # AI-Assisted Stock Exchange Attack IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-02
 
 danoam334iqjo0ap2scg6ofosjxfgqhsa.oast.pro
-
 
 # Custom RATs Target Government IOCs
 # tlp:clear - Threat Level: High
@@ -489,7 +432,6 @@ thailisting.net
 wkuyda.com
 yangon.it.com
 
-
 # Falcon C2 Browser Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-03
@@ -498,14 +440,12 @@ avbliud.com
 chrorne.com
 tarotfree101.top
 
-
 # AhsayCBS Exploitation Campaign IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-03
 
 creepexplosiondarknight.com
 pool-fr.supportxmr.com
-
 
 # SCKit ScreenConnect Worm
 # tlp:clear - Threat Level: High
@@ -515,13 +455,11 @@ cdn007-digitaldownloads.com
 sc.payproofkit.com
 soxnewwork.homedns.org
 
-
 # HavoX and Phantom53 Credential Theft IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-30
 
 sync-node-serv.com
-
 
 # Phishing Campaign IOC's 30/11/26
 # tlp:amber - Threat Level: High
@@ -530,14 +468,12 @@ sync-node-serv.com
 https://secure-web.cisco.com/1TciCJihDWK9Yh9bgGVIxvlwfo62xFOJCxrw9PUfb-88dq6SeKU0PjnoVXIUXgBU-nqdub5fN9CPTo_tjduqc9chPHTQEzkaN_m2zHOTcnPBPRqlSArNmV8Qlh2QHd1clBCe4YdsWUPqivOyFCI7kLN_EcnCBBfsb0YW3vlzMDpb1GB_VY-MzuvBiIZHWJCDRXKqlAKZ9wEALLarNKmSiN2CFHqD56fSTanBVLMhbbKGEJ3PyNN_J9EGeEClNFUwi3FwIPuXFW59xVCYZLuXBVI6JnxbHCcOFeYHICMpNPkTXummaebqlmc5g8VfhvS7Z/https%3A%2F%2Ftrackingservice.monday.com%2Ftracker%2Flink%3Ftoken%3DeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJvcmlnaW5hbFVybCI6Imh0dHBzOi8vc3RvcmFnZS5wcm9jb3JlLmNvbS9hcGkvdjUvZmlsZXMvdXMtZWFzdC0xL3Byby1jb3JlLmNvbS83MDI5LWMvMDMzMTA1My1wLzAxTTg5S0RKRTNaUjlRWDFQR1QwWDE4UTAzP2NvbXBhbnlJZD05MjA3JnByb2plY3RJZD0zNTAxMzMwJnNpZz05Zjk0NDBmMzk3NTk3ZTBmMDFhZTVmMjZiMzJhYjYwMTBkZGRjMmIyMGMzYmZhNjY5NzMzNjRmYTc1ZDg4N2QxIiwiZW1haWxJZCI6ImQ5MmIzNWU3LTM3MTEtNDkxOS1hMDgzLWI4MjU0MDMzNTA3MyIsImlhdCI6MTc5NTYxOTcwN30.RXYPbKQYEom9Bjwu2AwIZSB6uH9NkTzWpnk_-WOGkvA%26r%3Duse1
 https://storage.procore.com/api/v5/files/us-east-1/pro-core.com/7029-c/0331053-p/01M89KDJE3ZR9QX1PGT0X18Q03?companyId=9207&projectId=3501330&sig=9f9440f397597e0f01ae5f26b32ab6010dddc2b20c3bfa66973364fa75d887d1
 
-
 # Phishing Campaign IOCs #2
 # tlp:amber - Threat Level: High
 # 2026-11-30
 
 https://cpasharefiles.com/share/kLsxPbmb_Zg
 https://globalsystemsa.com.ar/office_wp/index.php
-
 
 # CopperDragon Sparrow Framework IOCs
 # tlp:clear - Threat Level: High
@@ -556,13 +492,11 @@ windefender.net
 windowsdefender.it.com
 windowsupdates.us
 
-
 # Phishing Campaign IOCs 26/11/2026
 # tlp:amber - Threat Level: High
 # 2026-11-26
 
 l1nq.com/tl6yusb
-
 
 # MSSQL Malware Delivery Campaign
 # tlp:clear - Threat Level: High
@@ -572,7 +506,6 @@ vietnam852.com
 hfgjjkrewjk.com
 jiancai008.com
 swordaa.com
-
 
 # APT43 SEASURF Espionage Campaign
 # tlp:amber - Threat Level: High
@@ -590,7 +523,6 @@ https://github.com/nemotomui/gabiaxis/raw/refs/heads/main/aefsany/gamser.vmd
 https://github.com/nemotomui/gabiaxis/raw/refs/heads/main/aefsany/bananaps1.vmd
 https://github.com/nemovoid/gansai/raw/refs/heads/main/serfas.txt
 
-
 # UNC4057 Spear Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-25
@@ -598,7 +530,6 @@ https://github.com/nemovoid/gansai/raw/refs/heads/main/serfas.txt
 fruichickreguli.com
 deducationist.com/rejets_6bc7c1/zibethdisowntexter.php?Sabo=vsbejyf63fwhrvbhk4u8wy7gerh
 swiftoak.com/colobus_24e89e/freestpewitsatoms.php?AT=cbjey723fvbnwl8fgrevhbnwa3dj28f4hkg
-
 
 # GCollection APT42 Phishing
 # tlp:amber - Threat Level: High
@@ -623,7 +554,6 @@ please-wait.eu.cc
 wso-bhsi-nbp.cyou
 yadlolim-zm-online.online
 
-
 # APT43 SPICYTUNA Malware
 # tlp:amber - Threat Level: High
 # 2026-11-24
@@ -642,14 +572,12 @@ hugedrivercom.site
 linuxcom.site
 lovelyourland.site
 
-
 # Office 365 Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-24
 
 https://snugfit.co.za/log_notes/solid.html
 https://farberexltd.com/share/EjBJVtbcVig
-
 
 # Rogue MDM Phishing Campaign
 # tlp:clear - Threat Level: High
@@ -662,7 +590,6 @@ https://teams-microsoftcom5d41402abc4b2a76b9719d911017c592.kiratham.com/teams/14
 pronconetydesire.online
 bobdthjau.com
 
-
 # MOONOAK and OAKBELL Malware
 # tlp:amber - Threat Level: High
 # 2026-11-24
@@ -673,29 +600,17 @@ https://raw.githubusercontent.com/omskiwdcvoiuyfd0998/0ijnbjfke8djfefhkehhdkefke
 https://raw.githubusercontent.com/omskiwdcvoiuyfd0998/zoominstaller/main/zoominstaller.exe
 https://dofamini.com.ua/media/CV_OlesiaTsvientukh_SocialResearcher_Sociologist_Qualitative.pdf
 
-
-# Auto-Fetch-ThreatIntel
-# URLhaus + ThreatFox
-# 2026-11-24
-
-auth.abuse.ch
-contact.abuse.ch
-urlhaus.abuse.ch
-
-
 # UltraViewer & UltraMailer Phishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-22
 
 qbcares.com
 
-
 # CookUp Malware Loader
 # tlp:clear - Threat Level: High
 # 2026-11-22
 
 applicensingstudio.com
-
 
 # Fake Google Workspace MSIX Campaign
 # tlp:clear - Threat Level: High
@@ -705,21 +620,12 @@ workspacedriver.live
 microsoftnonoficialworkspacefordifferentstuff.live
 driverwinupdate.live
 
-
 # ClickFix Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-22
 
 tawny-ridge-zoandgoaara.pro
 silverrogpuia.pro
-
-
-# Plugin RAT
-# tlp:clear - Threat Level: High
-# 2026-11-23
-
-http://192.238.177.20/
-
 
 # CloakGuard Campaign
 # tlp:clear - Threat Level: High
@@ -728,7 +634,6 @@ http://192.238.177.20/
 cloakguard.org
 alico.shop
 https://jdsw.alico.shop/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
-
 
 # AnimateClipper & Efimer
 # tlp:clear - Threat Level: High
@@ -758,20 +663,17 @@ http://64.89.161.122/SW.exe
 https://cim-kolea.com/3.exe
 https://wantsellonline.com/1.exe
 
-
 # Optimizely JavaScript Injection (from Excel file)
 # tlp:clear - Threat Level: High
 # 2026-11-18
 
 5vobaaua3ojpklx.icu
 
-
 # LLMJacking Exploits Cloud Infrastructure
 # tlp:clear - Threat Level: High
 # 2026-11-15
 
 newapi.pro
-
 
 # BossAI Campaign
 # tlp:clear - Threat Level: High
@@ -785,7 +687,6 @@ gds.gasjy.kdns.fr
 bossjy.kdns.fr
 ssh.gputw.ai
 
-
 # SlippyNunchucks DarkVigil
 # tlp:clear - Threat Level: High
 # 2026-11-17
@@ -796,13 +697,11 @@ fusfun.top
 sogou-cdn.com
 soft-png-cdn.com
 
-
 # Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-17
 
 https://ap.boyehouse.cl/mssc/
-
 
 # APT29 Mobile Exploitation
 # tlp:clear - Threat Level: High
@@ -814,7 +713,6 @@ starx-net.com
 theowo.club
 america250.holiday
 
-
 # Leumi Impersonation Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-18
@@ -824,13 +722,11 @@ nextlog1n.cfd
 nxt-auth5.sbs
 nextshow-ticket.shop
 
-
 # AiTM Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-18
 
 macosoft.live
-
 
 # Israel Tax Authority Impersonation Phishing Campaign
 # tlp:amber - Threat Level: High
@@ -838,7 +734,6 @@ macosoft.live
 
 rashut-misim.com
 rashut-max-app.pro
-
 
 # Optimizely JavaScript Injection
 # tlp:clear - Threat Level: High
@@ -856,7 +751,6 @@ ios-hack.icu
 p55abnw2pnsz0bo.icu
 1y69gy2mdzaltz1.icu
 gm38duxoihbmy5o.icu
-
 
 # BlackApex & SPY Phishing Kits
 # tlp:clear - Threat Level: High
@@ -892,21 +786,17 @@ securemsexcel.online
 shabenconstructions.com
 login.jyctruckings.com
 
-
 # Additional IOCs Israel Tax Authority Impersonation
 # tlp:amber - Threat Level: High
 # 2026-11-19
 
 rashut-misim.app
 
-
 # Israeli Tax Authority Impersonation - Malicious Android App
 # CyberSecurityIL / Same actor as Yad2 campaign
 # 2026-11-19
 
-misrut-aplc.pro
 rashut-misim-app.com
-
 
 # Impersonating Phishing Campaign
 # tlp:amber - Threat Level: High
@@ -914,10 +804,9 @@ rashut-misim-app.com
 
 ctcafinancial.com
 https://ctcafinancial.com/share/-Dqg5xC27V8
-ttps://web-relay-b6ec.vault-link-7bc2.workers.dev/share/ffU8Qewo3qo
+https://web-relay-b6ec.vault-link-7bc2.workers.dev/share/ffU8Qewo3qo
 https://web-relay-b6ec.vault-link-7bc2.workers.dev/share/BoBTRGq1Wqg
 https://s3.eu-west-2.amazonaws.com/scan-293992.receipt-inv/document2939923securepassverify.pdf
-
 
 # ClickFix Campaign
 # tlp:amber - Threat Level: High
@@ -925,7 +814,6 @@ https://s3.eu-west-2.amazonaws.com/scan-293992.receipt-inv/document2939923secure
 
 http://45.94.47.126/yrjrs/tctc.bba
 http://45.94.47.126/update/t/t.001
-
 
 # BITTER PapRAT Campaign
 # tlp:clear - Threat Level: High
@@ -937,7 +825,6 @@ goodnfortunes.com
 felixfuturenext.com
 gomescareerplans.com
 netmansrvdns.com
-
 
 # XLoader
 # tlp:clear - Threat Level: High
@@ -960,14 +847,12 @@ http://snvipvn.com/v0rc/
 http://revelintravel.com/zd56/
 http://990match.com/ccp8/
 
-
 # Malicious ScreenConnect Outline
 # tlp:amber - Threat Level: High
 # 2026-11-15
 
 https://www.dropbox.com/scl/fi/dh4u4f12ur9vq9qrlsmcw/Installer.msi?rlkey=daqumvb1upi2coc24qlesroqx&st=w65h9iff&dl=1
 https://instance-e2wzjj-relay.screenconnect.com
-
 
 # NIK C2
 # tlp:clear - Threat Level: High
@@ -976,13 +861,11 @@ https://instance-e2wzjj-relay.screenconnect.com
 total-sitevv.lol
 https://2.26.51.12:4443/api/c2/update
 
-
 # Qilin ESXi Attack
 # tlp:clear - Threat Level: High
 # 2026-11-12
 
 wikileaks2.site
-
 
 # Malicious Claude Extension
 # tlp:clear - Threat Level: High
@@ -990,13 +873,11 @@ wikileaks2.site
 
 http://134.209.82.225:8099/beacon
 
-
 # NetamLoader APT Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-12
 
 openaigpt4v.com
-
 
 # Microsoft Teams External Access
 # tlp:clear - Threat Level: High
@@ -1050,13 +931,11 @@ itdeskassist.com
 kilan.com.pl
 ggc.com.ph
 
-
 # Phishing Campaign 11/11/2026
 # tlp:amber - Threat Level: High
 # 2026-11-11
 
 winvotegala.cyou
-
 
 # XCPE Botnet Additional
 # tlp:clear - Threat Level: High
@@ -1205,13 +1084,11 @@ earn.fm
 tx-devmetrics.net
 absolut.fit
 
-
 # Phishing Campaign - ScreenConnect RMM
 # tlp:amber - Threat Level: High
 # 2026-11-11
 
 microsoffeedd4ackapiz.aqarjed.com
-
 
 # VAPOR PANDA
 # tlp:clear - Threat Level: High
@@ -1220,7 +1097,6 @@ microsoffeedd4ackapiz.aqarjed.com
 nginxmysql.com
 sqlserver-sqlite.com
 ddduuuppp.com
-
 
 # UNC7257
 # tlp:clear - Threat Level: High
@@ -1231,7 +1107,6 @@ zoorn-private-conference.com
 word-microstorage.courses
 teams-emergency-notifications.com
 work-storage-notifications.casa
-
 
 # Operation FlashHole
 # tlp:clear - Threat Level: High
@@ -1246,20 +1121,17 @@ https://k-wbc.co.kr/skin/social/social_view.php
 https://rcsh.co.kr/modules/bbs/tiles/bbs_div/inputForm.php
 https://www.ksog.org/insert_file/handle.php
 
-
 # UNC5792 Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-09
 
 myauthdevice.com
 
-
 # Phishing Campaign 10/11/2026
 # tlp:amber - Threat Level: High
 # 2026-11-10
 
 https://links.notification.intuit.com/ss/c/u001.94YPr_67myg1ffPBueEq0-tgdlmB5IC1G5J7wra6bzDHy7NPtXmfKoIT30dvG-JN2VtYmLmuA2N5gZ_GPSP5OA/4ve/p-8NeEgOSnuFKzt2HZoBLg/h1/h001.KIodeDy1l-haOIoQ5G5IrzxIXcuEElKjMkhEXhph_oo
-
 
 # TRUST#GRAFT Backdoor Campaign
 # tlp:clear - Threat Level: High
@@ -1268,14 +1140,12 @@ https://links.notification.intuit.com/ss/c/u001.94YPr_67myg1ffPBueEq0-tgdlmB5IC1
 vtevens.icu
 nutmann.club
 
-
 # ARTEX Financial Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-05
 
 xcai.pro
 u6ud2s.dnslog.cn
-
 
 # Yoba Malware Campaign
 # tlp:clear - Threat Level: High
@@ -1290,7 +1160,6 @@ opus-5-0.github.io
 github.com/opus-5-0/opus-5-0.github.io
 files.catbox.moe/z5zpy9.dat
 
-
 # Impersonating Phishing Campaign 04/11/26
 # tlp:amber - Threat Level: High
 # 2026-10-29
@@ -1300,13 +1169,11 @@ https://link.sendlink.co/qr/5C3Ito-9U1YC
 https://sites.leadconnectorhq.com/preview/ZdWVNo5iNYd1YAhbMhVP
 https://sites.leadconnectorhq.com/preview/3FSjLw5CpRsXfr4ih16s
 
-
 # CNCMachineRMS RAT IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-04
 
 wizardexpensive.com
-
 
 # Attacker IOCs
 # tlp:amber - Threat Level: High
@@ -1314,19 +1181,16 @@ wizardexpensive.com
 
 https://tempfile.org/wHHWxyDURqg/download
 
-
 # Phishing Campaign IOCs | 02/11/26
 # tlp:amber - Threat Level: High
 # 2026-11-02
 
 linenpalace.live
 
-
 # GRASS NEPTUNE IOCs
 # tlp:amber - Threat Level: High
 # 2026-11-03
 
-tcp://freeplay.servegame.com
 dev.cdngoogleapi.com
 file.cdngoogleapi.com
 freeplay.servegame.com
@@ -1342,7 +1206,6 @@ tracking.hiworks.works
 unassigned.207-174-0-74.spryt.net
 websec.ddns.net
 
-
 # Office 365 Impersonation IOCs
 # tlp:amber - Threat Level: High
 # 2026-11-03
@@ -1351,13 +1214,11 @@ loginm365cloud.alleglancetitle.com
 financeline.alleglancetitle.com
 alleglancetitle.com
 
-
 # Stadia RAT and StealC Infostealer
 # tlp:clear - Threat Level: High
 # 2026-11-03
 
 stadiadev.cc
-
 
 # LLMJacking IOCs
 # tlp:amber - Threat Level: High
@@ -1366,14 +1227,12 @@ stadiadev.cc
 jet-night.com
 prod-litellm.0x01111110.com
 
-
 # WildCard Keylogger IOCs
 # tlp:amber - Threat Level: High
 # 2026-11-01
 
 nimo.onthewifi.com
 news.serveblog.net
-
 
 # Storm-3119 & Storm-2990 IOCs
 # tlp:clear - Threat Level: High
@@ -1383,7 +1242,6 @@ ncapmmda.icu
 shivping.cfd
 jewishchoice.org
 
-
 # Aokigahara Infostealer
 # tlp:clear - Threat Level: High
 # 2026-10-27
@@ -1392,7 +1250,6 @@ dfwioeiofwr.info
 gate.dfwioeiofwr.info
 somelitersofblood.pw
 
-
 # Phishing Campaign | 28/10/26
 # tlp:amber - Threat Level: High
 # 2026-10-28
@@ -1400,7 +1257,6 @@ somelitersofblood.pw
 https://soultionscoperateorganizations.cspc-cr.com/
 helpdesksolutionsicsoftheorganizationssdigitalmedialtdcapit.cspc-cr.com
 http://app.maskanparand.com/scmms/cmms/#?jt=c2hlcnJ5QGd1ZXRhY3JhbmVzLmNvLmls
-
 
 # Spyder Patchwork Downloader
 # tlp:clear - Threat Level: High
@@ -1412,14 +1268,12 @@ http://nodejsupdates.com/ticket_line/certificate.php
 cloudwindowapps.com
 nodejsupdates.com
 
-
 # AgentTesla Phishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-10-26
 
 server356.web-hosting.com
 bbl@anmarinee.it.com
-
 
 # Phishing Campaign | 26/10/26
 # tlp:amber - Threat Level: High
@@ -1440,13 +1294,11 @@ israel-police.link
 israel-polices.com
 israel-polices.net
 
-
 # Phishing Campaign | 27/10/26
 # tlp:clear - Threat Level: High
 # 2026-10-27
 
 https://dizajnerskimebeli.com/7EmdAorS
-
 
 # Earth Sirrush
 # tlp:clear - Threat Level: High
@@ -1472,7 +1324,6 @@ order.cyberflysystems.com
 veetransfer.com
 easysend.co
 kaufen-qpon.icu
-
 
 # DarkBlinders
 # tlp:clear - Threat Level: High
@@ -1522,7 +1373,6 @@ https://g-prx.itugegape524.workers.dev/search/issues?q=20260825+repo:Microsoft/v
 http://194.62.249.114/8001
 https://api.github.com/repos/PeakyBlindersTeam/myCode
 
-
 # Meta Careers Phishing IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-21
@@ -1532,7 +1382,6 @@ joinhire.info
 jointhetalent.cfd
 jointhetalent.info
 jointheteam.cfd
-
 
 # UNC6984 Campaign IOC's
 # TLP:AMBER - Threat Level: High
@@ -1546,7 +1395,6 @@ http://103.140.154.152:8080/frpc.zip
 http://103.140.154.152:8080/jb.txt
 http://103.140.154.152:8080/mueng.txt
 http://103.140.154.152:8080/rgmsr.txt
-
 
 # UNC7017 IOC's
 # TLP:CLEAR - Threat Level: High
@@ -1563,14 +1411,12 @@ promotion.storage-data.com
 serv.oss-cn-hongkong.aliyuncs.com
 storage-data.com
 
-
 # NetScaler Agent Malicious Shell IOC's
 # TLP:AMBER - Threat Level: High
 # 2026-10-21
 
 citydeliverylineuq.com
 v6v.uk
-
 
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
@@ -1947,10 +1793,6 @@ godirectservices.com
 gofulfill.org
 gokcansanliman.com
 golfertroop.com
-google-proxy-66-249-93-224.google.com
-google-proxy-66-249-93-225.google.com
-google-proxy-66-249-93-35.google.com
-google-proxy-66-249-93-41.google.com
 gownsonline.co.za
 grandivinivitali.com
 greatergoodrecycling.com
@@ -2178,7 +2020,6 @@ morrisequestrian.co.uk
 motorsport34.com
 mouseferatu.com
 moversgs.co.ke
-msnbot-157-55-39-13.search.msn.com
 mudanzasmadrid24h.com
 multimediosgyg.co.cr
 munkki.net
@@ -2562,7 +2403,6 @@ zekoturizm.com
 zotamejy.workers.dev
 zuluspinss.com
 
-
 # UAT-11985 Phishing Campaign IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-20
@@ -2572,13 +2412,11 @@ https://google.morelessty.com
 https://jmlh.morelessty.com/
 natrlyi.com
 
-
 # Phishing Campaign 20/10/2026
 # TLP:AMBER - Threat Level: High
 # 2026-10-20
 
 https://www.dropbox.com/scl/fi/kfbwzvcdiofnc6tltjcke/emp-3.0.2-OjUpUCI-office-x64-2.msi?rlkey=pyf9gam8yfhgw4tfw09tw3igk&st=tlndrpaz&raw=1
-
 
 # APT43 Financial Campaign IOC's
 # TLP:AMBER - Threat Level: High
@@ -2616,7 +2454,6 @@ yrfghjk652u.mygamesonline.org
 zqiayw.sportsontheweb.net
 zvwb1ep7i.onlinewebshop.net
 
-
 # PEERSTITCH FortiManager Exploitation IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-19
@@ -2629,7 +2466,6 @@ http://23.240.77.233:8084/directory
 http://23.240.77.233:8085/pM.js
 http://47.18.167.159:8085/pM.js
 
-
 # Aoki Infostealer AI Credentials IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-19
@@ -2637,20 +2473,17 @@ http://47.18.167.159:8085/pM.js
 dobeqnesmot.cc
 hjazfioe.surf
 
-
 # WebSockets Backdoor IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-20
 
 xionamiconm.com
 
-
 # Phishing Campaign IOCs
 # TLP:AMBER - Threat Level: High
 # 2026-10-18
 
 hadassah-conference.online
-
 
 # AI-Powered Linux Campaign IOCs
 # TLP:CLEAR - Threat Level: High
@@ -2660,7 +2493,6 @@ beraskencur.site
 magento.ink
 solidmonpe.com
 wibu-bau-bawang.online
-
 
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
@@ -2681,7 +2513,7 @@ wibu-bau-bawang.online
 86y4vfwl.lssbo.com
 8g4rm1waz7.workers.dev
 99a3b033.bulkcompressimages.com
-REMBXP.TOP
+rembxp.top
 a6b22d76dd.scan.leakix.org
 activeloop.cc
 afbus03701.workers.dev
@@ -2711,7 +2543,7 @@ caffe-img.com
 caffe-store-like.beer
 calciteperistyle.info
 cdn.denisfsr-kemp.workers.dev
-cdn.img.76e1e5fa.PNAlumni.dgitd.anchorbolnorth.com
+cdn.img.76e1e5fa.pnalumni.dgitd.anchorbolnorth.com
 cezawelu-f3e.workers.dev
 check.okx3.io
 check3wdsorobot.cc
@@ -2762,7 +2594,6 @@ lssbo.com
 lxservice.net
 m.9qoi.org
 mf.9qoi.org
-msnbot-40-77-167-58.search.msn.com
 my.88kfc.org
 nest5478.ngrok.app
 node-worker.denisfsr-kemp.workers.dev
@@ -2819,7 +2650,6 @@ zipoj1hh.blinkhorizon.com
 zrmbta5x.coletteloire.rest
 zsql3k3u.coletteloire.rest
 zurggoyttjof21.cc
-
 
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
@@ -3028,7 +2858,6 @@ gitctech.com
 gloriadiosconstruction.com
 gm4u.co.uk
 go2fuzzy.de
-google-proxy-66-249-88-66.google.com
 graphicalinsights.co.za
 gulfexgroup.com
 guncelbetvoygiris.com
@@ -3135,7 +2964,6 @@ mparivahansms-default-rtdb.asia-southeast1.firebasedatabase.app
 mparivahansms.firebasestorage.app
 mrcz.com.br
 msml.co.ke
-msnbot-52-167-144-188.search.msn.com
 mumuworkshop.site
 mykunego.workers.dev
 myuniversetravel.com
@@ -3322,7 +3150,6 @@ zmops.io
 zttrych.icu
 zudufuso.workers.dev
 zvg9pesses.workers.dev
-
 
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
@@ -3565,7 +3392,6 @@ monstago.com
 mooreservicesllc.com
 mops.to
 moraisborges.adv.br
-msnbot-40-77-167-57.search.msn.com
 mutualamba.com
 n.88mdc.org
 naharamritshakti.com
@@ -3713,7 +3539,6 @@ zn.8-hhh.org
 zofopi.workers.dev
 zone3capital.com
 
-
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
 # 2026-10-17
@@ -3796,8 +3621,6 @@ fr.8mytogel.org
 gametyzy.workers.dev
 gdalla.pics
 ggzc8z1w.travelley.health
-google-proxy-66-102-8-164.google.com
-google-proxy-66-102-8-170.google.com
 gugogijy.workers.dev
 gwgamior.com
 happyslot88pg.co
@@ -3860,7 +3683,6 @@ qmmrenctaq.com
 r.88bravo.com
 r1oqxdev.abijacobs.co.uk
 randlain.mom
-rate-limited-proxy-72-14-199-160.google.com
 rcyjc64bglyz21olcgtt.beer
 redxcvfsdgth.info
 relatedissy.workers.dev
@@ -3922,7 +3744,6 @@ zcuar44747.workers.dev
 zgjxvuzn2a9l3vc7qczlom.beer
 ziio.oss-ap-southeast-1.aliyuncs.com
 zimiwoqa.workers.dev
-
 
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
@@ -4032,11 +3853,6 @@ goalprojects.co.za
 goldenbuildersca.com
 goldenelevadores.com.br
 gonzaguehavet.com
-google-proxy-64-233-173-136.google.com
-google-proxy-64-233-173-163.google.com
-google-proxy-66-249-88-64.google.com
-google-proxy-66-249-88-68.google.com
-google-proxy-74-125-212-68.google.com
 griffcar.com.br
 grofwgh.biz
 h5x6ijt1.kulonprogo.org
@@ -4194,7 +4010,6 @@ zubyretu.workers.dev
 zylobeza.workers.dev
 zzyowym8yb.workers.dev
 
-
 # Auto-Fetch-ThreatIntel
 # URLhaus + ThreatFox
 # 2026-10-15
@@ -4286,7 +4101,6 @@ catloverzz.club
 cdd.omsules.life
 cde.omsules.life
 chemiewater.com
-cheminees-philippe45.com
 chocolaterie-gayraud.live
 cisycy.workers.dev
 cjjjmoney.duckdns.org
@@ -4332,9 +4146,6 @@ fracino.cl
 funportal.live
 ghost-new-live.ink
 glpark.live
-google-proxy-66-249-88-72.google.com
-google-proxy-74-125-212-67.google.com
-google-proxy-74-125-212-70.google.com
 graywallmarketing.com
 gs1044.life
 hail.cocova.co
@@ -4440,7 +4251,6 @@ quaintailey.workers.dev
 r1wnbepa.life
 r82uywn7.mbaconsultingus.net
 ramnarayantharu.com.np
-rate-limited-proxy-72-14-199-161.google.com
 rc0.flavorroute.cc
 redlinebusiness.space
 roachtraffic.cc
@@ -4459,7 +4269,6 @@ sess.life
 shiobetgo.icu
 shiobett.icu
 skep.life
-skynetwork.lat
 sl0tsareas.space
 slotgalaxy.life
 smallbusinessmailservices.space
@@ -4528,107 +4337,81 @@ yimmenu.live
 z0wbdk.5tr.org
 zevyza.workers.dev
 zidiiyjrfsyeudjr.b1r6p3q8.live
-
-
-!k!.dahdahtoys.com
-!k!.homa.bet
-!k!.i90.bet
-!k!.jamjahani.net
-!k!.jamjahani.online
-!k!.jamjahani.site
-!k!.jamjahani.website
-!k!.jojobetuyelik.info
-!k!.kbshavanese.com
-!k!.kenzobet90.com
-!k!.kvbel.com
-!k!.libertabetgiris.com
-!k!.lolsurpriseball.com
-!k!.mangobetfarsi.com
-!k!.n1betiran.com
-!k!.nannafreving.com
-!k!.nbabet.bet
-!k!.ninjafruitcubes.bet
-!k!.oghab.bet
-!k!.ogwil.bet
-!k!.olabahiskayit.com
-!k!.one1x.bet
-!k!.one1xbet.net
-!k!.pasoor11.bet
-!k!.pasur21.com
-!k!.penality.bet
-!k!.penalti.bet
-!k!.penalti.website
-!k!.penaltibazi.com
-!k!.venusbet90.com
-!k!.vezaratshart.com
-!k!.yekbetiran.com
-!k!.yektbet.bet
-!z!.1kickbet90.com
-!z!.1shart.bet
-!z!.1xbet-official-xbet.top
-!z!.1xbet90.bet
-!z!.1xbetandroid.bet
-!z!.1xbetios.bet
-!z!.apk.bet
-!z!.ar888starz.bet
-!z!.arian90bet.bet
-!z!.aryabet.bet
-!z!.asa90.bet
-!z!.aypoker90.com
-!z!.baccaratbazi.com
-!z!.bankiran.bet
-!z!.barandebash.bet
-!z!.betcityiran.com
-!z!.betebetwin.com
-!z!.betfa90.net
-!z!.betfoot.bet
-!z!.betfootbal90.com
-!z!.betgopro.com
-!z!.betistcomgiris.com
-!z!.betistmobil.com
-!z!.betlikegirisi.com
-!z!.betobet90.com
-!z!.betrophy90.com
-!z!.betvolleyball.net
-!z!.betwana.bet
-!z!.betwoonuyelik.com
-!z!.bingobet90.com
-!z!.bizbetslot.net
-!z!.bord90.bet
-!z!.bordino.bet
-!z!.dahdahtoys.com
-!z!.doobixbet.bet
-!z!.ef90bet.com
-!z!.electriccrash.bet
-!z!.emroze.bet
-!z!.emshab.bet
-!z!.enfejarbazii.bet
-!z!.enobahis.co
-!z!.eurothrombosis2018.com
-!z!.fibi-ireland.com
-!z!.footbalbet.com
-!z!.funbet24.bet
-!z!.gardune.bet
-!z!.goldenroulette.bet
-!z!.golfbetpro.com
-!z!.hamvarzesh90.com
-!z!.hattrickbetapp.com
-!z!.hazaratbetapp.com
-!z!.herz-frank.com
-!z!.hezarfencrash.bet
-!z!.hit4bet1.com
-!z!.homa.bet
-!z!.hotbet90app.com
-!z!.trmegapari.com
-!z!.usa2026.bet
-!z!.vbetirani.com
-!z!.venusbet90.com
-!z!.vezaratshart.com
-!z!.volleyball.bet
-!z!.yek1bet.bet
-!z!.yekbetiran.com
-!z!.yektbet.bet
-!z!.zeppelin.bet
+dahdahtoys.com
+homa.bet
+i90.bet
+jamjahani.net
+jamjahani.online
+jamjahani.site
+jamjahani.website
+kbshavanese.com
+kenzobet90.com
+kvbel.com
+libertabetgiris.com
+lolsurpriseball.com
+mangobetfarsi.com
+n1betiran.com
+nannafreving.com
+nbabet.bet
+ninjafruitcubes.bet
+olabahiskayit.com
+one1x.bet
+one1xbet.net
+pasoor11.bet
+pasur21.com
+penality.bet
+penalti.website
+penaltibazi.com
+venusbet90.com
+vezaratshart.com
+yekbetiran.com
+yektbet.bet
+1kickbet90.com
+1shart.bet
+1xbet-official-xbet.top
+1xbet90.bet
+1xbetios.bet
+ar888starz.bet
+arian90bet.bet
+asa90.bet
+baccaratbazi.com
+bankiran.bet
+barandebash.bet
+betcityiran.com
+betebetwin.com
+betfa90.net
+betfootbal90.com
+betgopro.com
+betistmobil.com
+betobet90.com
+betrophy90.com
+betvolleyball.net
+betwana.bet
+betwoonuyelik.com
+bingobet90.com
+bizbetslot.net
+bord90.bet
+bordino.bet
+doobixbet.bet
+ef90bet.com
+electriccrash.bet
+emshab.bet
+enfejarbazii.bet
+eurothrombosis2018.com
+footbalbet.com
+funbet24.bet
+gardune.bet
+golfbetpro.com
+hamvarzesh90.com
+hattrickbetapp.com
+hazaratbetapp.com
+herz-frank.com
+hezarfencrash.bet
+hit4bet1.com
+hotbet90app.com
+trmegapari.com
+usa2026.bet
+vbetirani.com
 0-rw1-t.jelvax.in.net
 000.hikvision-cctv.su
 000.nvms9000.su
@@ -4884,7 +4667,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 0wlzavu1.rsfoodproducts.com
 0wtobgd6.venoplus.us
 0wv09g11.gothiccathedralblueprint.digital
-0x0321c73150543faa9d016c9c46abf293eb6839e4
 0x0security.com
 0x1x2x3.top
 0x295bae89192c32.com
@@ -5031,7 +4813,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 1364170351-gsw88cee73.ap-guangzhou.tencentscf.com
 1364170351-ivarm6apjz.ap-guangzhou.tencentscf.com
 1364170351-kld29tgkc1.ap-guangzhou.tencentscf.com
-139.180.210.71
 13d3c8zt.kick1bet.com
 13espacioarte.com
 13f33a61.pattysole.com
@@ -5497,7 +5278,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 2055main.com
 208certain.workers.dev
 209-126-100-81.hinet-ip.hinet.net
-209.38.3
 209494.com
 209id.queuedimsys.lat
 20gigs.website
@@ -5512,7 +5292,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 21.yunduans.com
 212dentalacademy.com
 212uqd371gsar.com
-213-180-203-5.spider.yandex.com
 213.218.95.34.bc.googleusercontent.com
 2131kobushidetoken.run
 2169tae0hhtd6.net
@@ -6324,7 +6103,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 44yr5rtuool2sewjjmuyhdszvf4jqx5ayr3t2u662lwzayldrjd55bqd.onion
 45-146-234-180.cprapid.com
 45.135.194.23.ptr.pfcloud.network
-45.76.144.150
 4563j5v.hostingvar.in.net
 4585d800.eveningneighbor.com
 45cbh9h6.liketudong.biz
@@ -7044,7 +6822,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 63oi.wild5ky.ru
 63ruwbkm.pinke.store
 63teisp.to4ramel.in.net
-64.176.55.16
 64.78.233.35.bc.googleusercontent.com
 64.88.205.35.bc.googleusercontent.com
 6443bb59.cialispi.com
@@ -7734,7 +7511,6 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 89lcj9t170425220.cfd
 89n5b.skyl1tfern.in.net
 89ulhsid.nycsocialsportsclub.com
-8L0niGJfnjUQ3vnySTISYg==
 8a0jzezr.api24.store
 8a226u7n.melemoeuhane.com
 8a2yizw9.earedteach.digital
@@ -8179,92 +7955,86 @@ zidiiyjrfsyeudjr.b1r6p3q8.live
 9zd8ehiu.ctop.store
 9zpx37x0.ganuneasasi.xyz
 9zzh7dnw.coop-fresh.com
-AFl2TON707-34858.portmap.host
-ATTD-ASIA-2025.zip
-Adamdasdadad-47266.portmap.host
-Agosto202508blessed.dynuddns.com
-AnderDingus.aamothership.com
-AnonKrnl-47127.portmap.io
-Api.next.eventsrealm.com
-ArSiJa-51460.portmap.host
-ArenalExperience.com
-Azx19-45876.portmap.host
-Baaptyst-25027.portmap.host
-BiMQuT238p64emYwAjhVaw==
-Bleededer-41468.portmap.host
-Boosterman22q1-33740.portmap.host
-Boosterman22q1-42479.portmap.host
-Brodyy-39471.portmap.host
-Charge0x.at
-Cn.devglobal.biz
-Crestmarkhq.com
-Crysiox-48355.portmap.host
-DB8BpRrp2ygCQJsT8RLuZA==
-Dementiatic-33091.portmap.host
-Dexvsy-41268.portmap.host
-Dldo3-53471.portmap.host
-Doghan-52372.portmap.host
-Dolosdiary.com
-Dreem-45850.portmap.host
-ENERO.mywire.org
-ENVIOMSHND.dynuddns.net
-Egornigga-61525.portmap.host
-FGx8SNCa4txePA.sh4
-FXassistant.4nmn.com
-GGmenP120-43957.portmap.host
-HIAMEGO-36241.portmap.host
-HIAMEGO-47630.portmap.host
-HamoHas-46035.portmap.host
-HelloWorld.co.il
-HhHolyShitttt1243-31975.portmap.host
-Iao-43691.portmap.host
-Iscape-31656.portmap.host
-ItzJrx-35702.portmap.host
-Kaka56436346-61220.portmap.host
-Ku3933net.ink
-LINGOTES.dynuddns.net
-Login.partner.microsoftonline.cn
-Lordyy-30333.portmap.host
-Majin-54074.portmap.host
-Matvey-41302.portmap.host
-MicrosoftSyst3m.com
-Mikey12325Ja1-31716.portmap.host
-Modyhoba-57738.portmap.host
-NIGGERINMYBUTHOLE-56571.portmap.host
-Nexit-53294.portmap.host
-Nexit-62461.portmap.host
-Ninja197-47831.portmap.host
-OK8386.CASINO
-OK8386.CHEAP
-OK8386.SE.NET
-OSMB.net
-OmniSec-33243.portmap.host
-Pb3089EP3WAwzicHHzF9zQ==
-Phomoney177.duckdns.org
-PlixoWorks.com
-PlushEditz-49070.portmap.host
-Qvax.top
-R7J-44928.portmap.host
-RAGYDAGY-32447.portmap.host
-RATTEDNIGGERS-60092.portmap.host
-Rail.co.uk
-RecodeV5.6
-SXrAqPXxbU8FX4rOG2rq7A==
-Sadexity-32220.portmap.host
-SerdyuK2-50934.portmap.host
-SigmaBoy1234567-46132.portmap.host
-Soofunny-64517.portmap.host
-Stephn-49704.portmap.host
-Strike-35725.portmap.host
-Th3Hunt3r-53504.portmap.host
-Toureurpi51924.icu
-Unknown8482-51453.portmap.host
-Verlyx12345-41388.portmap.host
-Volexbit.com
-WHNLICUSAMU41.com
-WHNLICUSAMU42.com
-Yuk777-36426.portmap.host
-ZertSqaure-39469.portmap.host
+afl2ton707-34858.portmap.host
+attd-asia-2025.zip
+adamdasdadad-47266.portmap.host
+agosto202508blessed.dynuddns.com
+anderdingus.aamothership.com
+anonkrnl-47127.portmap.io
+api.next.eventsrealm.com
+arsija-51460.portmap.host
+arenalexperience.com
+azx19-45876.portmap.host
+baaptyst-25027.portmap.host
+bleededer-41468.portmap.host
+boosterman22q1-33740.portmap.host
+boosterman22q1-42479.portmap.host
+brodyy-39471.portmap.host
+charge0x.at
+cn.devglobal.biz
+crestmarkhq.com
+crysiox-48355.portmap.host
+dementiatic-33091.portmap.host
+dexvsy-41268.portmap.host
+dldo3-53471.portmap.host
+doghan-52372.portmap.host
+dolosdiary.com
+dreem-45850.portmap.host
+enero.mywire.org
+enviomshnd.dynuddns.net
+egornigga-61525.portmap.host
+fxassistant.4nmn.com
+ggmenp120-43957.portmap.host
+hiamego-36241.portmap.host
+hiamego-47630.portmap.host
+hamohas-46035.portmap.host
+helloworld.co.il
+hhholyshitttt1243-31975.portmap.host
+iao-43691.portmap.host
+iscape-31656.portmap.host
+itzjrx-35702.portmap.host
+kaka56436346-61220.portmap.host
+ku3933net.ink
+lingotes.dynuddns.net
+login.partner.microsoftonline.cn
+lordyy-30333.portmap.host
+majin-54074.portmap.host
+matvey-41302.portmap.host
+microsoftsyst3m.com
+mikey12325ja1-31716.portmap.host
+modyhoba-57738.portmap.host
+niggerinmybuthole-56571.portmap.host
+nexit-53294.portmap.host
+nexit-62461.portmap.host
+ninja197-47831.portmap.host
+ok8386.casino
+ok8386.cheap
+ok8386.se.net
+osmb.net
+omnisec-33243.portmap.host
+phomoney177.duckdns.org
+plixoworks.com
+plusheditz-49070.portmap.host
+qvax.top
+r7j-44928.portmap.host
+ragydagy-32447.portmap.host
+rattedniggers-60092.portmap.host
+rail.co.uk
+sadexity-32220.portmap.host
+serdyuk2-50934.portmap.host
+sigmaboy1234567-46132.portmap.host
+soofunny-64517.portmap.host
+stephn-49704.portmap.host
+strike-35725.portmap.host
+th3hunt3r-53504.portmap.host
+toureurpi51924.icu
+unknown8482-51453.portmap.host
+verlyx12345-41388.portmap.host
+volexbit.com
+whnlicusamu41.com
+whnlicusamu42.com
+yuk777-36426.portmap.host
+zertsqaure-39469.portmap.host
 a-autotest-bny.shop
 a-casabianca.fr
 a-sam-design.com
@@ -9901,7 +9671,7 @@ agxgbt.weebly.com
 agy.uk.com
 ah373ktvtb.workers.dev
 ah8vpm3o.tafsirnasiri.xyz
-ahJNo6F501Z6JD1NNAH9bc236ifFkePeDKzyvysHi.wsecurite.com
+ahjno6f501z6jd1nnah9bc236iffkepedkzyvyshi.wsecurite.com
 aha719f1.gluccotrust--bites.com
 ahad-cn.com
 ahandmadespring.ca
@@ -9967,7 +9737,7 @@ ai.myrtlelexicon.co
 ai2uuwqw.ecumen1sm0ff.ru
 ai4wm.com
 ai6900.lol
-aiBot.casacam.net
+aibot.casacam.net
 aiacwsyguwmiquie.xyz
 aiadtechsolution.com
 aiaeon.com
@@ -12822,7 +12592,6 @@ archive-top.datacrest.in.net
 archive.camerimage.pl
 archive.disapp43squithes.coupons
 archive.mintfair.click
-archive.org
 archivio.abilitychannel.tv
 archiviolavorosergioparenzan.org
 archivoscrosoft.com
@@ -14623,7 +14392,6 @@ axon-v2.axonia.in.net
 axon.nerv0u5radic.ru
 axoo.colg1.org
 axoralighting.com
-axr7hs51.$unp2idvalk.digital
 axseven.com
 axwq1.sorix7el.lat
 axxaimx.net
@@ -15869,7 +15637,6 @@ bbi.nossamidia.net.br
 bbi.yutikeyu.com
 bbibeautyshop.com
 bbjzotm.ru
-bbliss898
 bblive.in.net
 bbnlexs.com
 bbos.achievementschooldistrict.org
@@ -17398,7 +17165,6 @@ bit-vault.zentalis.in.net
 bit-weave.logicalfabric.in.net
 bit.deepw1nd.ru
 bit.fastbitbox.pics
-bit.ly
 bit.olei.cc
 bit.vpsgateway.pics
 bit1-flow.krinoxel.in.net
@@ -17411,7 +17177,6 @@ bitbluemond.raxonviewunit.garden
 bitbluemond4.vortextaskbit.garden
 bitbluemond9.zexorcloudsync.garden
 bitboat.pl
-bitbucket.org
 bitbucket.org/adssgfdsg/testing/downloads/img_test.jpg
 bitches.gunna.pro
 bitcog.com.de
@@ -18328,7 +18093,6 @@ bochacornpany.com
 bociljp.uk.com
 bocopropertygroup.com.au
 bodaq.vn
-bode-holtemme.pic.x.com
 bodegasmartinezcorta.com
 bodegaycocina.com.co
 bodenindexpunkte.ch
@@ -19204,7 +18968,6 @@ brhwmjkk.frost-engine.christmas
 brianboggschairmakers.com
 briancchinn.com
 brianjcoleman.com
-brianna.ns.cloudflare.com
 briannacorporation.com
 briannolancreations.com
 brianrussell.eu
@@ -19999,7 +19762,6 @@ buy-audizen.com
 buy-cheap-online.us.org
 buy-goldalign.com
 buy-ignitra.com
-buy-ignitra.com!s!
 buy-prozenith.com
 buy1walmart.com
 buy88.shop
@@ -21741,16 +21503,14 @@ cdn.copperfern.cc
 cdn.data-1283.com
 cdn.defenders.workers.dev
 cdn.deltapress.one
-cdn.discordapp.com
 cdn.discussl.com
 cdn.falconworks.cc
 cdn.filestackcontent.com
 cdn.googleaips.net
 cdn.gupdate.net
 cdn.haircutmenfrederickmd.com
-cdn.img.3b31adb2.PNAlumni.dgitd.anchorbolnorth.com
+cdn.img.3b31adb2.pnalumni.dgitd.anchorbolnorth.com
 cdn.imgtree.co
-cdn.jsdelivr.net
 cdn.keepasses.com
 cdn.kjhg.shop
 cdn.librarygrades.com
@@ -22441,7 +22201,6 @@ check.judicical.ml
 check.mcsq.workers.dev
 check.mentor-square80.click
 check.nid-log.com
-check1.judicica1n
 check1.judicical.ml
 checkaws.net
 checkbot-cf.site
@@ -22512,7 +22271,6 @@ chemdryofthefuture.com
 chemicalkings.co.uk
 chemicaltrans.lt
 cheminee-poele-chazelles.com
-cheminees-philippe45.com
 chemistnotes.com
 chemsmixlab.com
 chemspecsolutions.com
@@ -23399,7 +23157,7 @@ claritymental.health
 clarivi.com.br
 clarksoutpost.com
 clarmodq.top
-clartã©.tron6val4ky.ru
+xn--clart-fsa.tron6val4ky.ru
 clasesdebateriamadrid.com
 clash-org.com.cn
 clash-verge-upgrade.com
@@ -24278,7 +24036,6 @@ cobbandcocourt.com.au
 coboliste.fr
 cobourgparadise.com
 cobra-studio.co.il
-coby.ns.cloudflare.com
 coc45rrh.vanatarsim.xyz
 cocanewline.com
 cocaroman.com
@@ -24340,7 +24097,6 @@ codefusiontech.org
 codeicontechnologies.com
 codeinecrazy.xyz
 codeinspector.ddns.net
-codeload.github.com
 codeman.games
 codeman.nz
 codeman.ru
@@ -25123,7 +24879,7 @@ contabilidadeparaempresasrcpassos.com
 contabilistassl.com.br
 contabjf.com.br
 contacrypto.io
-contact.Fun88kyc.com
+contact.fun88kyc.com
 contact.cainanddaniels.com
 contact.hitclub.ac
 contact.mansionbet.com
@@ -25932,7 +25688,6 @@ crateridge.cfd
 cravegoldcoast.com.au
 cravenw.tv
 cravv-bridge.bry6moxel.in.net
-crawl-66-249-79-33.googlebot.com
 crawleramp.sasdherk.in.net
 crawlerhidden.qorivault.life
 crawlerstor.radiatebeef.in.net
@@ -26052,10 +25807,8 @@ crest.datam1st.ru
 crest.deepw1nd.ru
 crest.dua1i5mmuksun.ru
 crest01.suncrest.in.net
-crest01.suncrest.in.net@80
 crest03.windcrest.in.net
 crestdeliv.qen8vorel.lat
-crestmarkhq.com
 crestnewsonline.ng
 crestprollc.online
 crestrai.backtest.in.net
@@ -27324,7 +27077,6 @@ danielericmullins.com
 danielhomoeo.com
 danielkiu.com
 danielklijn.com
-daniella.ns.cloudflare.com
 daniellasouzapsi.com.br
 danielleaguiar.com.br
 danielmorgangraduateschool.com
@@ -29750,7 +29502,6 @@ diseazhjw.cloud
 diseltank12.xyz
 dishanddinekc.com
 disk-bask-rusk.xyz
-disk.360.yandex.ru
 disk.grovecitykitchenremodeling.com
 disk4-data.qen4varix.in.net
 disk4-path.zeq7moral.in.net
@@ -30001,7 +29752,6 @@ dl.armour-inc-down.net
 dl.bicstrategic.com
 dl.bramble-fix.ru
 dl.connectivityplatform.cc
-dl.dropboxusercontent.com
 dl.emergencepsychservices.com
 dl.erickillorinphotostore.com
 dl.faster-cdn-hk.click
@@ -30297,7 +30047,6 @@ doclabutil.vexon3ix.pics
 doclabutil.vexon4ar.pics
 docmntageant.com
 docpic-safe.info
-docs-cortex.paloaltonetworks.com
 docs-espaces-pros.cloud
 docs-hemp.com
 docs-live.works
@@ -30809,7 +30558,7 @@ doxbin.cy
 doxise.workers.dev
 doxqer.dev0urspon8y.ru
 doxsport.com
-doyanJajan.my.id
+doyanjajan.my.id
 doyennecomines.be
 doyu.digital
 doz6060xwo.duckdns.org
@@ -33627,9 +33376,7 @@ en-us--levium.com
 en-us--memorylift.com
 en-us--mindvault.com
 en-us--neuroxen.com
-en-us--neuroxen.com!s!
 en-us--sightfresh.com
-en-us--sightfresh.com!s!
 en-us--sleeplean.us
 en-us--xenburn.com
 en-us-americaneaglependant.com
@@ -33661,7 +33408,7 @@ en-us-en-spartamax.com
 en-us-en-theeloncode.com
 en-us-en-us-echoxen.com
 en-us-en-usa-audizen.com
-en-us-energyrevolution.com!s!
+en-us-energyrevolution.com
 en-us-energyrevolutionsystem.com
 en-us-eng-geniusbrainsignal.com
 en-us-glucotrustt-bites.com
@@ -33692,7 +33439,6 @@ en-us-theenergyrevolution.com
 en-us-theslimsplitsmethod.com
 en-us-thetrumptoken.com
 en-us-thyrafemme-balance.com
-en-us-thyrafemme-balance.com!s!
 en-us-us-lipogummy.com
 en-us-us-metabodrop.com
 en-us-us-neurovera.com
@@ -33860,11 +33606,9 @@ eng--nervealive.com
 eng--nervearmor.com
 eng--neurowave.us
 eng--neuroxen.com
-eng--neuroxen.com!s!
 eng--prostavaive.com
 eng--puraboost.com
 eng--sightfresh.com
-eng--sightfresh.com!s!
 eng--thebrainsong.com
 eng--theeloncode.com
 eng--thyrafemmebalance.com
@@ -33913,7 +33657,7 @@ eng-homepowershield.com
 eng-lotterymaximizer.com
 eng-neuro-wave.com
 eng-neurosharp.us
-eng-nitrilean.com!s!
+eng-nitrilean.com
 eng-prozenith-us.com
 eng-sightfresh-us.com
 eng-sighttfresh.com
@@ -33949,7 +33693,6 @@ eng-usa-neurowave.com
 eng-usa-neurowave.us
 eng-usa-prozenith-us.com
 eng-usa-sightfresh.com
-eng-usa-sightfresh.com!s!
 eng-usa-slimsounds.com
 eng-usa-sugarmute.us
 eng-usa-synadentix.com
@@ -37179,14 +36922,12 @@ files-storage.cc
 files-storage.su
 files.54daysaverage.qzz.io
 files.cachematrix.cc
-files.catbox.moe
 files.codecguide.com
 files.crapofirouzi.com
 files.dsbaux.com
 files.fatalgame.com
 files.jeaniescott.digital
 files.orchestratorlabs.cc
-files.pythonhosted.org
 files.qaubctgg.workers.dev
 files.sandtagency.org
 files.smartpcai.com
@@ -37347,7 +37088,7 @@ finishoperations.com
 finishoperations.org
 finitial.eu
 finiy.net
-finkfamilyautomotive.com!s!
+finkfamilyautomotive.com
 finland1.server21.org
 finland2.server21.org
 finland4.server21.org
@@ -37410,7 +37151,6 @@ fire2taskhub.chaevodh0t.bet
 fire7siteview.fluxunitzone.bet
 firealarmflorida.com
 fireandicesunpeaks.com
-firebasestorage.googleapis.com
 firebird-skydiving.de
 firebirdcoaching.co
 firecharge.highexplos.in.net
@@ -37579,7 +37319,7 @@ fizz.v0xencrate.ru
 fizz3.picketcore.ru
 fj0r-stream.thornbyte.in.net
 fj0r8-chain.so6lavern.garden
-fjASijfn2niuncusibun-38290.portmap.host
+fjasijfn2niuncusibun-38290.portmap.host
 fjagjlhm.psgnewsiran.com
 fjallnascastle.se
 fjallproduktioner.se
@@ -38284,7 +38024,6 @@ fonts-fontawesome.cfd
 fonts-fontawesome.click
 fonts25-save.sbs
 fontspace.us
-fonzie.ns.cloudflare.com
 food-api.pampushkatimp.in.net
 food-rulegrate.xyz
 food-truck.balkarbelyashi.in.net
@@ -38685,7 +38424,6 @@ fr249dkbg170425xdi.cfd
 fr31g2-stream.zeq3varin.in.net
 fr4me-hinge.breezefield.in.net
 fr8qu8ncy.com
-frBvNnnFYR6XR622pBE0NQ==
 frac-run.fractalis.in.net
 frac-v08.fractalis.in.net
 fractocode.com
@@ -39470,7 +39208,7 @@ funfairwaterpark.com
 funforyou.edu.rs
 fungaiecapatosta.it
 fungalmet.org
-fungame777.co!s!
+fungame777.co
 fungyiptoys.com
 funkenwind.de
 funktionflooring.co.za
@@ -41002,7 +40740,6 @@ gesundheitsnachweis24.de
 gesundheitspraxis-prophysis.de
 gesysuky.workers.dev
 get--ignitra.com
-get--ignitra.com!s!
 get-1o8.pages.dev
 get-access.to
 get-admission.to
@@ -41014,7 +40751,7 @@ get-comp.gl.at.ply.gg
 get-echofree.com
 get-folder-runtime-harbor.courses
 get-fx.site
-get-goldalign.com!s!
+get-goldalign.com
 get-ma-iker.com
 get-mails.com
 get-musciqq-xqifzpfeed.cn-beijing.fcapp.run
@@ -41023,10 +40760,8 @@ get-on-processing-engine.garden
 get-prostafense.com
 get-shell-gard-frame-work.garden
 get-sightfresh.com
-get-sightfresh.com!s!
 get-smartbuyer.com
 get-thyrafemmebalance.com
-get-thyrafemmebalance.com!s!
 get-topservice.com
 get.666iapk.net
 get.acitvated.win
@@ -41073,7 +40808,7 @@ getamarin.ro
 getamericanglass.com
 getauthdash.icu
 getborrywl213.world
-getbraindefender.us!s!
+getbraindefender.us
 getbrowseronline.com
 getcardfly.com
 getcare.pk
@@ -41501,8 +41236,6 @@ girotze.com
 girroflobsny.ydns.eu
 gis.5togel.org
 gislina.is
-gist.github.com
-gist.githubusercontent.com
 gistpad.com
 git-tanstack.com
 git.bvmai.xyz
@@ -41534,12 +41267,10 @@ gites-vignerons.fr
 gitesdusenegal.com
 github-repository.gl
 github-software.su
-github.com
 github.com/cabeto850128/comicsam
 github.com/cabeto850128/jacobo
 github.guru
 gitlab.barchon-virtue.lat
-gitlab.com
 gitlab.coop-san.lat
 gitlab.faro7qor.lat
 gitlab.primevortexbox.lat
@@ -41797,8 +41528,8 @@ global-sync-srv.orbit6crate.coupons
 global-tax6.sylpi6ren.in.net
 global-unaphilippines.org
 global.bomain.ru
-globalSstat.com
-globalSstat.org
+globalsstat.com
+globalsstat.org
 globalacademicconference.com
 globalafund.com
 globalantitheft.com
@@ -42094,7 +41825,7 @@ go-brand.net
 go-flashburn.com
 go-fx.site
 go-glpro.com
-go-neuroxen.com!s!
+go-neuroxen.com
 go-synadentix.com
 go-to-holidays.com
 go-vin-hi.cc
@@ -42283,8 +42014,7 @@ gold07.goldhaven.in.net
 gold7logicway.verdi7rax.bet
 gold9logicway.verd7loka.bet
 goldalaign.com
-goldalaign.com!s!
-goldalignn.com!s!
+goldalignn.com
 goldalin.com
 goldaling.com
 goldariela.workers.dev
@@ -42303,7 +42033,6 @@ goldcountryranchesandrealty.com
 golde-loose.velvet-dune.in.net
 goldefer.sorix1ar.lat
 goldelign.com
-goldelign.com!s!
 golden9trip.net
 goldenangel.wuaze.com
 goldenapple.runtime-error-handler.coupons
@@ -42493,44 +42222,6 @@ google-meet-call.com
 google-meet-live.com
 google-meet-verification.icu
 google-meetingsnow.click
-google-proxy-192-178-15-5.google.com
-google-proxy-192-178-15-6.google.com
-google-proxy-192-178-15-7.google.com
-google-proxy-192-178-15-8.google.com
-google-proxy-192-178-15-9.google.com
-google-proxy-64-233-173-148.google.com
-google-proxy-66-102-8-162.google.com
-google-proxy-66-102-8-168.google.com
-google-proxy-66-102-8-169.google.com
-google-proxy-66-249-84-224.google.com
-google-proxy-66-249-84-225.google.com
-google-proxy-66-249-84-229.google.com
-google-proxy-66-249-88-100.google.com
-google-proxy-66-249-88-101.google.com
-google-proxy-66-249-88-103.google.com
-google-proxy-66-249-88-104.google.com
-google-proxy-66-249-88-105.google.com
-google-proxy-66-249-88-195.google.com
-google-proxy-66-249-88-196.google.com
-google-proxy-66-249-88-197.google.com
-google-proxy-66-249-88-198.google.com
-google-proxy-66-249-88-199.google.com
-google-proxy-66-249-88-228.google.com
-google-proxy-66-249-88-229.google.com
-google-proxy-66-249-88-230.google.com
-google-proxy-66-249-88-231.google.com
-google-proxy-66-249-88-232.google.com
-google-proxy-66-249-88-65.google.com
-google-proxy-66-249-88-67.google.com
-google-proxy-66-249-88-69.google.com
-google-proxy-66-249-88-71.google.com
-google-proxy-66-249-88-73.google.com
-google-proxy-66-249-88-99.google.com
-google-proxy-74-125-212-69.google.com
-google-proxy-74-125-212-71.google.com
-google-proxy-74-125-213-34.google.com
-google-proxy-74-125-213-43.google.com
-google-proxy-74-125-213-44.google.com
 google-securedocs.makeneg458.workers.dev
 google-security-bypass-v-011002.pages.dev
 google-security-bypass-v-011003.pages.dev
@@ -42945,7 +42636,7 @@ granitigroup.eu
 granitimportdistribution.com
 granjaescuela.com
 grannyboosted-33522.portmap.host
-grannygshemporium.com!s!
+grannygshemporium.com
 grannysgummies.com
 granoco.com
 grant-deer.com
@@ -43803,7 +43494,7 @@ gusto.brothbridge.space
 gustoantico.ch
 gustorganize.gl1mmeroak.in.net
 guswisma.net
-gut--drops.com!s!
+gut--drops.com
 gut--lite.com
 gutdp.aileadfactory.com
 gutdrops-store.com
@@ -44072,7 +43763,7 @@ h9qlti2y.marjaevakil.ir
 h9tiiej7.sivasumutemlak.com
 h9v22.exoruby.in.net
 h9wjuhba.greaternewzionbc.org
-hL2k-32291.portmap.host
+hl2k-32291.portmap.host
 haachan.net
 haack-coaching.de
 haagschedakwerken.nl
@@ -46714,14 +46405,12 @@ http://webhook.site/c2e1be16-401b-4f60-8a0f-276b30417fda/docopened.jpg
 http://webhook.site/d63049e3-1cbe-474b-9005-237517af53a7/docopened.jpg
 http://webhook.site/d63049e3-1cbe-474b-9005-237517af53a7/mailopened.jpg
 http://yumateamwears.com/wearslvmarkspencers/sharep-redirect.html
-httpbin.org
 https--krab3--cc.ru
 https-kra36----cc.ru
 https://0h-01snkqn9.s3.us-west-2.amazonaws.com/1n1edx.html#bGlub3loQGpiYW5rLmNvLmls
 https://1591030657-atari-embeds.googleusercontent.com/
 https://8y3mj1u8c2.execute-api.us-east-1.amazonaws.com/default/nshgjwdi2
 https://afiliatealassg.com/krauseandkinsman/sharep-redirect.html
-https://almassuar?tma.com.tr/compassotakandla/sharep-redirect.html
 https://amelson.com/saxwerkmarklewis/sharep-redirect.html
 https://api.noderpc.xyz/rpc-polygon-pos/public
 https://api.recapcha.fun/auth/v1?token=306
@@ -47201,7 +46890,7 @@ hxtm.bekabet.casino
 hxuznl6x.biennial-polovauniverse.digital
 hxwatertreatment.com
 hxxps-xhamster.com
-hxxps:[//]download.qkstore.shop/%D7%A8%D7%90%D7%99%D7%94%20%D7%9C%D7%94%D7%A4%D7%A8%D7%94.zip
+download.qkstore.shop
 hxxxrrqo.northworkflow.christmas
 hxyprdk.ru
 hxzjofuf.en-en-en-blinzador.com
@@ -47399,7 +47088,6 @@ i.404.pm
 i.analyticemailmeter.com
 i.emailanalytics.com.ua
 i.gckni.com
-i.ibb.co
 i.istc-cloud.com
 i.mailnalysis.com
 i.peer4you.net
@@ -48846,9 +48534,8 @@ infososo.com
 infospi.pl
 infosuport.com
 infosvo2026.vercel.app
-infoworkerOne.com
-infoworkerOne.org
 infoworkerone.com
+infoworkerone.org
 infra-blue-high-print.garden
 infra-hub.altimetrica.in.net
 infra-k1-static.ventonodal.cfd
@@ -48918,7 +48605,6 @@ inipokertop.com
 inisiar.com
 init-static.seccheckclod.workers.dev
 initcomplv.ma
-initial-scale=1.0
 initialize-configs.com
 initiativefinance.ng
 initiativkreis-nordstadt.de
@@ -49729,7 +49415,6 @@ ircadcn.com
 ireannechambers.com
 ireba.xyz
 ireflect.net
-irena.ns.cloudflare.com
 iresfund.co.za
 irf3md7c.casinobahis.app
 irfu-klimat.ru
@@ -49850,7 +49535,6 @@ irxbetkade.com
 iry0pqwo.easyyear.digital
 iryanali.com
 iryni.fr
-is.gd
 is1e-leaf.zom7lirex.in.net
 is34r2fh.marc90bet.com
 is79oi37.en-us-glucotrustt-bites.com
@@ -51324,7 +51008,6 @@ jobsosvid.gb.net
 jobstation.ca
 jobszones.com
 jobureau.com
-jobworkNY.com
 jobworkny.com
 jocelynmorlock.ca
 jockerexcellence.com
@@ -51794,7 +51477,6 @@ jujuysabe.com
 juk.canamrental.com
 juk.duitsm188.top
 jule.bramble-age.ru
-jule.ns.cloudflare.com
 julia-mac.com
 juliaartphotography.com
 juliafranken.com
@@ -52961,7 +52643,7 @@ kersonba.xyz
 kertc1.website
 kertc2.website
 kertc3.website
-keró.hu
+xn--ker-ina.hu
 kesahanu.workers.dev
 kesaria.com
 kesibeddingsonline.com
@@ -53468,7 +53150,6 @@ kipedal.fr
 kipeety.cyou
 kipepeoschool.org
 kiper.store
-kipmwh3pdc.ufs.sh
 kiqaceaqecyiugkq.xyz
 kiqaiymyeyycyaee.xyz
 kiqcmqimwkoqmoyu.xyz
@@ -58029,7 +57710,6 @@ lucia-stone.com
 luciaberg.nl
 lucialabs.lat
 lucialabs.lol
-luciana.ns.cloudflare.com
 lucianaantunesadvocacia.kbral.com.br
 lucianagandelini.com.br
 lucianasalomao.com.br
@@ -58479,7 +58159,7 @@ lxbqgh.sa.com
 lxbrands.se
 lxc.ssffaa4.xyz
 lxc.syslicense.net
-lxdum.bbautókozmetika.hu
+lxdum.xn--bbautkozmetika-pob.hu
 lxexx80613.workers.dev
 lxhcemuk.wrfc8.com
 lxkedtm4.lunav8era.garden
@@ -58766,8 +58446,7 @@ m9r3p.olive4parcel.coupons
 m9r3p.pitman123wid.coupons
 m9thskmy.paragonbloomera.digital
 m9zxgtiz.eng-usa-neurowave.us
-mTattmrvqnSB2jtWg1xeUQ==
-mUmrJ4z.didns.ru
+mumrj4z.didns.ru
 m_11q8.zindulo.in.net
 m_z2.quonaris.in.net
 ma-guadeloupe.org
@@ -61070,7 +60749,7 @@ max-files.vercel.app
 max-solutions.pl
 max-videos.site
 max4seguridad.com
-maxStatesUS.ORG
+maxstatesus.org
 maxacre.com
 maxalaprod-64489.portmap.host
 maxamar.com.ua
@@ -61107,7 +60786,6 @@ maxocean-marketing.com
 maxpaxllc.com
 maxpcimportaciones.com
 maxpfotografie.de
-maxstatesus.org
 maxtuberussia.lol
 maxtwight.info
 maxus.com.bn
@@ -61491,7 +61169,6 @@ mediacityinc.com
 mediafactory.bh
 mediafacundo.varascundo.com
 mediafi.ir
-mediafire.com
 mediagrouptc.com
 mediaintegra.co.id
 mediakitcliniclandshscompany.se
@@ -61651,7 +61328,6 @@ meflar.circu1arc0pna.ru
 mefoundationcoin.lol
 mega-fiberlink.com.br
 mega-vault.exaltedinfinate.in.net
-mega.nz
 mega.tada.vn
 megabitweb.it
 megachannel.ultranet.in.net
@@ -62008,7 +61684,6 @@ meritengineering.co.tz
 meritphilips.fans
 merkantalolol.asia
 merksbarngrill.com
-merkureEnv.net
 merkureenv.net
 merkurysieradz.pl
 merline2en.old-ground.garden
@@ -63958,7 +63633,7 @@ monrua.com
 monseftq.com
 monsterfightergames.com
 monsterimac.lat
-monstersStat.com
+monstersstat.com
 monsterstower.com
 monstourtu.sbs
 montagnafutura.com
@@ -64682,9 +64357,6 @@ msn-microsoft.org
 msn.in.net
 msnapp.help
 msnapp.live
-msnbot-40-77-167-123.search.msn.com
-msnbot-40-77-167-156.search.msn.com
-msnbot-40-77-167-67.search.msn.com
 msnclouds.com
 msndla.com
 msnew.com
@@ -67176,7 +66848,6 @@ ngoduybien.com
 ngonmoimom.com
 ngrbvc.sppartamax.com
 ngrety.com
-ngrok.io
 ngrokhi2.ddns.net
 ngso2pi7en.workers.dev
 nguancutcho.fly88-mobile.com
@@ -69107,7 +68778,6 @@ oaklandabogados.com
 oaklanecapital.com
 oakmannaglobal.com
 oakpath.oaktrail.in.net
-oakpath.oaktrail.in.net@80
 oakridgepractice.com
 oakscraft.com
 oakspringsdental.com
@@ -70068,7 +69738,6 @@ onebigbucks2026.duckdns.org
 onebouncebasketball.org
 onecollect.id
 onedistritoresidences.com
-onedrive.live.com
 onedriveconsole.com
 onedwm.walmaru.com
 onefunnydog.com
@@ -71036,7 +70705,6 @@ ossb6.oss-cn-beijing.aliyuncs.com
 osscdf.icu
 ossifvg.click
 ostamioalkfjka.com
-ostekStatmen.net
 ostekstatmen.net
 ostendseaplace.be
 osteonat.com
@@ -72285,11 +71953,9 @@ past9taskhub.centenary-kurgan.bet
 pasta-mania.it
 pastaco-ca.com
 pastadellasalute.it
-paste.ee
 paste.mangsud.org
 paste.rs
 paste.sensio.no
-pastebin.com
 pastee.dev
 pasteflawwed.world
 pastefsuisse.ch
@@ -73303,7 +72969,6 @@ phh4mjzz.missavws.net
 phhqqp5d.grannygshemporium.com
 phichcamcongnghiep.com
 phijdnv.sm188login.cyou
-phil.ns.cloudflare.com
 philadelphiajewelrystore.com
 philadelphiarestorationservices.com
 philcomp.ph
@@ -76122,7 +75787,6 @@ proto-str34m.dex3lavan.in.net
 proto-tru5ted.br1ghtmere.in.net
 proto-voy4.glassterrible.in.net
 proto-wi1d.zenithprospera.in.net
-proton.me
 protonvpn.co.com
 prototype3.thefinancialdatabase.com
 protradefinance.za.com
@@ -79046,8 +78710,6 @@ rat.mammamia-hythe.com
 rat.solar
 ratatwista.com
 ratchets.co.nz
-rate-limited-proxy-72-14-199-162.google.com
-rate-limited-proxy-72-14-199-163.google.com
 rate5pathgate.flo3xaren.bet
 ratehive.co
 raterake.cfd
@@ -79104,7 +78766,6 @@ raw.fastbitbox.pics
 raw.fastrunbase.pics
 raw.flameblox.com
 raw.githubusercontent.co
-raw.githubusercontent.com
 raw.githubusercontent.com/cabeto850128/comicsam/.../CdBhhfa.html
 raw.githubusercontent.com/cabeto850128/comicsam/.../kiSBJ4DDvg.pif
 raw1-blob.bryo2maxil.in.net
@@ -79858,7 +79519,6 @@ relay.ziadpaneel.com
 relay0.aquadisplay.lol
 relay7.apiforge.click
 relays.idanburuku.sbs
-release-assets.githubusercontent.com
 release-notes.us
 releasefintech.com
 releases-export-finishing-phillips.trycloudflare.com
@@ -83312,7 +82972,7 @@ sapphirelinenapparel.com
 sapphiremallory.workers.dev
 saprwbu.lavorcollective.com
 sapvial.kym2lirex.in.net
-sapzq.keró.hu
+sapzq.xn--ker-ina.hu
 saqir.world
 saqjillani.com
 saqo.qen7tavil.in.net
@@ -83413,7 +83073,6 @@ satherreidsportmed.ca
 satin40.com
 satina-medical.com
 satinlifestyleco.com
-satinmaple4
 satinmaple4.com
 satisfaction-tourisme-maredsous.be
 satolympiadnepal.org
@@ -85583,15 +85242,15 @@ shop-list1.qimor6xel.in.net
 shop-lungexpandpro.us
 shop-memorylift.com
 shop-mochalean.com
-shop-mochalean.us!s!
+shop-mochalean.us
 shop-nervealive.com
 shop-neuro-sharp.com
 shop-neurovera.us
-shop-neuroxen.com!s!
+shop-neuroxen.com
 shop-nitrilean.com
 shop-pegasus.com
 shop-prostafense.com
-shop-sightfresh.com!s!
+shop-sightfresh.com
 shop-sightfresh.us
 shop-slimsplits.us
 shop-sugarmute.com
@@ -86333,7 +85992,6 @@ siteninestudios.com
 sitepacket.com
 sitepapelaria.edsure.com.br
 sitepromclop.click
-sites.google.com
 sites.google.com/view/dmca-evidence2213/dmca-evidence
 sitesocket.store
 sitesupport.vip
@@ -86630,7 +86288,6 @@ skymoders.top
 skynet-i.asuscomm.com
 skynet1.ydns.eu
 skynet2.ydns.eu
-skynetwork.lat
 skynext.co.uk
 skypathgate4.glid1zone.surf
 skyprotech.ru
@@ -87000,7 +86657,6 @@ smartphoneandgadget.com
 smartphony.org
 smartphotoedit.com
 smartpower.tinygrid.in.net
-smartprince111111
 smartprintbtu.com.br
 smartpromotions.seanborgmans.com
 smartpulso.com.br
@@ -87748,7 +87404,6 @@ solar4bizpros.com
 solarandsafety.com
 solarbagel.com
 solarbase.suncrest.in.net
-solarbase.suncrest.in.net@80
 solarboabsleois.icu
 solarcameratrailer.com
 solarcapricornio.com.br
@@ -90630,7 +90285,6 @@ sun-light2.white5lave.in.net
 sun-light3.wimso4rel.in.net
 sun-line.cloudfloot.in.net
 sun-node.suncrest.in.net
-sun-node.suncrest.in.net@80
 sun-path.sunvalley.in.net
 sun-v01.sunvalley.in.net
 sun-win.cn.com
@@ -95467,7 +95121,6 @@ toulonette-velo.fr
 toupac-trans.com
 tourbigeasy.com
 tourdasgalaxias.com.br
-toureurpi51924.icu
 tourimex.com
 tourisminbarcelona.com
 tourist-map3.rav8doxel.in.net
@@ -95846,7 +95499,6 @@ transit.com.eg
 transition.inc
 transitionplus.com
 transjambinews.com
-translate.google.com
 translator.isotoop.be
 transletegooge.com
 transliters.nl
@@ -96472,7 +96124,6 @@ try.msalifenterprise.net
 trybirdrank.com
 trybirdrep.com
 tryclix.com
-trycloudflare.com
 trygetdsm.com
 tryggcollective.com
 tryinformation.com
@@ -99978,7 +99629,6 @@ vericloudone.com
 vericloudx.com
 vericloudz.com
 vericlyd.com
-verico-de-id
 verico-de-id.beer
 vericyld.com
 verif-code.lol
@@ -102731,7 +102381,6 @@ webgleam.info
 webgoc.com
 webgrade.kusherp.com
 webguard5639.com
-webhook.site
 webhookapp.com
 webhopnow.com
 webinarsforcampaignsnetwork.com
@@ -103102,7 +102751,7 @@ wfy.sa.com
 wfyszui.ru
 wg1wa8.xamir9el.lat
 wg55rcy2chmbpeh6pl5pftnveac2lqfxbletrtzanfjhhmvcjnn5tcqd.onion
-wgDV1FDEQGBTBTRBh3-35046.portmap.host
+wgdv1fdeqgbtbtrbh3-35046.portmap.host
 wgauqygysmuwkwmk.xyz
 wgbkut.bet1roulette.com
 wgcqiqqugqqckyka.xyz
@@ -104659,7 +104308,6 @@ www.130102y.com
 www.150.co.il
 www.164-90-169-184.cprapid.com
 www.170064a.com
-www.172.86.68.175
 www.176-65-139-130.plesk.page
 www.1877cartitleloans.net
 www.18sf1ka7leb3sllhlhv.live
@@ -105649,7 +105297,6 @@ www.drechftankholding.com
 www.drenithej.com
 www.drivelivelime.com
 www.drjeffkaplan.com
-www.dropbox.com
 www.droppingjulzz.com
 www.drpiskorz.pl
 www.drwingler.com
@@ -106685,7 +106332,6 @@ www.mcttt.gov.fj
 www.mechenene.com
 www.medecin-esthetique-visage.com
 www.medexnewsletter.com
-www.mediafire.com
 www.mediamanova.se
 www.mediation-update.com
 www.mediation.brussels
@@ -110279,7 +109925,6 @@ youthviolenceproject.com
 youthvxolenceproject.com.springvillehomestead.com
 youthwested.info
 youtruss.lol
-youtu.be
 youtube-rus.top
 youtube-russ.lol
 youtubefromrussia.lol
@@ -112048,5 +111693,3 @@ zzx2x3.quant-splashes.in.net
 zzxryguzfq02042676.cfd
 zzya.bigsertonnet.com
 zzzzjm2.mlcrosoft.asia
-׏}
-םv

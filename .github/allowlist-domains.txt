@@ -1,16 +1,17 @@
 # Domain Allowlist - never added to FQDN_list.txt by auto-fetch
 #
-# Matching: exact domain, or any subdomain (foo.example.com matches example.com)
+# Matching:
+#   example.com    exact domain, or any subdomain
+#   =example.com   exact domain only (subdomains stay blockable)
 #
 # Only list providers that control their own subdomains. Do NOT list
 # user-content platforms (blogspot.com, github.io, web.app, firebaseapp.com,
-# amazonaws.com, blob.core.windows.net) - attackers control subdomains there
+# amazonaws.com, blob.core.windows.net, googleusercontent.com, sharepoint.com,
+# azureedge.net) - attackers control subdomains there
 # and those entries must stay blockable.
 
 # Google
 google.com
-googleapis.com
-googleusercontent.com
 gstatic.com
 googlevideo.com
 google-analytics.com
@@ -27,8 +28,6 @@ outlook.com
 live.com
 msn.com
 windowsupdate.com
-sharepoint.com
-azureedge.net
 
 # Apple
 apple.com
@@ -66,3 +65,47 @@ wikipedia.org
 # Israel
 gov.il
 mer-group.com
+
+# Shared services: block a specific URL, never the whole site
+=ajax.googleapis.com
+=archive.org
+=bit.ly
+=bitbucket.org
+=cdn.discordapp.com
+=cdn.jsdelivr.net
+=codeload.github.com
+=dl.dropboxusercontent.com
+=files.catbox.moe
+=files.pythonhosted.org
+=firebasestorage.googleapis.com
+=fonts.googleapis.com
+=gist.github.com
+=gist.githubusercontent.com
+=github.com
+=gitlab.com
+=httpbin.org
+=i.ibb.co
+=is.gd
+=lh3.googleusercontent.com
+=mediafire.com
+=mega.nz
+=ngrok.io
+=onedrive.live.com
+=paste.ee
+=pastebin.com
+=proton.me
+=raw.githubusercontent.com
+=release-assets.githubusercontent.com
+=sites.google.com
+=storage.googleapis.com
+=translate.google.com
+=trycloudflare.com
+=webhook.site
+=www.dropbox.com
+=www.googleapis.com
+=www.mediafire.com
+=youtu.be
+
+# Crawlers
+googlebot.com
+spider.yandex.com

@@ -10,6 +10,12 @@
 ###############################################################################
 
 
+# Auto-Fetch-ThreatIntel
+# MalwareBazaar + ThreatFox
+# 2026-10-15
+
+2509d7e517d6b2b740d2e04a4c1caffe0dc741be13611803b3f679e4636f84e2
+
 # Event 43081: NemesIIS Ransomware IOCs
 # tlp:clear - Threat Level: High - 2026-12-28
 
@@ -25,7 +31,6 @@ b42168b8867e747ed6f403419c4007cdb3c5f199153d2560166c62a7462408cc
 031d6ccb926926f5ad0cec35bb5ab61b480a21f1db3f1826cee1174266916ff1
 3cd0bbe3e4729d8ffd540d6c84e1c2cb087e278e0d59666cc8146ad75ee45e5d
 
-
 # Event 43082: Agentic NemesIIS Attack IOCs
 # tlp:amber - Threat Level: High - 2026-12-28
 
@@ -36,7 +41,6 @@ a8548ebe60f6033e2c8d329b76a1fde743975a1895229f342b4b8ba8ba09c447
 06568137621286672a320d4a4a9aca47b78c1240d324b9b207ad352cacb840d8
 27fbb59723d1fd5614bff42f6d17649df80ffa5f224acf1070189703a5de9316
 
-
 # Event 43083: The Gentlemen DcRat Cluster IOCs
 # tlp:clear - Threat Level: High - 2026-12-28
 
@@ -44,7 +48,6 @@ a8548ebe60f6033e2c8d329b76a1fde743975a1895229f342b4b8ba8ba09c447
 a57ba04a22adb89366ba4bfa2d806c459f5f74f7a351fe98127841813eafbf2b
 cefdccd2093fb81138607ad90e5896c3c941f6b4ccf77b6368d807f8912b0904
 cb49538776c8fffba0b79ab6c563d53c427ceb0ad366f4249d47176c7188e218
-
 
 # Event 43076: UNC7454 Campaign IOCs
 # tlp:amber - Threat Level: High - 2026-12-27
@@ -63,11 +66,6 @@ b61303d56d294e36aee14db32731a543c3c07db7d0d4f492268acb26ca08ed09
 b8587301d160aa6cd3b875169a42d620295976ed740ec1e72bc054cfa9320597
 ebfd12404824e7fd5cffb962455a05046284dd1bda1a49d4013dcfa13dc636b9
 f4e6b1b36b1eea56aafbfc1b7fe6b43fe1273b963225aecfc1286eb400dce8de
-a7.muchensudyee3850.top
-efine-post.com
-files.surveillance-online.com
-willis.click
-
 
 # Event 43079: Open VSX Blockchain Campaign IOCs
 # tlp:clear - Threat Level: High - 2026-12-28
@@ -78,7 +76,6 @@ c14a969fb2a07d76a88c8a258a989928680c7fed85472726137d9f00fe7a9c5e
 fae61f31f00988fdc5cc9e7272b51e08af2e245d81003237875415930fd27358
 b601776817363b96295119f7221338a122d5247a35a77a64b04f286e1bbcc565
 9b73e7cd4e1425e770392549d8df46c706139ef476f4f7b9ac405165dc8d9696
-
 
 # Event 43075: UNC776 Campaign
 # tlp:amber - Threat Level: High
@@ -100,7 +97,6 @@ c3091818b00e2fa43e3e2fa0dbedd8ea2dc9b9f63a8ee08cda2502b5b29a4086
 dc222fd35771daec8d78eb5dc3981034672d4124cf7d4910718d2d192c2dbf0e
 e2d411d0c718f4081c82375354039071078327694027b76acd0f4aaa0ee79f39
 
-
 # Event 43074: CJDoor Linux Backdoor
 # tlp:clear - Threat Level: High
 # 2026-12-27
@@ -108,7 +104,6 @@ e2d411d0c718f4081c82375354039071078327694027b76acd0f4aaa0ee79f39
 597ed061ac707ed539f7a30d5edca5149bfe50f4dcb736e34fec29e4f139f702
 324911d9f045eaca8fc5ee292e75416e9f9af91f2833245600926ef0bea8edc6
 42d8ff0f14d117edc01c307f4277f5661565678b068edfb75854b7fe265d6dbc
-
 
 # Event 43051: Fake Edge Update Campaign
 # tlp:amber - Threat Level: High
@@ -119,14 +114,12 @@ e2d411d0c718f4081c82375354039071078327694027b76acd0f4aaa0ee79f39
 84362f05438a3f3bc0f4f138fe25d52220601374371227a8937dadc6f32f56e4
 965eb2208fc70bd646ab1eba54bef0d73ea7e2e5cdef4ab842eea1a354ff0707
 
-
 # Event 43052: CoughingDown Backdoor Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-23
 
 074b856926a6e2f7a246a1f6fa227f8f2a0be8b0f0e2080144547d523db47d16
 846107f91c9171579e43fbbed8672e300b29a8027e51b2b98833ead50f6f7ae2
-
 
 # Event 43053: ZINCCASK Infostealer Campaign
 # tlp:amber - Threat Level: High
@@ -150,7 +143,6 @@ f5b349f92b728696dcb0629bcf30864b573fb75708755804499ee26c14083ef0
 3deae5bba68237d731d26ac66407d5aca1cf46ae6d1b513bd9c32d54cc9b1b6e
 3e618d228b72fa245a8196ba7af1102006e6fd68f37217785b6e5e02541c7088
 349388e08388be6d8030dffb3ce4df94e5ddee99f7a59aa7f171a5cc671a344f
-3deae5bba68237d731d26ac66407d5aca1cf46ae6d1b513bd9c32d54cc9b1b6e
 4032f44bfb660b63eb9cd15e12a12bab9c5c10a6e9ca9b175d7a7871c575473c
 42d068a4e85251c2908c4a44a70a1058256095910218274477f11ea790d2240d
 445f52a825b72ebd070b7ca4d61bd588cc56a7f4c8719f2fa2010165afccf353
@@ -165,7 +157,6 @@ f5b349f92b728696dcb0629bcf30864b573fb75708755804499ee26c14083ef0
 7e76d4097357183c12f6ed3541e548c5de8000cbb958bd058f80a21a51b70419
 7eac6ac85acfcd25ec754ae8e50061adec135efa5bb659aa14f1ce357e37e528
 
-
 # Event 43061: UNC4899 Targets Developers
 # tlp:amber - Threat Level: High
 # 2026-12-24
@@ -174,7 +165,6 @@ f5b349f92b728696dcb0629bcf30864b573fb75708755804499ee26c14083ef0
 75813a543b723051fd5d1b47259b37fa8c0bd2e4026733ca61151e22ed5f1f89
 a4b25ad54ad693769859b22c91dd30c58417dfc4354bdc6613aceed52bec3eaf
 e6a8daa7b44b687a06652d7e641bb0d782ffdfbf4a9be4f9220ccc761d43db72
-
 
 # Event 43062: Emperador Ransomware Campaign IOC's
 # tlp:clear - Threat Level: High
@@ -208,7 +198,6 @@ a31004863e9a8bcf57cdf3a9a235053b23a4698969554f423715a96d99e1312c
 f854c1ff1d5054cb776f868fd7bde05ea1ae9cbc172d47692a2c29bd4cc45ade
 181485298c81ea3f7ae87bb6ed21cb7332095ec61f0564d87c898afaf6ebed30
 
-
 # Event 43064: Kimsuky AnyDesk Campaign IOC's
 # tlp:clear - Threat Level: High
 # 2026-12-24
@@ -223,7 +212,6 @@ fc2d46b472354eeae5fa0731355b22e7a3e13b1bcaccf3a1af0b892e7b6950c3
 7964a27511ee4d0c4ffe1921f59e9129be31caddef21bf0aa37d004c64936b2c
 0f40af41fed8afa2cdf929137feda6adc693d1a7c48cd44396bde3a3130e46a8
 
-
 # Event 42997: NemesIIS Exploitation Campaign IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-14
@@ -232,13 +220,11 @@ fc2d46b472354eeae5fa0731355b22e7a3e13b1bcaccf3a1af0b892e7b6950c3
 3268f269371a81dbdce8c4eedffd8817c1ec2eadec9ba4ab043cb779c2f8a5d2
 42241059f011e3fec415bf67c401974798149da6ad6cd83e29a3cd0bbd198f1d
 
-
 # Event 43012: CyberStrikeAI Linux Intrusion IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-16
 
 9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1
-
 
 # Event 43013: Volant Manticore Espionage Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -307,7 +293,6 @@ a4ef03a850d6a9bc590d4c074230f09848309c95c92a62a9d32c5d0be7573f52
 31782222f017e5340261f0cb6d1b0bbbd9eb8309bd56a67a628e7335bdb1be4f
 684f748deceabf0fbb789ce11cc748ec62ea7e218f44289557e733509ec9b250
 
-
 # Trellix HX Exploitation Campaign IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
@@ -315,13 +300,11 @@ a4ef03a850d6a9bc590d4c074230f09848309c95c92a62a9d32c5d0be7573f52
 022c5b5e23e9d8111ef809482aede6e09c7018366e14560cce6b134727c44a26
 e9acaf7d7223ca0e07c5ddda171d02737c51e4b073f542aaef9cedc705c70e51
 
-
 # NemesIIS Attack IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
 e91a23df26ff64fcaff92f3e20641bab36af3e390a08b3c895d2cf282f166920
-
 
 # NemesIIS (CVE-2026-142748) IOC's
 # tlp:amber - Threat Level: High
@@ -329,7 +312,6 @@ e91a23df26ff64fcaff92f3e20641bab36af3e390a08b3c895d2cf282f166920
 
 209bd3b57a87aa2adcfb17ad2d618c570b4a338c7b1b60176f1bd262425920c5
 cbb8f8a2d15268bd0cea5221e2c11994082ea1d2af7845b4dd58c51728bd6e7b
-
 
 # Exploitation of NemesIIS (CVE-2026-142748) IOCs
 # tlp: all - Threat Level: High
@@ -346,7 +328,6 @@ cbb8f8a2d15268bd0cea5221e2c11994082ea1d2af7845b4dd58c51728bd6e7b
 92e0ef107b8f1091b57d552075417d246cb2ece5abef48c85da58d63c4bb7bbd
 9b37d451a5ff56a337a5398713326e98b07f70c672e3a1fd642dfc68a016d97b
 
-
 # Additional NemesIIS (CVE-2026-142748) Exploitation IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
@@ -360,14 +341,12 @@ cbb8f8a2d15268bd0cea5221e2c11994082ea1d2af7845b4dd58c51728bd6e7b
 a07b4c8cb8c9703ea2a93e02f8e37c18b2c1ded8a01c35061abc8aafd6749636
 ff831846e0d711dd62e52d67d5c227eba485ce13a2ca2e7df43a1afc39830fee
 
-
 # NemesIIS (CVE-2026-142748) Exploitation IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
 664ca1bb29766cac2648c8667c281ed390de44dd5048e5de1a7ad8484ec2904c
 7ae476e5512cfc5a1b8e43047ffd4e9d04b0e5d4ba80db5e1c0f3c99f655ebfe
-
 
 # Secret Blizzard Espionage Arsenal IOCs
 # tlp:clear - Threat Level: High
@@ -379,7 +358,6 @@ c215f5a83d31fcf0e4c09866676c553a934c0885aed6914c41cbce9b56bc7f16
 dfd5cb91d06b9649d4cab500343af80ad1144a9e46641cc406f43dd169003c22
 e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722
 
-
 # NemesIIS Exploitation Campaign IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-14
@@ -390,7 +368,6 @@ e1d16fb635060d23e889b0617d77f0cf06d00cc19b43a2c8b5ac53ac027ac722
 8524fbc0d73e711e69d60c64f1f1b7bef35c986705880643dd4d5e17779e586d
 c172cb49d6d903249d222772f912abe5b8f0334d402eb0a7f8011ad4c949a7fe
 feddb10673b1a06b53de61fd871c66f13b199244ad3a58686a4d834674837838
-
 
 # SoftwareOK Supply Chain Attack IOCs
 # tlp:clear - Threat Level: High
@@ -425,7 +402,6 @@ efff67d3ac9fc5f70710c3d915f58c1e9a35ad86a3bc9f716ba72533f13ee1a1
 f96cab94d9f0e0000dfef8b9fce16bcefd23679443cc8ba8f7811a55ea5799ec
 ff4ec1cca4746e33d1205ed434e1e2ac9cee71fec477b032f56d3bde577626d2
 
-
 # Contracon Ransomware Affiliate Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-20
@@ -437,7 +413,6 @@ bb626ee6b8d82368f9e4cf08903d2b61d386303aa2ccf979140ce1c79268aac8
 caa02afea04053865a394aa270cb44fac77d4e054ae9d0dd85d01e73541e0f3a
 d99b72010c75b7cd1d90faee08c330d84364e9a846cc9f6232941cef4162c288
 
-
 # STRUVITE TURNTAG ICS Malware
 # tlp:clear - Threat Level: High
 # 2026-12-20
@@ -445,14 +420,12 @@ d99b72010c75b7cd1d90faee08c330d84364e9a846cc9f6232941cef4162c288
 185a1e95936d640b034a5ac66ad54fea1de4031b12aa16ebd42b331dc7cd3d1a
 4c0d67fdab92933c689ab94945bdf8d789aaded6ef280a153c5e103a342826d5
 
-
 # Phishing Campaign 20/12/2026
 # tlp:amber - Threat Level: High
 # 2026-12-20
 
 2682455895d48d9f556e96c8934bb1431ddb704ef71521ac78e45a95363b8b7e
 d8ca9a337713675f1dc5ac62574b61d90a48c69522c4bb7703a1bc656a64dd70
-
 
 # FileEncryptor20 (.sorry) Ransomware Campaign IOCs
 # tlp:amber - Threat Level: High
@@ -463,14 +436,12 @@ d8ca9a337713675f1dc5ac62574b61d90a48c69522c4bb7703a1bc656a64dd70
 79b3b8b1760bb33a4040d6c4c7d23937492cc8805c0ed0d65bd0e942ebfe633d
 fdf4a38906b7cfeed467f0701a2240da54c6d7a70cc4591b6379a30501123b1b
 
-
 # BlackNevas ESXi Ransomware IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08
 
 15dc419b7fbeb50c50820a7cd27997541deafa4fa710f074bb657f0149574baf
 5a9b7a0d3f25757aea957713d7e84cabec87597b3474368328a8fd5ed7a12f78
-
 
 # ROMULUS ClickFix & Warden Stealer Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -487,14 +458,12 @@ e1ca462ee6ca141ed4cdba032dc8b2515bc8f5e0c639d3f6f642b94a7053e194
 f11f84b200979d6393850b00fac3ec0d8c26dd227611af750be79a0544236bd2
 f817a4763ad5469fc436db68ca0fccf337d39fdc30b77341b3600f7f4123fc87
 
-
 # Microsoft 365 Device Code Phishing IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-08
 
 81f35c4a218032f44f4681e3f409ee7e024506bffc4446f7a9e7b3ce2d0ee932
 d12b56f405af7fb5d80d828ccd5514e045eb9bfb3428bf77f20deca31ba5c0f7
-
 
 # Retadup CoffeeLoader Campaign IOCs
 # tlp:clear - Threat Level: High
@@ -505,7 +474,6 @@ d12b56f405af7fb5d80d828ccd5514e045eb9bfb3428bf77f20deca31ba5c0f7
 a7912fb62a130f575045c7921e2ff87e6f39ca708195766e19760f53825b4f18
 d7b77ecd7906a5835abcaa0b85f3cf3cfc6bc144ac7ac45bb8dbe22791e59d1b
 dab79d2068818ee65ebe9731d81b1d3318e0150943d818f4a1d5ab8b2f614c54
-
 
 # Turla Cereal IOCs
 # tlp:clear - Threat Level: High
@@ -518,7 +486,6 @@ dab79d2068818ee65ebe9731d81b1d3318e0150943d818f4a1d5ab8b2f614c54
 6119d25ae51d04264384f5d738c104e42596b0774609666b357a43608a48404c
 d3b6065eb001d169421fcd146f64b087055dadebd973d8d69ae2bf97fbf288e2
 fa21558cff3738784fab53f55e28964c4a53c4cf733b0283213a58057b5e9334
-
 
 # PowerPanel Abuse Campaign IOC's
 # tlp:clear - Threat Level: High
@@ -542,14 +509,12 @@ cbd790d052a57d18f1cd58fe4c9887340eec5d38bfae105caf0d222f30a856d5
 d4032e61aa9ef01a5a174a90beffa5a27dd21b36e653ce5304907787554b7d95
 d8ae46604dc4eab411977764bd923af686aea117fb33304520d928f1d382ef0e
 
-
 # Com Affiliate Vishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-02
 
 930898e8b65e9cf4e2595ac4092042a707cca8922751e723ad8b86260655154a
 ea8d30c42e758559e78bd1fe97f8849011beb7f24c7f092a066a5a62fa7fbe6f
-
 
 # Fake GTA 6 Malware Through Clickfix campaign
 # tlp:clear - Threat Level: High
@@ -558,7 +523,6 @@ ea8d30c42e758559e78bd1fe97f8849011beb7f24c7f092a066a5a62fa7fbe6f
 28f9725fc6a701fc5d3e06c5687c2a842e0cdf79b9b2780fb5a804fc006410e8
 3a0c4760dec4fed3e822db9a630107da266aaeffea8a0ccf506dfaa5847bd922
 
-
 # Fake Ollama BYOVD & WinWyvern Rootkit IOCs
 # tlp:clear - Threat Level: Undefined
 # 2026-12-02
@@ -566,13 +530,11 @@ ea8d30c42e758559e78bd1fe97f8849011beb7f24c7f092a066a5a62fa7fbe6f
 42485c12964b6d8000ede755dd1abaa943fcb1e04fceec7533a31fcf835b6aaa
 bfae96434c66546adc94c6742b28cd833ace5b2469f0bec0c0a9c4cfb6446d30
 
-
 # MCH & Caishen Supply Chain Campaign IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-02
 
 123f813b18cf5a3b513beabd52a110e19f1c7834f2aa9b972633b2214c57e737
-
 
 # ShadowCloud Cloud Backdoors IOC's
 # tlp:clear - Threat Level: High
@@ -585,7 +547,6 @@ bfae96434c66546adc94c6742b28cd833ace5b2469f0bec0c0a9c4cfb6446d30
 74fac1eadc619f32aafdf9617c28d9fdf912b1a903fb15964969ec0f4f819a2e
 95c6e9447585670b1a50551c36abe22154f6e010bfb23275fc467d2b20a423d9
 dee79849ee136a14eb5980e9d69ee1d798ef28adb69c74e3ac879c78fd4ebe6c
-
 
 # North Korean Crypto Phishing Campaign IOCs
 # tlp:amber - Threat Level: High
@@ -600,7 +561,6 @@ dee79849ee136a14eb5980e9d69ee1d798ef28adb69c74e3ac879c78fd4ebe6c
 ca6f0ad8012c8dab6e9725191cebeef76a117b60c915426dc3009e7de99c1d61
 d681981fcf5a7214afd7485f979a0dc7780089bde7eecfbdf4017f48e842d8d6
 d84a2c81d20d5929bd63489029f47aade702e311906cc77d8c5d14f3edf06cae
-
 
 # ARTEX AI-Powered Offensive Framework IOCs
 # tlp:clear - Threat Level: High
@@ -703,7 +663,6 @@ fe30bfc2c1517de84618d38838d9731f7aa76571f4a34a01fc680a2496822b54
 feb9d6d6a34037c2821ffaa29bbc2820beb0a90424143ba00fb55d47a93672d9
 feffac4f40d717e8e70174b0199edeca9741ff30046bd737db5840c0c703272a
 
-
 # Custom RATs Target Government IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-03
@@ -773,7 +732,6 @@ f4c9d5d13c1a09533876a02f6fa04831efbf600b05cfb3ed765a0ebde82b0457
 f82c06184ab36e91d28f7802c739e637792c241a7ff2fba9ca24178f12423684
 fb5b0b1d083d6f6afa90948bd1fd1a498b51dd3f6dc7f90a02a2a17818756563
 
-
 # Falcon C2 Browser Campaign
 # tlp:clear - Threat Level: High
 # 2026-12-03
@@ -793,7 +751,6 @@ b6a7be724871ed3e81c986b74d62da8911c82a336c4c1857b35f2446b2d49fda
 e2b6b1becdbcc340121e163b5afdfc5437a480ca132248ed5c7c309c45ac3dbb
 f8b86238e179d88a9979b6f97750a39dda1d07b54d634bc1348fdfb0944a3b92
 
-
 # AhsayCBS Exploitation Campaign IOCs
 # tlp:clear - Threat Level: High
 # 2026-12-03
@@ -803,7 +760,6 @@ f8b86238e179d88a9979b6f97750a39dda1d07b54d634bc1348fdfb0944a3b92
 8245c7e7d944923f1608592f6c3473dcc6e3a3e43df3dd1c6257e7880948787b
 875d0986ddaa51bfb5e03b06df1213cc3bb7966588d6153bdda57f2e3671e986
 8aac187bae71f75fa2dde03dcb4a9279c982182ee8254ae96e7a6626fe4c7617
-
 
 # SCKit ScreenConnect Worm
 # tlp:clear - Threat Level: High
@@ -825,13 +781,11 @@ cf50d73fa8117a758093b1344de41cd6a6ccddc645cdda1fa91a9264efe93956
 d2ed7a7bf4f8ac9c7969e9b3a07ebd4dda0d858f372c876ac0a041611698de9a
 deda7c30d798a19b6699a45fbcba503cf778594df9163c61c2f96bb2d2b9fb45
 
-
 # Phishing Campaign IOCs #2
 # tlp:amber - Threat Level: High
 # 2026-11-30
 
 8c90b2e40855e356cd721f138fae51a82dff163f74ec706969ddbeb3e47a3a22
-
 
 # CopperDragon Sparrow Framework IOCs
 # tlp:clear - Threat Level: High
@@ -888,7 +842,6 @@ f51dc5e1848daee4e607d46faa25033e1151060cd3482ad4439754440d6c4c01
 fa28bc5dfc2c37c3104961f5ca80f590259a27743a8aa327c606fb51452b840f
 fd0861a8269f2bb2fe0adfb4b4610d9675e68474503598f83e87c29b88906f99
 
-
 # n0n Ransomware
 # tlp:amber - Threat Level: High
 # 2026-11-25
@@ -897,7 +850,6 @@ fd0861a8269f2bb2fe0adfb4b4610d9675e68474503598f83e87c29b88906f99
 886b3608d05069d314fa6300404de6627f96b13a95c5633f6c91dfc2a545ac87
 9e13227b24199611ece555c0371e8122dee75aa58a3f92202ab923f38514b43c
 c11b2d8d959b9d24bc5fce5420a1046d61f551fcb50cdd55f118af7944b1c6b3
-
 
 # MSSQL Malware Delivery Campaign
 # tlp:clear - Threat Level: High
@@ -917,13 +869,11 @@ d6e3fd28f479138b336e2c2088ad2e86b7646a163aa453b1703905a4b359070f
 da4128aa5d006e05c58f0d240c2d8e5fb02774b6acf314f1230059c7a3498724
 3f64b0146b323c5716043360e84384a5a197a897f46088df93a910470a29e1a0
 
-
 # APT43 SEASURF Espionage Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-25
 
 862e526a4e519c32b37815bf3d314cee04a60b4cc64457c0c345e27149a0a39a
-
 
 # UNC4057 Spear Phishing Campaign
 # tlp:amber - Threat Level: High
@@ -931,18 +881,6 @@ da4128aa5d006e05c58f0d240c2d8e5fb02774b6acf314f1230059c7a3498724
 
 6ee17554545ebe2c31f1462e2758e1e16b0b5aacef1274ff6c57345b79eab1e2
 30f70aff08c856d470933a9d1f0d8387723ebd7141c0131e85808ba22ed7e633
-
-
-# Auto-Fetch-ThreatIntel
-# MalwareBazaar + ThreatFox
-# 2026-11-25
-
-410 Gone: legacy MalwareBazaar file exports are no longer available at this URL.
-Get a free Auth-Key at https://auth.abuse.ch/ and switch to the new export URLs:
-Help: https://contact.abuse.ch/
-Since 21 October 2026, abuse.ch file exports need an Auth-Key.
-https://bazaar.abuse.ch/export/
-
 
 # GCollection APT42 Phishing
 # tlp:amber - Threat Level: High
@@ -952,7 +890,6 @@ https://bazaar.abuse.ch/export/
 a10a1fe4afbf6bfdd108879a799e11bd1deb9559c489e5320db97ec4733914ab
 63dbf5c5d0ddd45ef16537de417d8199a99a2f3368aa6d354ba4e2f582aba442
 
-
 # APT-Q-27 Golden Gh0st RAT
 # tlp:clear - Threat Level: High
 # 2026-11-24
@@ -961,7 +898,6 @@ a10a1fe4afbf6bfdd108879a799e11bd1deb9559c489e5320db97ec4733914ab
 21498faad7283839d0b055c618693eb2affe910b6e8d030592d92a94cd266144
 e4ce31ca2ba1c1052b5583656137a59432aa0bb2d150431615210525f4ae47e4
 3f447a57f2545fa98a222e86046438eb590678189d79f98bc96b67dc892ce9cb
-
 
 # APT43 SPICYTUNA Malware
 # tlp:amber - Threat Level: High
@@ -981,13 +917,11 @@ a1ca53a9c5cdf99596c2a9f2fb89b2f3a1ef92f326c70445a7a6ee05cb6a0bfd
 c71aa25c1f0b3a5ab3a3cf10650afaf071cd9bba2b2ecec10ba68faf0fef5541
 e12978ebf5e63a068f845c20965d400ca633a31e4df54acd8fb818bfec27c8be
 
-
 # Office 365 Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-24
 
 88bf3f88f466c577ae884b7047f959ceaee11f0fe53167af8f3566fadcadfe00
-
 
 # MOONOAK and OAKBELL Malware
 # tlp:amber - Threat Level: High
@@ -1009,7 +943,6 @@ d9038c05ffa88dc08ad3bde7f5de8f0974e0c8e072ff3ef2870f5924087e8b03
 e079e48181f762a0177b616cadfb8e8aeb2d8cb68e37faa6b646189e07161600
 f3af63124c9de30d113d47e7eab7453f1f6221ddfc1de6b0a10426adb4abc17c
 
-
 # Data Breach
 # tlp:clear - Threat Level: High
 # 2026-11-22
@@ -1022,7 +955,6 @@ cde477ef57ef6f100dcb0242f055113690fdeade8204e0986a3ad257be1fb81e
 ee15c2a54f1bb483f70bf7777ae08d39c8abbbf7f5b1f2139de0ff76ec3e241e
 e7e6bfc3a2d6c3eb0ed6e1f4ade99ca761d517886412da99a2cf4a0626bce5e3
 
-
 # UltraViewer & UltraMailer Phishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-22
@@ -1030,13 +962,11 @@ e7e6bfc3a2d6c3eb0ed6e1f4ade99ca761d517886412da99a2cf4a0626bce5e3
 28f046d9f985e58cbc8b245b54d4179feacecc12f41e2f6594306867ce3e8727
 9e1a679ca45a149d2bd681cbb8ec3b1cc3d271fad51b092a3db5e5642eb6676b
 
-
 # CookUp Malware Loader
 # tlp:clear - Threat Level: High
 # 2026-11-22
 
 e7bc65daf98767646cb1a0e8c3d19cf0db0dce4618a9bcd2d287426cfd2c9034
-
 
 # Fake Google Workspace MSIX Campaign
 # tlp:clear - Threat Level: High
@@ -1045,7 +975,6 @@ e7bc65daf98767646cb1a0e8c3d19cf0db0dce4618a9bcd2d287426cfd2c9034
 e5634f9e2668fffdaffe257bbe4d8eee07c02fb9435fe82c753387f544f87cf0
 566e52d5176791c792a434a1bd30e949ff2a0a133a68cba296b91867e1fd335f
 b51b3d4e170c3c0e1ca43baf5a6e40ff4e2856881fac401e11583cb0aba2235e
-
 
 # Plugin RAT
 # tlp:clear - Threat Level: High
@@ -1060,13 +989,11 @@ ea046b41cb7d15c56c0422277aedd0baa817ef39e780bee56051d56b6b10833c
 f1fd6975b7e736239d355596f0a43e38eb6e437f2b31460a7b92c3f9ad743678
 c3040bd039db88720416a536b6464b31b3f75462405004bbaf21455e37b2c145
 
-
 # CloakGuard Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-23
 
 5e3372db2b25f1e1fda89dcffc574a15702670bc04243f78fa3aa6b35b2f6929
-
 
 # AnimateClipper & Efimer
 # tlp:clear - Threat Level: High
@@ -1139,7 +1066,6 @@ c49dc64559ca84df2716113592b84ada7704e783a3e31b3ab42b531cc835e996
 a177b1e813ebde8a442a52d90cb31c860d809b259d50c9608ec1fc2c076bb343
 a2b0d4fc578e3fc73e5026fb77e2ced8049b8bb770682e3fcf5be9ff23a619b6
 
-
 # GodRAT Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-23
@@ -1149,21 +1075,12 @@ a2b0d4fc578e3fc73e5026fb77e2ced8049b8bb770682e3fcf5be9ff23a619b6
 98b6951a39071cd8db154b045836347eb7ec916c774a856b83e01cff1a0780dd
 f1cd4a32a8462f04fc1c1addcf2ce6afdfffaa840d8ded4c911b40cbd5d0b37a
 
-
-# Optimizely JavaScript Injection (from Excel file)
-# tlp:clear - Threat Level: High
-# 2026-11-18
-
-f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021db8976a9bad40
-
-
 # SlippyNunchucks DarkVigil
 # tlp:clear - Threat Level: High
 # 2026-11-17
 
 7e628dd33aa09877bdda13606de11978743d09e0a3ea4a51dbd7cbd4b0ae8fb6
 fa9e3d0112fede8d31bbf759979fde3f9db48576c69e0e8ed4b5d6f9323fcec8
-
 
 # APT29 Mobile Exploitation
 # tlp:clear - Threat Level: High
@@ -1179,7 +1096,6 @@ c170fda024183645c0aa681149304e50506509c3498bb6b9a5f5ced6aa73e5fa
 183d62d682aea8018491c8559544e8d6a9ab0e1abd05ecbb6c97daa4f438d2b8
 387a7fb768db1350a9788d9704e7a72abe07152734e0ff026af72b417e36268c
 
-
 # Camera Software Compromise
 # tlp:clear - Threat Level: High
 # 2026-11-18
@@ -1188,20 +1104,17 @@ c170fda024183645c0aa681149304e50506509c3498bb6b9a5f5ced6aa73e5fa
 8f8e88c54a9c56174974711eff99b4beb79536642fcca1902acdc3d4b1fd1035
 70b2345302264c41504d59e6a63d6d908969740424b42b7373f10b4c8d74c87a
 
-
 # Linux PUREHIKE
 # tlp:clear - Threat Level: High
 # 2026-11-18
 
 efd972c182651edeedfe2145acef58f9d3bbaecf37efe0c21bab4b65ece59a17
 
-
 # Israel Tax Authority Impersonation Phishing Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-19
 
 f36d1f25aed220e10bf8b2c1718549c53856de958d4985dbf0c50aae98666234
-
 
 # MSBuild Loader and SectopRAT
 # tlp:clear - Threat Level: High
@@ -1216,7 +1129,6 @@ fbdcf1c1ef19a5bef2c9ca43b3685aa5dacd78b7b071a90ced67ead83b736fa7
 e4765f3d293f969916e61c756691868b1c8f530e7e00abffca16b95fec4fdcf4
 e98126909c5d2ea0d1f744ba7be5ff5ac6253f89e6468aa3594b3705813a4c66
 
-
 # Optimizely JavaScript Injection
 # tlp:clear - Threat Level: High
 # 2026-11-19
@@ -1224,13 +1136,11 @@ e98126909c5d2ea0d1f744ba7be5ff5ac6253f89e6468aa3594b3705813a4c66
 814a963c0da480e2449d9b6664480156e1cd6d731014117401bf635badec3a0f
 f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40
 
-
 # Israeli Tax Authority Impersonation - Malicious Android App
 # CyberSecurityIL / Same actor as Yad2 campaign
 # 2026-11-19
 
 25011a616c39141ee50bb694f3861a3a0b23ef3a4f658935c11f5ebff859e9c3
-
 
 # Impersonating Phishing Campaign
 # tlp:amber - Threat Level: High
@@ -1240,14 +1150,12 @@ f7b84b9a94f749f8ced3f0112d0a66894e8bbc3b4aa5592021d1b8976a9bad40
 6a543155893960ecc93a799e9c08991deea37e37a53bf0210a1002f5798c0dd3
 e5104d9a4a6bc6cefe4188b8975154b6b47ec270a062e97fe31d3487f428d7dd
 
-
 # ClickFix Campaign
 # tlp:amber - Threat Level: High
 # 2026-11-16
 
 c9cf86f3a77f3a373f1fd968e7d91d46b790befec3626a2292d243b9c68d377c
 b8974270945045bec7bb0009d5c174296f8e03ffdd8bd58701803e0f4a095bc2
-
 
 # Helpdesk Impersonation AD CS
 # tlp:clear - Threat Level: High
@@ -1256,7 +1164,6 @@ b8974270945045bec7bb0009d5c174296f8e03ffdd8bd58701803e0f4a095bc2
 85b6c424117494d3056e88689dbc94c75e9afdb187a339714043aec0da109f17
 f326201269f1ee2f803ae435317507263bb6e0dbfdeb70bd1bb5446e2e46f001
 06c5c14f043aee3bcc5843b5f50909623d5c9a6239a7c1fba9cddad4111469e7
-
 
 # BITTER PapRAT Campaign
 # tlp:clear - Threat Level: High
@@ -1267,7 +1174,6 @@ e3992f8c945b0761242377cba32d91b0a390c7cecd79478439843d93e6d2b76b
 ccefbdec2718d864d9d33c743aabfcef88a8d7904d1c598bfcf15cf5f3591c88
 569a21b519aaac8c92f653d708ab6ef34e3f38ea967f47e041d1e2425f6a4b33
 411c0b9a2f98b927d806a685faf0c1ab1005647b4816157008892347fb88546b
-
 
 # XLoader
 # tlp:clear - Threat Level: High
@@ -1288,7 +1194,6 @@ be40d790d265afba64626b4e10fa2ff06e80119eb0056974407cf7d8e834745e
 33dbb7d0c78bfa2e124b78409ecc7152a80016bbcccf39e960a2790d1efb8a22
 08aadfcffb61f90b0d3b34758048e0f699f241216d164c82919a6934488a52e9
 
-
 # Additional CheckPoint PHP2Shell Exploitation
 # tlp:clear - Threat Level: High
 # 2026-11-15
@@ -1299,7 +1204,6 @@ c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237
 ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7
 fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da
 
-
 # Gorbag Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-15
@@ -1309,13 +1213,11 @@ bc77054ea7d262fcccde9d6f1df122c1b700b0699679217d1b15ea6570ec3f2c
 9ce0f41d6e575aca81d290b3d0b89b011da4f9b87276b27d1c7de81695d4c927
 583754e5e682ea83d58fbf76ea5c82ea0f2ab5db06e9e52343c4d52f35f0a4a6
 
-
 # Malicious ScreenConnect Outline
 # tlp:amber - Threat Level: High
 # 2026-11-15
 
 d8c57bef159a1f11d24df7625e2ec19918dca72bfb490c946a46509fc649b2df
-
 
 # NIK C2
 # tlp:clear - Threat Level: High
@@ -1329,7 +1231,6 @@ bf83345ca66bdc4bd45ade608a06361d18927dd80351e9a1d8cbe8eda5d78402
 99573a79f393299049216237d0d23761d67f6a8507a7a0cfe17cb30837f68f00
 5d25efba2119f52d08214a590fedb45a5c9fe5e2850fd87e7bca24c92745e6d1
 2a01056369cc691f5bed6bd2654930a81d1bc240a568a0d5b209aceef3b5c9c9
-
 
 # UNC6676 Campaign
 # tlp:amber - Threat Level: High
@@ -1361,7 +1262,6 @@ a79b2ebf6cbb1aa623ff2b6cb1dc4523d6a890a5c1ac6407ee85bf4e443e04c7
 ade226466ffb80006530d7819f582f07d57fc556635143ec167af6529a11d3ec
 b27cf1261f52d0ff54f5fdf9b500f743a0fff43754a3185e0ef9f3736176e881
 
-
 # Qilin ESXi Attack
 # tlp:clear - Threat Level: High
 # 2026-11-12
@@ -1379,7 +1279,6 @@ e76fb9cf2da75e963e4d00b48500f59fa6a0e7d21915b8c54ca3d83c52b9d43b
 54f36b39e5bcee15acc530d70c173f26a1e1d7a62e866181d8a68309b4660928
 e72c118c2e973ff85465ca08b08d9acba33d2c8446138354117603c78057b5c5
 
-
 # Malicious Claude Extension
 # tlp:clear - Threat Level: High
 # 2026-11-12
@@ -1387,7 +1286,6 @@ e72c118c2e973ff85465ca08b08d9acba33d2c8446138354117603c78057b5c5
 ecb58cb29078d9646ad1dcdbe51526f2d9cfea06be5fb2ab183e8ecc3ab6bf15
 22f682d9ff55264e934d0f43fcfbb46d58be5cfb8fe1b3a7cbb38fe089c818b0
 aa1e6d4734be6c53d7c2b1a0f26b17e710b0ac25bfc65dbd58e741a0fcdf31f7
-
 
 # NetamLoader APT Campaign
 # tlp:clear - Threat Level: High
@@ -1397,7 +1295,6 @@ aa1e6d4734be6c53d7c2b1a0f26b17e710b0ac25bfc65dbd58e741a0fcdf31f7
 54f813b484c176a2f4ab9badad3a75bc738442090e60311bb55ec4d57a82ceb6
 57bfc4966d8f7137c94d020f8abd412b680e9fc9e41d45274afd4a8e9c076e5c
 ad8c0958ca194795153979fc9eb3edc4795c5db6fc306219061f8423e6d1fde9
-
 
 # XCPE Botnet
 # tlp:clear - Threat Level: High
@@ -1480,13 +1377,11 @@ d48cffc6d7e7c06f2d3db34ce6d4a53d5c25636179b7087a1e762f5d6bfa07f5
 f2ed4a40fbb21d0560e82bdd2e85e825970d32052348241b487dd93191ebef2a
 8cb62b3a9b74ca8b907aef7d83fee65f3ab80e0f4acbf4b2415ea1c2a6caf796
 
-
 # Phishing Campaign - ScreenConnect RMM
 # tlp:amber - Threat Level: High
 # 2026-11-11
 
 badff19ea31d4afe8c5196ad33344d8d65b62fc00869c07cd709790b91ab991a
-
 
 # VAPOR PANDA
 # tlp:clear - Threat Level: High
@@ -1495,20 +1390,17 @@ badff19ea31d4afe8c5196ad33344d8d65b62fc00869c07cd709790b91ab991a
 3fb5a9fb3e2cb1d6208966bd4e55d10282d19c7250d827efa560463d60a12ee4
 364251838edfcf5ef1107fa692da3c5bd9a540482449f645992830134bf807ab
 
-
 # UNC7257
 # tlp:clear - Threat Level: High
 # 2026-11-09
 
 adbc595d949aa24ee0fddd7cb3afdd93a835b1cc6cc869b8b57b4c5c3f3664db
 
-
 # Operation FlashHole
 # tlp:clear - Threat Level: High
 # 2026-11-09
 
 0c6064255c63dcd447176c25f7cd6971f88f9992780e3b36509dd1be7684d4f6
-
 
 # UNC5792 Campaign
 # tlp:amber - Threat Level: High
@@ -1517,13 +1409,11 @@ adbc595d949aa24ee0fddd7cb3afdd93a835b1cc6cc869b8b57b4c5c3f3664db
 5a8fd7972c33dc658b8e4b62c078c4a0a9eed3b635ac03fe1112f7799a671b42
 6e77df834ad2cabe9ec1c9532730bbe457512fee750198c12f49b11680bab27a
 
-
 # Phishing Campaign 10/11/2026
 # tlp:amber - Threat Level: High
 # 2026-11-10
 
 bfdbc57ef5a36f24b00b9f629418688827727749192b9171d4f4a1f04047fde7
-
 
 # Fake-Download Campaign
 # tlp:clear - Threat Level: High
@@ -1534,7 +1424,6 @@ bfdbc57ef5a36f24b00b9f629418688827727749192b9171d4f4a1f04047fde7
 ab2c2dd37fdcfe1e7620a57f98c80bd063258bea145adc0cc6a0f8b1e24c6a8f
 452a210bba4c8d08f7cb7733a816d7220a7fa570a469aea0a997cfc8b594b6a0
 523fb81fae0c7beba7b5171243cc0dee7a4d04ae0483be9172eef2394a5a2152
-
 
 # TRUST#GRAFT Backdoor Campaign
 # tlp:clear - Threat Level: High
@@ -1560,7 +1449,6 @@ e98949a8370c5c3356a8e97f49a2f963a6126b917e1bc653890f8c79738c981d
 2dfa9e708fdb92e5d36080065f978e33a692c0fe813a75be9c7cdff03be51b6e
 9215d17e5138cee498bb529e69b1cc7267305136535025e9b49fe173cf648720
 
-
 # Marsalek Infostealer
 # tlp:clear - Threat Level: High
 # 2026-11-05
@@ -1569,13 +1457,11 @@ c70728c7e1bb1369152817d732ae068c0cd6e3356343ca5ea3a916acdf6f3b97
 98f138624ea96313dd5803356dc9428d230e535b5e775ed7cb4fc6dfd8397ab4
 ae975e468c26c67a2618d0da28d671c1101d01979a10677abe658a7b40f221be
 
-
 # ARTEX Financial Campaign
 # tlp:clear - Threat Level: High
 # 2026-11-05
 
 c7a884afcd7f91408921890d9617bef6bfac3dae992bc25bb9c48c0395a60842
-
 
 # Yoba Malware Campaign
 # tlp:clear - Threat Level: High
@@ -1598,7 +1484,6 @@ ab0a820aeadd0bdf57f5538022711743489a486cdbf5d0ab3ac1e754350d4eed
 11aa145902643ff296fddc20c8ab19733e0fb0f9e972eec135dc551e667ed6ca
 00dde2347bba03245fe7ceccfcb26a251c3afacdae28b1cd157e2dea495014b6
 
-
 # CNCMachineRMS RAT IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-04
@@ -1611,7 +1496,6 @@ a270ce8c4ab1a4edcc474a24c5fb5fac239c48ec961a63df972ec40f0d6fff77
 3e87cda06f72dc8408483eb497d894de6fbbd47d365ac4d0e763d7a71d9c1125
 84190634766ffdd987d8935426b8a65aa409768ab85fd5ed9608f7abda95800c
 
-
 # PuTTY Malware Loader IOCs
 # tlp:clear - Threat Level: High
 # 2026-11-04
@@ -1620,13 +1504,11 @@ a270ce8c4ab1a4edcc474a24c5fb5fac239c48ec961a63df972ec40f0d6fff77
 823d9e0d1086a5894e126dbff272259731208bd17dc47a0753849ee98818339e
 2214430d1611a20f60cd656025b031d9476c5f2d9bdb421ec5d4e87551167453
 
-
 # Attacker IOCs
 # tlp:amber - Threat Level: High
 # 2026-11-04
 
 b33649706cb69206e7c89265bb8a35fabc7e68447e136290ca6f5bce38dd389b
-
 
 # MALFEX Malware Campaign
 # tlp:clear - Threat Level: High
@@ -1645,7 +1527,6 @@ c7cf2323e4923428984297db7715d75fec5b964fe65c325b53e3fa360f3b8d86
 5c933aa533721fa293b284170dd4611a4d88f88cc89f2d9c28ea4e22305b1f75
 d54853d6be467567d9f22d7f22ac48214df52c1f9c7a503930e901286423044a
 886b84f83a0f760e664046ba40d8c800b7d0cf72190e13ca031ee5cf50f45bee
-
 
 # GRASS NEPTUNE IOCs
 # tlp:amber - Threat Level: High
@@ -1671,7 +1552,6 @@ f7e456bbf71d08afe0bb482b95f26301d7595fc803fe46d39bdd0d18549393ca
 f86953cb33bb0e0575795c6f83527aea103daa547e4abf4cfd571b5de7f452d1
 fb787182f97571b14cc38f23a1a15e64aacdea79274e3ea6b6b8bc236be37db5
 
-
 # Stadia RAT and StealC Infostealer
 # tlp:clear - Threat Level: High
 # 2026-11-03
@@ -1679,14 +1559,12 @@ fb787182f97571b14cc38f23a1a15e64aacdea79274e3ea6b6b8bc236be37db5
 ea928494fd30d88b98141d39a502a4324889fb732e74b44bfee12c72137dd73e
 0e5337a4cc8ebc772bc50f6e79befd1e8efad3410022e050d08d5269733c4ea4
 
-
 # Settra Ransomware Group
 # tlp:clear - Threat Level: High
 # 2026-11-01
 
 847e51f06b8a68c3afa2f7e6768a3f903702aa63531b3292a7a3ab2e97f7ebc4
 93a14dce40a98a2d1e0f53835cf26d91eb39c0aaddc27b2b63ae0803e5b936e5
-
 
 # WildCard Keylogger IOCs
 # tlp:amber - Threat Level: High
@@ -1701,20 +1579,17 @@ ea928494fd30d88b98141d39a502a4324889fb732e74b44bfee12c72137dd73e
 a9fb3b10995818be00338a447a8a4102c0c7a467af4504d9c982ba27e1814e33
 ee9c4a98034c28ab8a9fea5fb6dcc57d47e9ce0c3052c0923e01a93f750884c1
 
-
 # ALERT-CERT-IL-W-2023
 # tlp:clear - Threat Level: High
 # 2026-10-26
 
 118b8305ff432328fb0a7bb8a871800913154fd165c87dca0f2c0d555b3f738a
 
-
 # Winos/ValleyRAT IOC
 # tlp:clear - Threat Level: High
 # 2026-10-29
 
 ca47e13a2980817e7849ddfef70312542ed11efaeba7b1b583161c06a440baf2
-
 
 # Aokigahara Infostealer
 # tlp:clear - Threat Level: High
@@ -1854,13 +1729,11 @@ e63f166df8b9193090f5a8b1f4682160aed887c05f2475f570ec572c7e9e7573
 48aa574f1f0216af385a59188c3ae920aae76c4843b4e03fc4217716bcc9822b
 3d23f491d4d5ada5ff3dae170c223be10d785089f230b97eac2960fc0cf07d4e
 
-
 # Stealthy RdViewer Backdoor
 # tlp:clear - Threat Level: High
 # 2026-10-28
 
 bf41e6af51ccba343098f403093b195fb5f238559f723d4088196a2648fb9272
-
 
 # PHP2Shell Exploitation Campaign
 # tlp:clear - Threat Level: High
@@ -1868,7 +1741,6 @@ bf41e6af51ccba343098f403093b195fb5f238559f723d4088196a2648fb9272
 
 e2529d4afa39ae4db2eb05d5176317c906289abf09660c75bdeec43e54c55aa3
 0c5486f06620e26e316f4b33f318b0d646d5e1133789331aa2fed012360d1486
-
 
 # Spyder Patchwork Downloader
 # tlp:clear - Threat Level: High
@@ -1883,7 +1755,6 @@ bf9445ded122ee5853bb45d69b390ed5a0b36baa0c48adc7a8fa65e526116720
 34e260c301ee81b228d35ac721b06a3aa41fb5b07835078b5b4e2941fef8aa85
 708330999388ad7235dee0920264d88f2468e04d2fb4ef097c479f328f566c5b
 
-
 # Zalmoxis Stealer Campaign
 # tlp:clear - Threat Level: High
 # 2026-10-26
@@ -1892,7 +1763,6 @@ bf9445ded122ee5853bb45d69b390ed5a0b36baa0c48adc7a8fa65e526116720
 4ee019bed7bc98e908b164c6c0ea6ecb3a9ea9a5ddeabea8fe9ae77d639548d5
 ad0d08d54c9bbe2309bb7a8ae92def8a04297d0238f2799764d93929b57cbd5f
 
-
 # AgentTesla Phishing Campaign
 # tlp:clear - Threat Level: High
 # 2026-10-26
@@ -1900,13 +1770,11 @@ ad0d08d54c9bbe2309bb7a8ae92def8a04297d0238f2799764d93929b57cbd5f
 9d5ca4e40dedfcdc58612e741433e571e82151ae9cade617250727b5ad3f7a49
 6e89b13fea49ba2b98eb22fe59e16904e3225304c0a56546bb0c08b6959a8790
 
-
 # Phishing Campaign | 27/10/26
 # tlp:clear - Threat Level: High
 # 2026-10-27
 
 3c2859567197e7e87ee02b7dedeaa93712867d00b9ffc2190ae3daa1a23cd0e1
-
 
 # DarkBlinders
 # tlp:clear - Threat Level: High
@@ -1949,7 +1817,6 @@ b24a0c29134800dad72021e22d5ead99fa941722526807f29c131f6fbffa5fe2
 48e6a4196bff405b8b8ef80dcba599b93cb0428f3e587da90be6020e2337c83e
 6ec2c97eeddf741a2f8dcd7b4c720c7f5a3f7afe5205ca1cf1e62d9199333e4b
 
-
 # PaperCut AI Exploitation
 # tlp:clear - Threat Level: High
 # 2026-10-21
@@ -1957,21 +1824,6 @@ b24a0c29134800dad72021e22d5ead99fa941722526807f29c131f6fbffa5fe2
 6dca0ea8a52a323b2ae173ef75d7ebb1cc6f909c855e76676a6478b9e40fb861
 14779d0d7ad6be3d7bf9ed78e4ab6016f22dfa7bc8b5d9c43b56011f7fe2ea19
 c3f7109963b9599eb93fd9a97a4ffa38e672642b35b33608d69e6bbf9f19da4e
-
-
-# Auto-Fetch-ThreatIntel
-# MalwareBazaar + ThreatFox
-# 2026-10-22
-
-<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-</body></html>
-</head><body>
-<h1>Gone</h1>
-<html><head>
-<p>The requested resource is no longer available on this server and there is no forwarding address.
-<title>410 Gone</title>
-Please remove all references to this resource.</p>
-
 
 # UNC6984 Campaign IOC's
 # TLP:AMBER - Threat Level: High
@@ -1982,7 +1834,6 @@ Please remove all references to this resource.</p>
 bc4fc4234bca2cb1c1d19db81d8e7d876bf504f763ab3ac8db48bd028dceb4e9
 e1ec8908d5a9908f3f09beadf7c08a464bc902ee6e9292037c32f83b34ba09bc
 ebab27fdeb1eddfe403cf9cc3b5aff9a1b244976d301460365c4546af5e06d7b
-
 
 # UNC7017 IOC's
 # TLP:CLEAR - Threat Level: High
@@ -2002,7 +1853,6 @@ ebab27fdeb1eddfe403cf9cc3b5aff9a1b244976d301460365c4546af5e06d7b
 b360b6db0c2b668317edc1504a7c39ef047f0d925c8f113b521f6724c157ae21
 d167bc898e856da8a4003cb4dfc7de55fea109eee3cd64fc8999710314109464
 d7cfa659d224928e7b72c806dcf2169594d993ecf6422e6efcdcf251190f2e7c
-
 
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
@@ -2764,7 +2614,6 @@ ffd41695457a2fc2abe85c553553f3ac0603cf2669604b5733120b794adbd818
 ffd47c59a9960a293002c4fff481f613892599191356589eb7b6950ef7465918
 ffea3070af4b850efe2136558323c5a249664774f1d3b9e5b2bfb7233c5ed554
 
-
 # MATCHBOIL and MATCHWOK IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-19
@@ -2821,7 +2670,6 @@ f4f6beea11f21a053d27d719dab711a482ba0e2e42d160cefdbdad7a958b93d0
 fbe4b82d3271f96780704fe52eb63af6e8a8cbdf392669f442833286d1d2823d
 fc38b9a99402360f4e8061ae2e5b4a941b401b5505f7e718ac5fc22b5a36d737
 
-
 # PEERSTITCH FortiManager Exploitation IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-19
@@ -2832,7 +2680,6 @@ b9fb0b27ddd59b58d3ae53c7227298a3e0de1e6f868b9429ae21533bb9cd1e70
 bd064244dad748cf2a44074bee56f5bfab4a2b18ee944b75d1b3febd4c1fe02a
 f84eea718526706afdf2d1a2774fab76ecb11c18fb61995a37be8249c5e379ab
 fc1b10c58057ef9f1f9a1e2a3d4a1c89f43b0ead451398c70ed7a6e0312b36ee
-
 
 # Aoki Infostealer AI Credentials IOC's
 # TLP:CLEAR - Threat Level: High
@@ -2856,7 +2703,6 @@ c533570fd7cd7eaf5478317b03ea5750d03797aa4d11ebd96555b6cb708c63f2
 e374f9ff5094f728528efa566c3de1b7fea7d95f497242a01fffa6c70b5eb768
 f779314b1a5a0b297fd4e2a5f9c1e40d387b3e7c401d42324b556a70f813840e
 
-
 # AI-Powered Linux Campaign IOCs
 # TLP:CLEAR - Threat Level: High
 # 2026-10-18
@@ -2870,7 +2716,6 @@ b1e82c6b0caea177e8bb71ad826867f509c65f0a43a651b50253e7c726566eac
 d73186cea6cf2cf3d48c09139a9d15521365aab675787b4e7a6f81767331c9fd
 d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa
 
-
 # P7 DarkSword IOC's
 # TLP:CLEAR - Threat Level: High
 # 2026-10-18
@@ -2880,7 +2725,6 @@ d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa
 92c7d246d2c163c076f783dcc19f87f5b9b9ac301b106b87a7aaea9346ce0052
 eb6da327d5e456a594a066fda2140234ffad305fb204556477718dfce31afe81
 f9b3ea20bdd1a8650d31b6053c87a1d684ff86a64212662f1850f9e67fb5521b
-
 
 # DRIFTANCHOR Espionage Campaign IOC's
 # TLP:AMBER - Threat Level: High
@@ -2961,14 +2805,12 @@ fc29d26e1455a62b469e4276f3e57b48c307b0d487201e12cf2730ed847c083b
 fd38a7d6ad5e2a932c6a33fd0fff18a3382396fa59182703a9a390ea377aef08
 ffbb1c288826f192260fb513763b8f65a404b6447b4cda98ee9167414732f246
 
-
 # ARMORY CASTLE Exploits BeyondTrust
 # TLP:CLEAR - Threat Level: High
 # 2026-10-19
 
 1f19b9a27d79c11bda00a1e8faf74a7fdd683d38ccef1b60df2fd0307e3aa462
 dc14e215269a93fdbc4c1a80b984c23faf7af0911c6dbb85309796a6f2ae95fb
-
 
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
@@ -3178,7 +3020,7 @@ dc14e215269a93fdbc4c1a80b984c23faf7af0911c6dbb85309796a6f2ae95fb
 6fd26c17326c16ebc2119db445f85b6a0b957dfc87e0470e664fe205465d07fa
 706c3b12e8be63504ef14663eb7084a2d14587419166918f2fe32cfe55d78ee8
 70e339bcf38b2d79774daa135ec598f2ecd99c6ec1cd9e810bbf005da9aab64d
-7123E1514B939B165985560057FE3C761440A9FFF9783A3B84E861FD2888D4AB
+7123e1514b939b165985560057fe3c761440a9fff9783a3b84e861fd2888d4ab
 7132e9bbe26cec25787d57210c1cc8eadca2d5e10122297ca99c2951248a6ef5
 718d3907daebcebc65c36c06aa3c9f8d856f41b77c43e809379a1fbc4a5bf91e
 7220623e993c91a35f79f9f039426863c0cc0fb41bdca2168c7402dc549d3c8b
@@ -3440,7 +3282,6 @@ fe9e911b8e64ddbd16b5ebd2e17c450fca2b0eacd90f11de48fbd00d45f7bea2
 feb4dda27d64c947d307ac225bf278bf304169a50b3eae2eeb4e4583ba9f39e2
 feb9442c39619d7bb3ff29de8e1d4bebceb1b24f8c0a63da2f2b30a1023dc94f
 ffc9adcdec20e97438ec1a46c7f08e76dbaa90b0a4b7de03291d90b791885583
-
 
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
@@ -3818,7 +3659,6 @@ ff01fe3d5ad23ae0591e90d6e8d9e3dc38964a66b0b04ddd75f2b213cf1bcd70
 ff2b8a9b66704fae8df6f985888327ed26bdcd70a260d728964f674395b1627b
 ff5c2408081823c664f142b8485746d74b313f3b14469d5013b88561d3320537
 ff9c8f57fa3ec4c935c343bc636dee3253e6b6e4dbbd0d64e7898f0c7f7c5598
-
 
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
@@ -4198,7 +4038,6 @@ fec3620a0ef5d439a6317b453eb0a459c521fdc1f6d61410466b867b8cb6a49c
 ff49f74421a908b1ff2a4537d8607f71e68359eb7d4c4c2c96562f79137217ac
 ff5925625e64f3923bd14035e9e5e41111857a041564662d0d7c1b4304037b22
 ffa95de7dc4135c46407f91e1c84261c6cbf53a47088a599b840b1be565fe694
-
 
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
@@ -5100,7 +4939,6 @@ ffa2591c5c51a3a8186e141da0d700bf763a606e1557a2e54bd2a257f113d723
 ffbfda2b701f97bc5124e626234c848564185f6133ffaf007d87b94b99360c62
 ffe41fc861960cee3f0d74c1f28a308fc80536420d2109efffe42e6503526c9d
 
-
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
 # 2026-10-16
@@ -5621,7 +5459,6 @@ fe48a7a96703982e428f01273597be2e8f98393bd951969e9b9444fe52441ba7
 ff681630d707f5903ea3d75c36f2bb87b2156636907268caa2e512032f5e6bf0
 ffedd56a8e053aabe3e1fe016e2e3551d620f056c559bf41201e786f0425375a
 
-
 # Auto-Fetch-ThreatIntel
 # MalwareBazaar + ThreatFox
 # 2026-10-15
@@ -5883,8 +5720,6 @@ fdc7fdbc7a64f030002b16436cc2fec5694392a8da77751156a8c28039474c0f
 fe12480efddd9603004a4165265e57192242a79144b124a936bfe95e66de2cb4
 ff6556ff06e466d1d377bbe6a1efa6dcfc84fa0f23dd8e2ff1014fd15e5e2a6b
 ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
-
-
 0000000000000000000000000000000000000000000000000000000000000000
 00005636c57566543b08e8f453c4e977f02b10b87803b6134365caddd5c09800
 00005ed250d85fc47e4c3883b8e6179a9888b8140acfeb94a40edc36bd523adb
@@ -5925,7 +5760,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 0021334fe2cc2a12a56a657fde18134bc50c60befa630360aef3b11472bed472
 0021410301049ec24e82383e18d91e9d5a48f3bcd652a202b3b8575027024ee7
 00217aad1ea24067ab6b4db6fa4b8f23d0f0f2fcde90b144e0ec5857af62e908
-00218B08FB18D8AA987B1AD21AB5A3D6D32D4C82C485AA6FD2DE7A6A5B5741CF
+00218b08fb18d8aa987b1ad21ab5a3d6d32d4c82c485aa6fd2de7a6a5b5741cf
 0023baf38263857e32b8cdbeb25ac2e95ae25ccf082d193f187ef8fc192f930b
 0024b1f9fdf4245f876e809006f34a59921717f09b11a3a9902c86538899127f
 0024eeff7a3739674fa0c70d7ede07f8b763a795fe05e3908e058cb1d10ac2c3
@@ -6310,7 +6145,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 019dcebfb58f32a9a0669c9c150afc81e5d1d37e886bd9502f77af88b15e7732
 019dde812d325a186e03c241faaa468c6440b69282fdb4ebcbab41c531d343cd
 019e0ded6cc8e5524f78fed06f17c3ac00222b5c0204a6ce2691a2775699846e
-01B5F7094DE0B2C6F8E28AA9A2DED678C166D615530E595621E692A9C0240732
+01b5f7094de0b2c6f8e28aa9a2ded678c166d615530e595621e692a9c0240732
 01a0f9ae6e548fe5b203afe56e4334d28bf951881855d9cd857e9eaec6c14e02
 01a12e473d3e700644aa0a808f5d655033db4c4cbcbdadb839741c7aafab9042
 01a2033e54c2f3d30da2e197305e43241a4b2fb87dcd37a158dd32d9fe992c5e
@@ -6540,7 +6375,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 02935d1ee143d4f585cf999a146e1a4c208dbbb685b3493f454e390800ab3248
 0293f18506d1ee560edb08d31df755429c20f1401eb0adf57a364f310dbb25fb
 029408279ffb95072a4db3e897ee94d90e596acf654335900559256c6275a393
-0296E2CE999E67C76352613A718E11516FE1B0EFC3FFDB8918FC999DD76A73A5
+0296e2ce999e67c76352613a718e11516fe1b0efc3ffdb8918fc999dd76a73a5
 0298b368f84837c39e3361517e0efc6ff0e1e25e17cdd34cfd297f15f4a149ff
 0299597a0ef79c75cbfb77335d86115ebff420543174211be7e8fa9a1d0f3e24
 0299a6526280a968671dd228fe63fd9523487caeda3c7dda535cb1121d1d2e3b
@@ -6816,7 +6651,6 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 03c5e69e23780d3e10b07c8cc1d0c70211a7a159430c5ea8fe31b881cc26f8a7
 03c648008662b84e8cf78758ec0867e0d3833b41f82a265e21d91d289fd9a66b
 03c77e109a9faa3e99b0f3e9b83eea4f5f7f030662c08c374cb37a04e92c74cc
-03c79dd9257b1acee60213e82718b19e22bc936781804690a315c4cb85638c22
 03c829f0fdfcc02d3ad8517d2476ca95f57c85b32797d4187c2ac3db5c65cdba
 03c8563c4faee3dc3e77db39f7d151b6810f65f5cf0d00af73d1d895a86b35a5
 03c8932f50c4f2b9140ecc5baa6418a6552246ef740d72b589eca06f0ff83e25
@@ -7546,7 +7380,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 069f2d3a7f0aae4b38b89f6c8376e90e649ee264397e9ddae1cf2e250aa9bb3c
 069fe3ee8f7fa8877cf01478f42b51c0ad071abb7a79e267eb332cb7f066924e
 069ffbb33fbc48183be0d0d17bd420e6d4383f80200c546e9735b7a52750c5e2
-06FFAABE4A1829177F078D1E6AD6BBC6AF79D16729ABCC8A21E4EC854448BB3D
+06ffaabe4a1829177f078d1e6ad6bbc6af79d16729abcc8a21e4ec854448bb3d
 06a084722d72aa9e7e49a72e2c2584b9c8f4566c55e8db6521da8cf367a2b8c7
 06a0a243811e9c4738a9d413597659ca8d07b00f640b74adc9cb351c179b3268
 06a18fc06425111a95fc85c16ff679538a66c9fed00c059261856c519cb1ad73
@@ -8179,7 +8013,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 09094d44d1ece2ff03cb98dfd22ec4fab80c83d344caeb20fccdee8108089c9d
 0909ecc86f8a89831c9c229de91b829aba6cb54685a2478f89cc04376b13488e
 0909faba191b7f68cc08f8fc4c4adeb91224086fdd79ce5b050811747afd00ce
-090DE75B51DC027660710E168C516FA0507E30FCF98D4EA2790395E9AB5110AB
+090de75b51dc027660710e168c516fa0507e30fcf98d4ea2790395e9ab5110ab
 090a30252991830596c75a945885ca3100d7a40edf4a16d78abd5bbfd90ba268
 090c8086b53871ee6d129ac39d9ad0f8a61a5d7b6bd24f471499271dc9376d2a
 090dcce5eaeda80bddf9c6a3dd58da737bdf6bdb904a995eab142c37b32a26d5
@@ -10749,7 +10583,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 13464460a6a916cfcfeba3f29c7d16708bf4ec638af94b0a3b165c5ccb994eb6
 13467dfc0be4aa390a3b7b4873835c3cbcaad56e14e47545d4b205fedd86e662
 1347e41fd5ac4631241dbafc944129d817b16072e95cd35835ef4257cef2302b
-134970A4894D8C7CFD33A8E26F8D4FE1397CD249D0D864F7E50530C051C1CF8D
+134970a4894d8c7cfd33a8e26f8d4fe1397cd249d0d864f7e50530c051c1cf8d
 134b5d9d8b65e72c69ac7ec28f67cb41a23554a51ba796e7f22c43787bc110bb
 1352314ad02728e8bd9a2c847431351a349836c070b496b606118cbc9e4689e0
 1352fc1e651300138b7f5cd431dac11935e54639f8c8b3f87fa9ea6937e6a07a
@@ -10832,7 +10666,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 139b70aee8e4aa8b0f7ed08410d831293a14fc029520a68afdd325091375f5aa
 139bba30f419dbe42d9d9c887035de9504495c5e408c88a6f5c802e5ba8c5f75
 139d50b674112ca42a6f9e2aea789d0a1f3bd64e7ed5584d54bbfa6c7a418f72
-13D6D4FD239DB44ADCF4E9D8A578DB3B4B5A75D5D70830AD888ED79D522C1258
+13d6d4fd239db44adcf4e9d8a578db3b4b5a75d5d70830ad888ed79d522c1258
 13a1264ffcc8e8ed54f849db376330ca634c3312dd1ac12e7244f6705024eaa2
 13a1587305880da5fbd956cf9a1353a336996a66735f887004e38ed65b2f7ff1
 13a2e5a75a8af97bb542173f488c7c7f3f74a277181bfee96a6241733165c214
@@ -11800,7 +11634,6 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 1764d4968ce85a5a5eb8e8a1f6cc7a98421650a59761d0101a9c16a555fd9384
 17652fcaee707ba0ef407cdcffa68b9aabbc142685731f0dfd4f869a35f5f653
 17656aca1c190a55dea8214350ff395b8a13b314d2f175cbdebfb79ed08cf215
-17661A7D0C3DECA24B2EF18F48D61326FADFBF0069D045B5D51F294526280C53
 17661a7d0c3deca24b2ef18f48d61326fadfbf0069d045b5d51f294526280c53
 17696e35ce204900471314b5d04399e64a9da2f297e897c79dacda87b4a2b96c
 176a624edb2a258fa663313b21e82734186b63be253dcf4d625aef427a388a1d
@@ -11855,7 +11688,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 179cfdbd65f960c0b9fb37197d7c140151289d9fe1e0672b23bc0ad426338748
 179d8daed05837ef5834e58dfda966e50c5722f3a090b38f6d826f832a2720d4
 179fb8b969e13d0a7c0c3f362db6aeef41359b4073887694d975aa71e3c60c4c
-17CB794E094D6CF35A700C399316360EB20EB235BE61377FFD6DD0022AC3BB5F
+17cb794e094d6cf35a700c399316360eb20eb235be61377ffd6dd0022ac3bb5f
 17a02bb9eacbde8ecff840ae6495e1999d68b5a3c25b5d82658348fc40a2ae59
 17a05c09e0000294653d7e9ecb38e36b14e14f3fe371a2f8273535b2dca0c655
 17a1e6cf33fa5f0a7a417b97da8794c90b960c16af090586055dff9132954574
@@ -11962,7 +11795,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 180e93a091f8ab584a827da92c560c78f468c45f2539f73ab2deb308fb837b38
 180edcf6fd4bb0e9f0ac014bf170c5807a03b05f157d48acb179dca7187ef4ab
 180f08eec33e60dece5478838462052aad8ab51fe07704c6de48685ed4cdc497
-18101518EAE3EEC6EBE453DE4C4C380160774D7C3ED5C79E1813013AC1BB0B93
+18101518eae3eec6ebe453de4c4c380160774d7c3ed5c79e1813013ac1bb0b93
 1810cef88ce865e90eb6466a4b78d36bdee10114cf7936ca7b803bbcc1b33ac8
 18110f785d235e450e06440028e4a31580af4ecceda0f5275630fd345e790abd
 18118d7a76d13a5ae1e4f85e1779b5abc8b8df95a3764cd3d0ae23073a96ac72
@@ -12392,7 +12225,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 199f2c306357b2fc3f3631f30bb647a6d5c8001925de6d775d1cae5b7cb0f895
 199f3b730634be3c5259ec80111f7ac2b20e61e122dc56bf7516b75b965aab57
 199f4b3eb6e198f62bfc112ecd2528b21203c891df86bfa71011dde22d42c54e
-19F1EF66E449CF2A2B0283DBB756850CCA396114286E1485E35E6C672C9C3641
+19f1ef66e449cf2a2b0283dbb756850cca396114286e1485e35e6c672c9c3641
 19a21f96ae3d3cd7fc0944aba895256186fe8867be4a7bc0f07152e09985eac6
 19a22f2df546a3726a4be2221887a84feae024877975d00474504a476916150b
 19a25e589d1a5546041da3ee466244d8ccbdac74df9f7b318bad9b12ec31577f
@@ -12488,9 +12321,9 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 19ff02105bbe1f7cede7c92ade9cb264339a454ca5de14b53942fa8fbe429464
 19ff068a633d5bf3fd08f192014f55fdb4e18fc916c4d1246ee97d2f7a91be31
 19ff6f8df881b811dc4719e6a8c2b91d94323f7f2b05cec93f5c11d0d8e61143
-1B2F1A757B715D1680A91886CFA23A530E3C52FB682C0E3E4D385EBFBC6AE5E5
-1E74CF0223D57FD846E171F4A58790280D4593DF1F23132044076560A5455FF8
-1EF6C1A4DFDC39B63BFE650CA81AB89510DE6C0D3D7C608AC5BE80033E559326
+1b2f1a757b715d1680a91886cfa23a530e3c52fb682c0e3e4d385ebfbc6ae5e5
+1e74cf0223d57fd846e171f4a58790280d4593df1f23132044076560a5455ff8
+1ef6c1a4dfdc39b63bfe650ca81ab89510de6c0d3d7c608ac5be80033e559326
 1a0105cf570308597af0ea76b9eca74fc24b6f84b41a406ef96a3f24e82e6167
 1a01ad25712d306f27f526332fdccf959f2de53207b54e4e80f60faa804d6cb6
 1a01fe558be7b66c5c92ea16163af97012a52bace1e1543b610380852e7accba
@@ -14414,7 +14247,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 21985e3d059a614a556452b22448e8300bc509c3885ed5761326905cc8610fc3
 2199898fbd1991ba459e54b91f01c0834c9819ad84ba2839c285135836ed7aa1
 2199efc51ed28df18b323707931ab33ded5cb3ddb090797b76e87db9b38def84
-219FB90D2E88A2197A9E08B0E7811E2E0BD23D59233287587CCC4642C2CF3D67
+219fb90d2e88a2197a9e08b0e7811e2e0bd23d59233287587ccc4642c2cf3d67
 219b31b9527c6ee529021a15017c007a54f94ea52d1f8bba9b983e9546491201
 219b9621234e5c12f64e4482f5755be4798015d9484ddbac2a5c426aa3d7919d
 219f57bdaa806eaabe251510ce1d24bc59fe963b5d88083d5398cb1c24e75a14
@@ -14680,7 +14513,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 229c4e60a1aa8cf8a2db497d970bfb786c832af427398923c21d3ad42698cba9
 229e0998d76c931428c415810e98c909b07d2a3cc7cdbe41a1775154f0296561
 229e38d5c7989e3dfa2ccd5b3a4ea9412ec35038d6571943945a9ad68ef229ba
-22BD09FBAB54963D4B0234585D33571A47A2DF569DBAB8B40988415AB0A3C37B
+22bd09fbab54963d4b0234585d33571a47a2df569dbab8b40988415ab0a3c37b
 22a3ed2d3721450f884f4c219e3afd7a36c571d65392534f38787fca605e328c
 22a63cb13a82d2816c4cd775fd92935f166e89861d98148df6132cdf0a260daf
 22a7183a59a6dc4203686d5482928fc587c5fd4db20949d599c09e75d01d790b
@@ -15833,7 +15666,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 2772367ba92f56742707532f951856c2525f31c8ca0a92412e957774b7c90e21
 2775e7b5162ad1ba82f062c12c067da69d66a6113960a1bd2dcf6024bb0ec03e
 2776db94daae85ee1013c8274828d48e1c08705a690fa953f22209830b7618bd
-27780C444A07931BCE57D7E6C596689D5B0B3E27E685DAE41E9E85614B4354C9
+27780c444a07931bce57d7e6c596689d5b0b3e27e685dae41e9e85614b4354c9
 277843000cd068923fc67507fae90af4a1fdea4803dd457593974953791001ff
 2779033e8c0bd3d1c2332d1a4c498b09d2eb090fff10a5aad7adbfb3a5231d72
 277976fca3a0aec1f4bcd1c283190db2395d5a089b742fd7571fcd55e893f71b
@@ -15879,7 +15712,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 279e025aab49f8c483721db1ad30d77e5f6adfcc3322f3b9e7a2494b0fe14786
 279e14ad7bad135f7b63e17c355c969116c2db600967061bbab107f66d62dbb6
 279fa88c40a4d0036aef618c8a445f5936727418835394908db0f1b4507d89ff
-27AE97933A4DD955A7E928BE0EFA361907C088076837446ADA5642BD32500627
+27ae97933a4dd955a7e928be0efa361907c088076837446ada5642bd32500627
 27a244d88400086d97da98337e359e52d44f0ee05e21c025a1a263e44ef25fdd
 27a5b90f604f0a1bd24b163771ce1d0bc87a6c72f939e57e42520d17e4263838
 27a60835e9cac833ed550ab42cfc2e84c48a4fc641f29a57dd4cf5b6dd0ca00a
@@ -16336,7 +16169,6 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 296a72481bfbddcfc395c8e0ed3b6c3c0489530f8c20c90f60c519c4cb73e3df
 296b228b19d74c154432ae9133a88e8b94464ef3d97bc234d1ff711ea73734ea
 296b294a5fed830c2ff1fac9cb361a2d665b70f2f37188b593b5d1401cd6ca28
-296d114a4ddda76b2dd8f2936cfe588ee70777680c62940b5ac66f4aea9669
 296d114a4ddda76b2dd8f2b9756cfe588ee70777680c62940b5ac66f4aea9669
 296f95b5a848e7d90638bef2a4b2ade7721b203a25030e094daa8dfe3f8aa5ab
 29719cbb798026f62bb47f04112f1d3de2fc1eaf469c9cab86900544d72fcf2b
@@ -16468,7 +16300,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 29fcf145fb2958e113b59fc50d0a54f8ca26b10fe22ec96f2222b6d560d17f0c
 29fdc78771002a504044000c410f606372a2b7fea03bd3d5dc14b32457a0b510
 29fdf2b42f60f30e50fd296f4dab72f2f64d748b184ccdbccad6b48be2dfbc49
-2F2EB7C2ED29DA21C11CEEF4FE1A2B13445CBA5FC7BBD668AB5A565FA5377487
+2f2eb7c2ed29da21c11ceef4fe1a2b13445cba5fc7bbd668ab5a565fa5377487
 2a00705cfd3c15cf8913e9eb4e23968efd06f1feceaef9987d26c5518887d043
 2a0179de868a92468d14c225a082437e9c16267ba0718e750b7900435b7ea5ed
 2a018987d8fb348a3e5e05595afbcd4bfa5631b6e0df83219390cca2e5ea758a
@@ -18059,7 +17891,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 309ac69bd7ecb056696d48dd8974dcb094ffc3a6434989603a60e6bc4c8dce86
 309bbb4499fdd586ab9312ea1df17b1de1b1b625e7e45b003f82bd4a01460c97
 309dfe4802b630e6a8f272364889fcf1ec6a29b9cc71db496eb634396d3c69ca
-30C4FF83D5DC3D4C5BE77283DEFCE614F6310339705B039CAE022BDDE72DEC38
+30c4ff83d5dc3d4c5be77283defce614f6310339705b039cae022bdde72dec38
 30a0af0a664e2830ad2f2d15695a764bb7b24e0f813141280e0acf795c92e5ac
 30a18c85fbf3beb4f8cd1940e9cc1dcd78f92f4e9e531f9f3cc615f67b53f582
 30a2ed1f4a2f69cfa902b3956429c079115607c0d560de618099c9a2b239e20c
@@ -18278,7 +18110,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 318526b108539af55ec23b5a9720441d39e944e222e5322455a9845d99d4ad04
 3185940ffe1890653e544476623ba0281e2e33c1b22832fe5f966aa19970adf9
 31862528db0614ef295685fa56317b0a4b3c4b94ca78320560ef36b268d829bf
-318799146F72F9938BF3873F06072FD923F980E05E12264D3392719AD9C37AE2
+318799146f72f9938bf3873f06072fd923f980e05e12264d3392719ad9c37ae2
 31890493973af1dbe3ecd33a59536cc24fa753ccb603372e17a05eafa5378746
 318938db80642bba55af61d6428752465c3a07830eb259594c360b644a55e4cd
 318c01d9dd181cb0103214b7ad6752cdf8fafc47348942e2b6613d64d52f27cc
@@ -19040,7 +18872,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 349d10fe5b108df5174fe47b1868cd56c0dee721545e2e7f20ccc3ffe112bf67
 349dab2f8a35fe80468fa12d155aeddb9f81ae2b94541123e17e56b00e5e1df9
 349f56ab4aecacc374d3b86e28de5c3a0246d7b2475d60d52c4e9360cc87a628
-34C8F155601A3948DDB0D60B582CFE87DE970D443CC0E05DF48B1A1AD2E42B5E
+34c8f155601a3948ddb0d60b582cfe87de970d443cc0e05df48b1a1ad2e42b5e
 34a1064b1713dde3b975e118f3504345fb427e69ebbd8687310535cc13238c18
 34a3445ea5c5bcbcee96a529c63c37663789159626cb987f0995ec1795a5aa45
 34a51a77f28bdbea1ba26142216610de67eda65323418aa7464991b8e8c81023
@@ -20379,8 +20211,8 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 39fd829a11ae7a611ee88b37e5b61cf19e07e6bff7d66b8665426f59d7f047f7
 39fdaaa503065403e9cca7ea29efd9d43f245b8b976cfadd70ddb1d364ddffe3
 39fec39c77cc6e2ba2c37b15485d7b7e6ec51f7aea047865adc414f52422529e
-3E20143E3E6346E09009109C997E91CE135EAFC20496A02B2D5BAD4A0B2A823C
-3E2AE0B33FA71D9DCBB98C39A01C9BB87CB64970819526877011B629CF35DDB0
+3e20143e3e6346e09009109c997e91ce135eafc20496a02b2d5bad4a0b2a823c
+3e2ae0b33fa71d9dcbb98c39a01c9bb87cb64970819526877011b629cf35ddb0
 3a00bc4bbef8bb496e57f03dda49324a24fee4e58b183774164fa29dbe7e1077
 3a02d0d798e8d35555776886d92b20ff38a101c9ef7e0eebc8ce5d259516525a
 3a062d89ebabec4f39c8fa5ea566edef4b878e97696decdcc93211da06d0146e
@@ -24312,7 +24144,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 49fd086e7fe0777d8275feddf46ca197ee932cc9326b6f7b205be9853791afdc
 49fd33d71af8bcb0c9769ddab4e681dad14b749554d714942cea7bd4fd01035d
 49fead59a02626875734e6a3fd4ce76554b912664c77edf9784e59dd8defed6f
-4BF1915785D7C6E0987EB9C15857F7AC67DC365177A1707B14822131D43A6166
+4bf1915785d7c6e0987eb9c15857f7ac67dc365177a1707b14822131d43a6166
 4a02a72aedc3356d8cb38f01f0e0b9f26ddc5ccb7c0f04a561337cf24aa84030
 4a0786caf2f2edc879d13140cc46bbab98238104a975cf86ccde7fe170103119
 4a087a74df20ffa9f4acc2427cea2158f76f32ae85389fe396282c8c44fa794a
@@ -28224,7 +28056,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 59f1f3704415402136c21bb14b9f166b9597bc03e617e03542efe9ffe2897ca9
 59f699db1c6b84d00cdcc47b782c99577df3816748b77d61a2e771e5ec928a7b
 59ff89b695e5a3316a7a4cb12f9cdd033c5c1f2498979836499a2563bf06d5ce
-5BEA5AF5215089D97749D438351D7288310D0B8A472616EDBE1B34168AD1001C
+5bea5af5215089d97749d438351d7288310d0b8a472616edbe1b34168ad1001c
 5a00e737867e6eaeda1c5ea8e959008de6ee2ce392912c02a66089efa0de0e44
 5a00f93541e8b2bf7e2dc16ce2d349c82bdaa77ff3ca2666f622150560871d5c
 5a052f7071b9e66a6f73473244f9b632c19885f9f73fb5871c364731ddecc306
@@ -30897,7 +30729,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 6488ff7929c4313e9d9e0f2e0877cdba39ee60c405851dcb71a78016708b8b7e
 64892920b813f61eab4797bd60e3fc79a810354e2318061b252dfc027bf72329
 64894644ec11f3243050139112181ce79154de393d5e5d4f4596420ee3db1645
-648BFF22A4B0C958E809FFFA911718CA6532BD67E8755F86F9584B0DDC213AAE
+648bff22a4b0c958e809fffa911718ca6532bd67e8755f86f9584b0ddc213aae
 648b3c64a26754d82cb20eaa5bc42b96b0d5874f61bb7130ebaf288b7c4ffe37
 648be69d219bd244a19697285edbf90c52d1dd1136adaa607e3c42ba5f6d45df
 648c1da194e054943eac80b53526dc8322b1a5b02902ab5842c922df59c2a351
@@ -31279,7 +31111,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 660524dc1fe8ee568494c8f11a7da5e55111cb629f98e2b1ee8295c83c025ae3
 6606a963beb709da2d87d685d998e126f2a52efaad64eab8bbb5ba70c7ca5194
 66080279d33cf35c80cfad66261b1229c8dac653dbcd5680100f0bccf1ee2ef9
-6608A475C007BEB136FFE9E76704D37E7A76310CBB86B78C3527B36C9146F155
+6608a475c007beb136ffe9e76704d37e7a76310cbb86b78c3527b36c9146f155
 6608b3f74aa3ca49c2ba346ca3c842c43e2e47b0433a4205b6454f078a20c89f
 6608ecbf703c89eb0426e684ccb15fd18a58afe1e14690b4391d8418aba4f29a
 66091a3921609c24054b61d2d2abc659b6be8e6486743b4536a2c1c75d8d758f
@@ -32190,7 +32022,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 69fd4514e33f514c4de8af969499028a3826dcda629bee6e9140affa4dc738bc
 69fdd76c639755df16958af599dbbe44aebe60ef196e63b312e35be62ce93dfb
 69fddd5b42a2fcf916aaf977b76d43e41bd206d3a44caff534d7e7b9599ff298
-6E7BC331F4783AD99D83D127FBD2B9540AB34A51242FDC7305343F086BE65746
+6e7bc331f4783ad99d83d127fbd2b9540ab34a51242fdc7305343f086be65746
 6a0086c068d2eee2a45e8fca52d3e5c786a5808aefb2f271b7b536e0358d8e23
 6a00d31cfb3aa03c336efe74cfc511ab64d33d8a9402304bef9206aefdb03735
 6a013e9b052b12fc85ff93fbdd47a80afdb4f4bb9241fbdcd506b565f1b4a74d
@@ -35370,7 +35202,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 79fc11e6ed88637cd432f69056e1c372fd31d0722ce24c19f4cb5131e1574b66
 79fc3da9b21349f2c77195a287374ece5a1978b07ca3f61bd12ff4657048d48c
 79fd20df386045437804e494e0e5c9b176fb2aa0890b67a83bc7658f0abc46ed
-7B666B978DBBE7C032CEF19A90993E8E4922B743EE839632BFA6D99314EA6C53
+7b666b978dbbe7c032cef19a90993e8e4922b743ee839632bfa6d99314ea6c53
 7a01c61f2d3d35d911ec22df7ef96210557339e1d67f53d240096f175c35b4dc
 7a0219d5c29818ff0164d22b66aa2125846b8d2d8caf918e7e6f38c0dc8dff76
 7a05188ab0129b0b4f38e2e7599c5c52149ce0131140db33feb251d926428d68
@@ -37398,7 +37230,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 85757208f4b58cdcc94d8e85bb94a8edeeb5a6f74031195d3097b7fa237716ce
 8575df4fd80e6d2b46152dc8ca5fbdeaa16e2b93a8b61ea97df65b9536edec01
 8579180f2f57cb3d7e837e0392f421427d93d9d18cb6378a2ae7c5e9375403af
-857A7C064E236E949AC163743D3680AA1F22CEF8D3313F12C24DF39794F36D00
+857a7c064e236e949ac163743d3680aa1f22cef8d3313f12c24df39794f36d00
 857a410096a54d3468d461cc0d100f6c3de4c09e0ba4d276cdb5142634d1cd44
 857a7bd53687d574906c513adbcff9fecb1269a69756446327e6cee07980e817
 857c5746f5e5e308bd01602cbbdd3eaa316300934d106ab9b53f4c21c74328e0
@@ -37786,7 +37618,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 879d836c2caa1f73c9c7e1d59bfa81bc66e7e3eafcfb8e0cdd8ae6f2d9e47481
 879daa96ac18a98fe5d8c650f71aad182776f96d00209eabcd05450833c8cfa7
 879dd84317070383446e37d5fd07a1c4d30b493a4a4bf9a6d15de20e77ddec30
-87C640D3184C17D3B446A72D5F13D643A774B4ECC7AFBEDFD4E8DA7795EA8077
+87c640d3184c17d3b446a72d5f13d643a774b4ecc7afbedfd4e8da7795ea8077
 87a028420314fda20023059444fb52d2787fd1d3adedda908e70e1901443080d
 87a03bad78217710386c7cc6bd9ea8243b27d8495903a7c3964b0b16d7a97b55
 87a180e1e975b060f55963476f966f3c9afe8e3794cc66ed1702ea909898d663
@@ -38177,7 +38009,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 89feda1d6ac5460644289b9900bbeab3f9f1829d20c3d26b9415773999390627
 89ff7e2e5351a300d66635132ad14ad901072c9987b705cb3525ccb5c40cf8ff
 89ff91a2caabdd5c75de87b3bb7745f43acd276d30f21f11869f8744be2c305e
-8F096174B0DED0A598F634567C618E12808088848CD07EB99CA4AC57A744CDD9
+8f096174b0ded0a598f634567c618e12808088848cd07eb99ca4ac57a744cdd9
 8a01bcb70ec1c101a163c9cb8e074781c1322096f7ae01789f02252854def44c
 8a02d1826b114ffeeafafbe54eb816908b34970356738b8a1e5da5c7e1859bd3
 8a03988c30292d8f652dcfe268e6c8754c2921dc64195cc305ef560c80f315c0
@@ -39231,7 +39063,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 9033a46f756fa5225ed30692317d92b31fa5b23fa4587caa87172031efa25e12
 9033c5fe51820d211bb3d27866149d74aef79bd5517e898d17b7ccba8d3affc0
 9034bc65224fcaebe0eed6e460129e23a038ecafcc6ee2ed86938fb785586fc6
-903638CCECA0718C586739CB822CA396F84693BC3E9B3D07DAFF5C09F0A5B2A6
+903638cceca0718c586739cb822ca396f84693bc3e9b3d07daff5c09f0a5b2a6
 90365f2b76c3a4b667e6497f1c975420c917ab2441334d8e3e276ef206e52778
 903724d189708db9d352e19fc50735fc012cd4ae7e4fa15b7bcfddd5e3bf416d
 9037fb3a4c9df15f3d2197f7b32d320657874bf271094ad0fba0fbbc5679535c
@@ -39735,7 +39567,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 929de4bcb1676227ec16be7f1b68043c69f3c15b4464593967bece79471cd47f
 929e28c42c72fc0de845fa3e77a9aed790b74249cf0700026ee89b1db6eabe25
 929e324f53add02499cef1eceac4da2b6908af49924bcc034f835a05a8945ec8
-92C7693E82A90D08249EDEAFBCA6533FED81B62E9E056DEC34C24756E0A130A6
+92c7693e82a90d08249edeafbca6533fed81b62e9e056dec34c24756e0a130a6
 92a0c2ba517f33e7fd5ad7e177e4cb8cff7318a6648bf43c7cecc63e7f74d568
 92a0e46d71aa833ac83ab35b5d05d05731a3ffef45eb2dc76317c0459c3202cb
 92a0ff90287175f30aa4e1836fd0ba50622df42c098e0e62e6a0cca7a1695057
@@ -40310,7 +40142,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 95061805157fafa10b3587bb9a2aae6e149e5ac7c7829f648ad8a988d78efe59
 9506ad006b7e16a7369ebfef676132054547788714f1cfad2b7ebe7c0e6de7bf
 9508e6aa7034739d398178dbfe5ca5e614a61a6febeb0fb592c55a6777d258db
-950ADBAF66AB214DE837E6F1C00921C501746616A882EA8C42F1BAD5F9B6EFF4
+950adbaf66ab214de837e6f1c00921c501746616a882ea8c42f1bad5f9b6eff4
 950a5e44bf3ce87c010f01c49f0907ab33d4c1708715584d253ce4c881970861
 950a61c744e9643b0f64813d32d9c5a17336fb847632d281dd7ffdc8b4d9e853
 950ae1b85bad802ad87e67a11e4ddcc931edc1ddfa98070d8ec8c50a41503b13
@@ -40791,7 +40623,7 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 97170c57f9e0455a647d07228097966cb5b127185d8b181cdd53c833b27c4142
 971964a7412906662d012abf1316d0c9fcdbcfa327d619d39039b483273cace2
 9719af69674f28958a71bcb0ac15c42f2b512eec759d70b0a6cc70811dcd4efb
-971F0CED6C42DD2B6E3EA3E6C54D0081CF9B06E79A38C2EDE3A2C5228C27A6DC
+971f0ced6c42dd2b6e3ea3e6c54d0081cf9b06e79a38c2ede3a2c5228c27a6dc
 971a53dd3d17c44c1f4b21e33c0c161aed411ebb8c4d7f5a47c3cc68849340a5
 971b380874ca6996edcd60e18331170344aecef479efd254bf6e1ccaa90d997b
 971ca31a18582eed3b1ddfe11533d698a9d3a2b5027a591cde01f7cfaa2d7cc9
@@ -42972,35 +42804,35 @@ ffd698d6e36dfb0b82e578e553a01c385784a8641a2b8dc5a0d651f43c2c7c8f
 9ffef12b7a1aa5844659994c2c3a83c9ab432e03f965ec8a19638516ed7e15e3
 9ffeff5b87ce795e6e6ce828a2d9535a78ebc14565fc7f7973fc97f9dee3d9d1
 9fffbeaaa022eae540370cfa6dfa577006c2fb07f4eb189e2c630c8d1d4565ab
-A0C4488B50FDD493A8652F2B5A89B7AFAF0F7EA09021719D257AEEB0ED53E1E2
-A53B7CC73481DC89A9876638490CE86C3ECE09D9F6454B037831AAD1326C5F07
-A841C8179AC48BDC2EBF1E646D4F552D9CD02FC79207FDC2FC783889049F32BC
-A87B96AE9A31EC92E29A48A522EF9554D02CE74DB7CB6CD4B133FFF07C5B258E
-A8FFAB0B134E177655DD255F9B05296BB5CA7C40C5C1A2157DB81FC68B350FFD
-B53E27C79EED8531B1E05827ACE2362603FB9F77F53CEE2E34940D570217CBF7
-B738c03fef5e3d26419e4aab1818a0a7ad206c67fb3eeedcdfb3ef1ee07eb620
-B7A495F517B9BF23F529552B145121F922AB4915E24B663AE68B3007DAEA3804
-BA863CF1C1E915098F347382008510117CDBCB5CCC5E05EBD8A943D4128DFF2B
-C0786C60E92BE76CB9F9B3DA5F53D5E8B999B2C86A73E94D793070F2B96F852E
-C37C109171F32456BBE57B8676CC533091E387E6BA733FBAA01175C43CFB6EBD
-C3EC60B8052E31DB149C35080AFEA5B57B1E8A034386555D12035EB5EDEFDD68
-C40A8006A7B1F10B1B42FDD8D6D0F434BE503FB3400FB948AC9AB8DDFA5B78A0
-C6FBD6896D162A12D9C900056781EB82F44649945808B7B009646B5397BCF6BF
-C7B01242D2E15C3DA0F45B8ADEC4E6913E534849CDE16A2A6C480045E03FBEE4
-C832462C15C8041191F190F7A88D25089D57F78E97161C3003D68D0CC2C4BAA3
-C881253DAFCF1322A771139B1A429EC1E78C507CA81A218A20DC1A4B25ABBFE7
-CD3584D61C2724F927553770924149BB51811742A461146B15B34A26C92CAD43
-CDC1823F8B7B595960CCA2E4DADB1B47C0FF20F1C0563FAF9DE4F9AFCFD6A419
-D25263FC9F895ED6FBC5F07AD009B87B2FE03D691C44E220CE37CE7042FFA9D9
-D724728344FCF3812A0664A80270F7B4980B82342449A8C5A2FA510E10600443
-D887F20EC383D7CE3A5727856BF7FA68CEB972108B6D0A5DD9924707E820DC24
-DF2BAE59C9783763C238C31EE9FADECC705173A9975151AB49504FFD435BA4CD
-E5B90D66CDC59BC4C4DE609D35559DE4D0202C32BCB54E185096DC9B9098701A
-EBE231C90FAD02590FC56D5840ACC63B90312B0E2FEE7DA3C7606027ED92600E
-F1B40E6E5A7CBC22F7A0BD34607B13E7E3493B8AAD7431C47F1366F0256E23EB
-F6194121E1540C3553273709127DFA1DAAB96B0ACFAB6E92548BFB4059913C69
-F8770351861C949E2D528B2DB8FFB0331B0F54F82CC321DBF3EA6C59A6D6BA31
-FB42D71AD10C51030792594574A558FB387B2FF4AF4A87F19CD9ED5EA75F093F
+a0c4488b50fdd493a8652f2b5a89b7afaf0f7ea09021719d257aeeb0ed53e1e2
+a53b7cc73481dc89a9876638490ce86c3ece09d9f6454b037831aad1326c5f07
+a841c8179ac48bdc2ebf1e646d4f552d9cd02fc79207fdc2fc783889049f32bc
+a87b96ae9a31ec92e29a48a522ef9554d02ce74db7cb6cd4b133fff07c5b258e
+a8ffab0b134e177655dd255f9b05296bb5ca7c40c5c1a2157db81fc68b350ffd
+b53e27c79eed8531b1e05827ace2362603fb9f77f53cee2e34940d570217cbf7
+b738c03fef5e3d26419e4aab1818a0a7ad206c67fb3eeedcdfb3ef1ee07eb620
+b7a495f517b9bf23f529552b145121f922ab4915e24b663ae68b3007daea3804
+ba863cf1c1e915098f347382008510117cdbcb5ccc5e05ebd8a943d4128dff2b
+c0786c60e92be76cb9f9b3da5f53d5e8b999b2c86a73e94d793070f2b96f852e
+c37c109171f32456bbe57b8676cc533091e387e6ba733fbaa01175c43cfb6ebd
+c3ec60b8052e31db149c35080afea5b57b1e8a034386555d12035eb5edefdd68
+c40a8006a7b1f10b1b42fdd8d6d0f434be503fb3400fb948ac9ab8ddfa5b78a0
+c6fbd6896d162a12d9c900056781eb82f44649945808b7b009646b5397bcf6bf
+c7b01242d2e15c3da0f45b8adec4e6913e534849cde16a2a6c480045e03fbee4
+c832462c15c8041191f190f7a88d25089d57f78e97161c3003d68d0cc2c4baa3
+c881253dafcf1322a771139b1a429ec1e78c507ca81a218a20dc1a4b25abbfe7
+cd3584d61c2724f927553770924149bb51811742a461146b15b34a26c92cad43
+cdc1823f8b7b595960cca2e4dadb1b47c0ff20f1c0563faf9de4f9afcfd6a419
+d25263fc9f895ed6fbc5f07ad009b87b2fe03d691c44e220ce37ce7042ffa9d9
+d724728344fcf3812a0664a80270f7b4980b82342449a8c5a2fa510e10600443
+d887f20ec383d7ce3a5727856bf7fa68ceb972108b6d0a5dd9924707e820dc24
+df2bae59c9783763c238c31ee9fadecc705173a9975151ab49504ffd435ba4cd
+e5b90d66cdc59bc4c4de609d35559de4d0202c32bcb54e185096dc9b9098701a
+ebe231c90fad02590fc56d5840acc63b90312b0e2fee7da3c7606027ed92600e
+f1b40e6e5a7cbc22f7a0bd34607b13e7e3493b8aad7431c47f1366f0256e23eb
+f6194121e1540c3553273709127dfa1daab96b0acfab6e92548bfb4059913c69
+f8770351861c949e2d528b2db8ffb0331b0f54f82cc321dbf3ea6c59a6d6ba31
+fb42d71ad10c51030792594574a558fb387b2ff4af4a87f19cd9ed5ea75f093f
 a0060ba5627a9bf9151991125ff82d391727d458354965db33943ac9721ccb11
 a0062771212c7925be7346306be58c4425efa9d11d4f3919d9271768033a0e11
 a006492687681003d32393ccdd5b050340342672a29698d3cc399e4e2471bcf5
