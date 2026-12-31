@@ -17,8 +17,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 FILES = {"ip": "Bad_IP_Address.txt", "domain": "FQDN_list.txt", "md5": "MD5_list.txt",
-         "sha1": "SHA1_list.txt", "sha256": "SHA256_list.txt", "url": "URL_list.txt",
-         "email": "Email_list.txt"}
+         "sha1": "SHA1_list.txt", "sha256": "SHA256_list.txt"}
+# Firewalls are linked to these five files by URL, so values without a list of their own go to FQDN_list.txt
+LIST_OF = {"url": "domain", "email": "domain"}
 HEADER_LINES = 11
 # Assumed FortiGate external-feed entry limit; warn early
 FEED_LIMIT = 131072
@@ -173,11 +174,10 @@ def add(text, comments, save):
     values, notes = parse(text)
     data = {k: read(k) for k in FILES}
     known = {k: {line.strip() for line in body if is_value(line)} for k, (_, body) in data.items()}
-    # Older URLs live in the domain list
-    known["url"] |= {v for v in known["domain"] if "/" in v}
     new, dup, bad = defaultdict(list), set(), dict.fromkeys(notes, "skipped")
 
     def put(kind, value):
+        kind = LIST_OF.get(kind, kind)
         if value in known[kind]:
             if value not in new[kind]:
                 dup.add(value)
@@ -233,6 +233,7 @@ def tidy(save):
             actual, value, problem = classify(raw, allow)
             if kind == "domain" and "/" in raw and actual in ("url", "domain", "ip"):
                 actual, value, problem = kind, raw, None
+            actual = LIST_OF.get(actual, actual)
             if actual is None or problem:
                 log.append(f"{FILES[kind]}: dropped {raw[:120]!r} - {problem}")
             elif actual != kind:

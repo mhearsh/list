@@ -18,6 +18,7 @@ python3 .github/scripts/iocs.py add <input-file> --source "Event 123: Name" --tl
 - Remove links to the report itself (Telegram, blogs) from free text; they are sources, not IOCs.
 - Read the preview before `--write`: check that nothing legitimate is added and that rejected values make sense.
 - **TLP:AMBER / RED: stop and ask.** This repository is public. Use `--allow-restricted` only after the user explicitly approves that event.
+- **Never add, rename, move or delete list files.** Firewalls are linked to the five existing files by URL. A value that fits no category goes to `FQDN_list.txt` as is.
 - Do not add address ranges (CIDR); list single addresses.
 - Always tell the user what was added, what was a duplicate and what was rejected, with the reason.
 - New legitimate or shared services go in `.github/allowlist-domains.txt`.
@@ -26,9 +27,9 @@ python3 .github/scripts/iocs.py add <input-file> --source "Event 123: Name" --tl
 |---|---|
 | IP | `Bad_IP_Address.txt`: public single addresses, no port |
 | Domain | `FQDN_list.txt`: lowercase, no protocol, path or port |
-| URL | `URL_list.txt`, and its host is also blocked unless the host is a shared service |
+| URL | `FQDN_list.txt` as is; its host is also added unless it is a shared service |
 | Hash | `MD5_list.txt` / `SHA1_list.txt` / `SHA256_list.txt`: lowercase |
-| Email | `Email_list.txt` |
+| Email | `FQDN_list.txt` as is |
 
 The merge to main runs `iocs.py tidy`, which removes duplicates and invalid values that slipped in.
 
@@ -53,8 +54,6 @@ After adding IOCs, display:
 | SHA256 | SHA256_list.txt | X |
 | MD5 | MD5_list.txt | X |
 | SHA1 | SHA1_list.txt | X |
-| URLs | URL_list.txt | X |
-| Emails | Email_list.txt | X |
 | **סה"כ** | | **X** |
 
 **מקור:** <source name>

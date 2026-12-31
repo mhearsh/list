@@ -10,17 +10,6 @@
 ###############################################################################
 
 
-# URLs copied from FQDN_list.txt
-# 2026-12-31
-
-instance-e2wzjj-relay.screenconnect.com
-soultionscoperateorganizations.cspc-cr.com
-google.morelessty.com
-jmlh.morelessty.com
-linked-log.com
-1591030657-atari-embeds.googleusercontent.com
-israel-gov-2026.vercel.app
-
 # Event 43083: The Gentlemen DcRat Cluster IOCs
 # tlp:clear - Threat Level: High - 2026-12-28
 
@@ -52,6 +41,7 @@ ukrineis.great-site.net
 # 2026-12-27
 
 israel-gov-production.up.railway.app
+https://israel-gov-production.up.railway.app/
 
 # Event 43069: Google Cloud Credentials Harvesting
 # tlp:amber - Threat Level: High
@@ -81,6 +71,7 @@ adrianmonks.com
 
 adsasfdhhasasa.pro
 antitrojislel.com
+https://antitrojislel.com/app-download
 
 # Event 43055: Israel Police Impersonation
 # tlp:clear - Threat Level: High
@@ -123,6 +114,7 @@ gitlab.bitfit.io
 # 2026-12-24
 
 israel-file-production.up.railway.app
+megakore@gmail.com
 
 # Event 43064: Kimsuky AnyDesk Campaign IOC's
 # tlp:clear - Threat Level: High
@@ -171,6 +163,7 @@ https://www.dropbox.com/scl/fi/yr21f2wlppfbxf4tvb59k/.zip?rlkey=p2dxe0c4eeahon6s
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
+https://misimi-govl.com/Forms
 misimi-govl.com
 
 # Phishing Campaign 13/12/2026
@@ -203,9 +196,15 @@ http://102.220.160.82/Nxploited.php
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
+http://134.255.225.217/0NU32HX00q/ldx2
+http://134.255.225.217:8082/get/9BA1ySBQj8/sb.bat
+http://134.255.225.217:8082/get/IQUdpHFmpA/tesst.json
+http://134.255.225.217:8082/get/IQUdpHmpA/tesst.json
+http://134.255.225.217:8082/get/uicaNWXeUJ/netsrv.exe
 http://180.71.194.241:5999/s
 http://212.83.162.37/band.png
 http://38.242.137.130:7000/get/J4I2BWp1pD/netsrv.exe
+https://134.255.225.217/0NU32HX00q/ldx2
 https://raw.githubusercontent.com/ziqing2022/komari-agent/refs/heads/main/install.sh
 https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206b/profile/20261294730111.aspx
 
@@ -215,11 +214,13 @@ https://un.info.np/users/app_protected_files/af8edbbd-f352-4266-b02d-8c58c5c2206
 
 http://149.104.111.71/nw.exe
 http://149.104.111.71/x
+http://38.33.137.165:30858/Wmdrb
 
 # NemesIIS (CVE-2026-142748) Exploitation IOCs
 # tlp:amber - Threat Level: High
 # 2026-12-10
 
+http://132.243.175.158:8008/FinalNimAgent.exe
 https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1
 
 # NemesIIS Exploitation Campaign IOCs
@@ -346,6 +347,8 @@ startmypasskey.com
 # 2026-12-02
 
 gta6cloud.nexus
+https://nimbuskeep.com
+https://velmontriq.net
 nimbuskeep.com
 velmontriq.net
 
@@ -392,6 +395,7 @@ https://github.com/bvgarciajocelynxccZ
 ecres335.servconfig.com
 http://spoo.me/qfJBybp
 https://ded5153.inmotionhosting.com/~n795387/buyme121.html
+https://ecres335.servconfig.com/~n7950312/sabord/admina5
 
 # Phishing Campaign #3 06/12/2026
 # tlp:amber - Threat Level: High
@@ -635,6 +639,8 @@ https://jdsw.alico.shop/Bin/ScreenConnect.ClientSetup.msi?e=Access&y=Guest
 # tlp:clear - Threat Level: High
 # 2026-11-23
 
+https://tuasesoriadigital.es/default.dat
+http://tuasesoriadigital.es/default.dat
 https://hasansunnah.xyz/composer.dat
 http://hasansunnah.xyz/composer.dat
 https://voedseltuinijplein.nl/composer.dat
@@ -644,8 +650,18 @@ http://167.233.30.202/files/swfe60.exe
 http://167.233.30.202/files/9je7p2.exe
 http://167.233.30.202/files/xgc6jp.exe
 http://167.233.30.202/files/wjpr1q.exe
+https://kupunasvolpiano.com/g/static/s/cinzel/v23/Taskforce.exe
+http://91.92.47.8/quis.exe
+https://91.92.47.8/quis.exe
+https://hindustanagency.com/666.exe
+https://muaklekcoop.com/js/quis.exe
+https://thepullmanfolkestone.com/ppisondeers.exe
+https://peniclean.com/nvd_driver_dll.exe
+https://microlsireqjn.com/nvd_driver_dll.exe
 https://peowlakjew.com/clean_driver_dll.exe
 http://64.89.161.122/SW.exe
+https://cim-kolea.com/3.exe
+https://wantsellonline.com/1.exe
 
 # Optimizely JavaScript Injection (from Excel file)
 # tlp:clear - Threat Level: High
@@ -787,9 +803,17 @@ rashut-misim-app.com
 # 2026-11-16
 
 ctcafinancial.com
+https://ctcafinancial.com/share/-Dqg5xC27V8
 https://web-relay-b6ec.vault-link-7bc2.workers.dev/share/ffU8Qewo3qo
 https://web-relay-b6ec.vault-link-7bc2.workers.dev/share/BoBTRGq1Wqg
 https://s3.eu-west-2.amazonaws.com/scan-293992.receipt-inv/document2939923securepassverify.pdf
+
+# ClickFix Campaign
+# tlp:amber - Threat Level: High
+# 2026-11-16
+
+http://45.94.47.126/yrjrs/tctc.bba
+http://45.94.47.126/update/t/t.001
 
 # BITTER PapRAT Campaign
 # tlp:clear - Threat Level: High
@@ -828,6 +852,7 @@ http://990match.com/ccp8/
 # 2026-11-15
 
 https://www.dropbox.com/scl/fi/dh4u4f12ur9vq9qrlsmcw/Installer.msi?rlkey=daqumvb1upi2coc24qlesroqx&st=w65h9iff&dl=1
+https://instance-e2wzjj-relay.screenconnect.com
 
 # NIK C2
 # tlp:clear - Threat Level: High
@@ -1229,6 +1254,7 @@ somelitersofblood.pw
 # tlp:amber - Threat Level: High
 # 2026-10-28
 
+https://soultionscoperateorganizations.cspc-cr.com/
 helpdesksolutionsicsoftheorganizationssdigitalmedialtdcapit.cspc-cr.com
 http://app.maskanparand.com/scmms/cmms/#?jt=c2hlcnJ5QGd1ZXRhY3JhbmVzLmNvLmls
 
@@ -1236,6 +1262,9 @@ http://app.maskanparand.com/scmms/cmms/#?jt=c2hlcnJ5QGd1ZXRhY3JhbmVzLmNvLmls
 # tlp:clear - Threat Level: High
 # 2026-10-25
 
+http://nodejsupdates.com/ticket_line/afa.php
+http://cloudwindowapps.com/enclose-pdf
+http://nodejsupdates.com/ticket_line/certificate.php
 cloudwindowapps.com
 nodejsupdates.com
 
@@ -1244,6 +1273,7 @@ nodejsupdates.com
 # 2026-10-26
 
 server356.web-hosting.com
+bbl@anmarinee.it.com
 
 # Phishing Campaign | 26/10/26
 # tlp:amber - Threat Level: High
@@ -1324,11 +1354,22 @@ astravioncapital.site
 lifeinmotionnow.site
 g-prx.itugegape524.workers.dev
 https://gcc-sg.cloud/owa/auth/logon.aspx?replaceCurrent=1&url=/owa/&reason=0
+https://mfakuwait.org/owa/auth/logon.aspx?replaceCurrent=1&url=/owa/&reason=0
+http://mfakuwait.online/owa/auth/logon.aspx?replaceCurrent=1
+https://mfakuwait.website/owa/auth/logon.aspx?replaceCurrent=1&url=/owa/&reason=0
+https://cdndrive.online/drive/file/d/1JpH3ySmJpvX6TyGnF7C-S8qYiaoxyC5O/view
+https://drive-g.cloud/drive/file/d/15EMLDq9hpNXyZdu7RIZokPWLSdDC0y_0/view
 https://krgcloud.online/drive/file/d/1JpH3ySmJpvX6TyGnF7C-S8qYiaoxyC5O/view?ref=3yh3q5
 https://moelcloud.online/drive/file/d/1JpH3ySmJpvX6TyGnF7C-S8qYiaoxyC5O/view?ref=3yh3q5
+https://stark-meet.com/wp-content/uploads/2025/08/StarkMeet.zip
+https://starkmeet.com/download
 https://api.github.com/repos/PeakyBlindersTeam/myLic
 https://api.github.com/repos/PeakyBlindersTeam/myLic/contents/cd8c5ffad5278fa0/cd8c5ffad5278fa0Lic.txt
 https://api.github.com/repos/PeakyBlindersTeam/myLic/contents/cd8c5ffad5278fa0/cd8c5ffad5278fa0Inf.txt
+https://g-prx.itugegape524.workers.dev/rate_limit
+https://g-prx.itugegape524.workers.dev/repos/PeakyBlindersTeam/myLic/contents/cd8c5ffad5278fa0/cd8c5ffad5278fa0Lic.txt
+https://g-prx.itugegape524.workers.dev/repos/PeakyBlindersTeam/myLic/contents/cd8c5ffad5278fa0/cd8c5ffad5278fa0Inf.txt
+https://g-prx.itugegape524.workers.dev/search/issues?q=20260825+repo:Microsoft/vscode+type:issue
 http://194.62.249.114/8001
 https://api.github.com/repos/PeakyBlindersTeam/myCode
 
@@ -1360,6 +1401,10 @@ http://103.140.154.152:8080/rgmsr.txt
 # 2026-10-21
 
 aomei.storage-data.com
+https://promotion.storage-data.com/config/component.zip
+https://promotion.storage-data.com/config/en.zip
+https://promotion.storage-data.com/config/whitelist.ini
+https://promotion.storage-data.com/download/abpopup/upgrade-now.zip
 https://storage.googleapis.com/aomeiupdate/component.zip
 https://storage.googleapis.com/aomeiupdate/upgrade-now.zip
 promotion.storage-data.com
@@ -2363,6 +2408,8 @@ zuluspinss.com
 # 2026-10-20
 
 centerhoti.com
+https://google.morelessty.com
+https://jmlh.morelessty.com/
 natrlyi.com
 
 # Phishing Campaign 20/10/2026
@@ -2386,6 +2433,7 @@ gp098ujm.scienceontheweb.net
 gtib96.onlinewebshop.net
 h4s7hlkpo.getenjoyment.net
 hcdse34r.onlinewebshop.net
+https://secure-sitest.rf.gd/%EC%97%B0%EB%8C%80%EB%B3%B4%EC%A6%9D%EA%B3%84%EC%95%BD%EC%84%9C%20%EA%B2%80%ED%86%A02%EC%B0%A8.pdf
 jkio954rt.medianewsonline.com
 jklo8yghj.scienceontheweb.net
 ki876tgvb.mypressonline.com
@@ -19620,6 +19668,7 @@ burritodelight.com
 burro.in
 bursaelektriktamir.com
 bursaforum.net
+bursar@eccleston.lancs.sch.uk
 burson-marsteller.co.uk
 burtonsoss.com
 burunagangababagmakeodionweginoyekelegid.duckdns.org
@@ -46316,10 +46365,33 @@ htnurdu.com
 htro.site-shartbandi-khareji.com
 htrumpcoin.lat
 httcybersecurity.com
+http://167.148.195.53:8888/socktz_v9.exe
+http://179.43.177.220:8080/a.dat
+http://179.43.177.220:8080/a.exe
+http://179.43.177.220:8080/nm.ps1
+http://23.27.143.20:9000/main.py
+http://31.56.197.72:9090/lula
+http://62.133.62.80:80/xd7h/x
+http://62.60.226.185/t0907.exe
+http://64.94.85.67:443/update_c08937.pl
+http://64.94.85.67:443/update_result_3567cs.tgz
+http://afiliatealassg.com/krauseandkinsman/sharep-redirect.html
+http://api.recapcha.fun/auth/we?token=undefined
+http://api.recapcha.fun/auth/ws?token=undefined
 http://credeb.gov.gn/r.zip
+http://dukanmart.pk/youngjudaea/sharep-redirect.html
 http://gcm.setelagoas.mg.gov.br/files/notepadd.exe
 http://gcm.setelagoas.mg.gov.br/files/tes.exe
 http://gcm.setelagoas.mg.gov.br/files/ti.zip
+http://hotelrekic.ba/iwjustice/sharep-redirect.html
+http://ibuild-corp.com/klimchakstopwatchurgentcare/sharep-redirect.html
+http://larozada.com/AAQkAGFmODUyZDBjLWVlOGYtNDIzMC1hZGZlLTQ5MTMzN2JkNmFjYwAQAMJ7EEF6r91Ovo/secureAAMkAGZjYjgyMDY0LTA2MzktNGI0Yy1hNDg0LTYxNzk5MDE2N2U0YwAuAAAAAADwtzSi/
+http://larozada.com/wp-documents/40-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/Y1MTNmLTY0NWAY0LTA2MzktNGI0Yy1hNDg0LTYxNzk5MDE2N2U0YwAuAAAAAADwtzSi
+http://larozada.com/wp-includes/68c7a54f-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34
+http://larozada.com/wp-includes/68c7a54f-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/68c71dee-ec24-8330-9a5a-2ad023958c28-68c79f7c-d35c-832e-8168-0e08bac53728b2e0-832b-a6ad-24c083030473
+http://larozada.com/wp-includes/7a54f7a5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/secureAAMkAGU5NTY1MTNmLTY0NWAY0LTA2MzktNGI0Yy1hNDg0LTYxNzk5MDE2N2U0YwAuAAAAAADwtzSi
+http://linked-log.com
+http://sekirolegion.duckdns.org/api/endpoint.php
 http://suporte.ourinhos.sp.gov.br/files/a.exe
 http://suporte.ourinhos.sp.gov.br/files/s.zip
 http://suporte.ourinhos.sp.gov.br:443/files/s.exe
@@ -46332,15 +46404,47 @@ http://webhook.site/c29905ab-e5fa-446c-8958-4eab15d8fb80/mailopened.jpg
 http://webhook.site/c2e1be16-401b-4f60-8a0f-276b30417fda/docopened.jpg
 http://webhook.site/d63049e3-1cbe-474b-9005-237517af53a7/docopened.jpg
 http://webhook.site/d63049e3-1cbe-474b-9005-237517af53a7/mailopened.jpg
+http://yumateamwears.com/wearslvmarkspencers/sharep-redirect.html
 https--krab3--cc.ru
 https-kra36----cc.ru
 https://0h-01snkqn9.s3.us-west-2.amazonaws.com/1n1edx.html#bGlub3loQGpiYW5rLmNvLmls
+https://1591030657-atari-embeds.googleusercontent.com/
 https://8y3mj1u8c2.execute-api.us-east-1.amazonaws.com/default/nshgjwdi2
+https://afiliatealassg.com/krauseandkinsman/sharep-redirect.html
+https://amelson.com/saxwerkmarklewis/sharep-redirect.html
+https://api.noderpc.xyz/rpc-polygon-pos/public
+https://api.recapcha.fun/auth/v1?token=306
+https://api.recapcha.fun/auth/v2?token=306
+https://api.recapcha.fun/auth/v3?token=306
+https://api.zan.top/polygon-amoy
+https://app.powerbi.com/view?r=eyJrIjoiOWFmOWMyY2QtZjA4MC00ODM0LTg3MjYtYjNlNTkxMDA1MGY0IiwidCI6ImU5ZDMxMGU3LTc1Y2QtNDgyNC1iYTg5LTc4YTExZTBiMjUzNiJ9
+https://app.powerbi.com/view?r=eyJrIjoiZDYxZGU0MzUtZTkwOC00NzYwLTk1ODktOGE4MDlkMmU1MDI0IiwidCI6IjUwNTU4YWEzLTFiMGEtNDI4Zi1hY2QxLTI5ZTI5NDY2ODhjNSJ9
+https://aridosrucapillan.cl/sealcoengmarkl/sharep-redirect.html
 https://arusupport-region1-webhook.online/statics/cache/v11/abicfjej
+https://baigetrc.s3.us-east-2.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://bieagtdk.s3.us-east-2.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://binnexcapital.mx/makkahparkclinics/sharep-redirect.html
+https://btegiacmq.s3.us-east-2.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://cardialtreinamentos.com.br/Wealthiest/sharep-redirect.html
+https://cdnjsdelivr.beer/
+https://chrono24.mk/oakwoodterraceoakwoodterrace/sharep-redirect.html
+https://clinicabless.com.br/blessedcapllas/sharep-redirect.html
+https://cloudvitasoyaustraliaproductsptyltd.onepoagiint.vu/$
+https://cludepagetest.pages.dev/
 https://cmgovernadorluizrocha.ma.gov.br/Comprovantepdf.exe
 https://conseg.ssp.go.gov.br/COAF-POLICIAFEDERAL.exe
 https://conseg.ssp.go.gov.br/ComprovanteBBpix.exe
+https://creative-grid.com/ameircandosrs/sharep-redirect.html
 https://diagnose.hashicorp-terraform.io/plugins/grpc/v6/schema/metrics/333afe63-c5a2-43f0-b046-7cbaa7797e8a
+https://doblealtura.com.pe/petrymobil/sharep-redirect.html
+https://dukanmart.pk/youngjudaea/sharep-redirect.html
+https://ea-bnitkmg.s3.us-east-2.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://eduardoyokoyama.adv.br/primolegalmarquistech/sharep-redirect.html
+https://endpoints.omniatech.io/v1/polygon-zkevm/testnet/public
+https://eobtdk.s3.us-east-2.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://faiscacultural.org.br/globallogisctis/sharep-redirect.html
+https://galaxyarena.ro/biosolinclewis/sharep-redirect.html
+https://gateway.tenderly.co/public/polygon-mumbai
 https://github.com/GreenBeret0
 https://github.com/Mash3Do/
 https://github.com/browserthemes/resourcepack
@@ -46348,22 +46452,85 @@ https://github.com/lencod/
 https://github.com/mirror-js/mirror-js
 https://github.com/of0556700-netizen/-1/raw/refs/heads/main/uplod-POLICE249.exe
 https://github.com/peakyblinders-tm
+https://gliste.ba/infradelprojects/sharep-redirect.html
 https://herpisrael.es/israel/isrelherp.msi
+https://hhlifestyle.com.pk/lousimonettiwashlaw/sharep-redirect.html
 https://hje21h60p8.hwmqlobal.com/l/YxMOQn-ILUA
+https://hotelrekic.ba/iwjustice/sharep-redirect.html
+https://ibuild-corp.com/klimchakstopwatchurgentcare/sharep-redirect.html
+https://ieabgtsk.s3.us-east-1.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://invast.com.pe/daralabbarthailife/sharep-redirect.html
+https://israel-gov-2026.vercel.app/
 https://jmcov.gov.py/cxv.exe
+https://kalpcorp.in/quintonarchitecttalone/sharep-redirect.html
+https://kilodz.s3.us-east-2.amazonaws.com/ScreenConnect.ClientSetup.msi
+https://larozada.com/cdn-cgi/challenge-platform/h/b/scripts/jsd/d251aa49a8a3/main.js
+https://larozada.com/myGovUMxYlNgBGAAAAAABdgIN1/australian-mygov-RD1589QkADg2YTBlZjQzLWU5OTMtNGI2NC04MW/log.html
+https://larozada.com/voicemail-qJnN5DoMZhnrbrEkXP1nSM3tnqwychCH3TqRp4VippHstF7h/69828329-3054-832b-b69f-d28a5ec9987469828329-3054-832b-b69f-d28a5ec9987469828329-3054-832b-b69f-d28a5ec99874
+https://larozada.com/voicemail-qJnN5DoMZhnrbrEkXP1nSM3tnqwychCH3TqRp4VippHstF7h/69828329-3054-832b-b69f-d28a5ec9987469828329-3054-832b-b69f-d28a5ec9987469828329-3054-832b-b69f-d28a5ec99874/voicemail.html
+https://larozada.com/wp-agreements
+https://larozada.com/wp-agreements/8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/
+https://larozada.com/wp-agreements/agree7a54f-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d348330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34
+https://larozada.com/wp-documents/40-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/Y1MTNmLTY0NWAY0LTA2MzktNGI0Yy1hNDg0LTYxNzk5MDE2N2U0YwAuAAAAAADwtzSi/logo.png
+https://larozada.com/wp-documents/54f-5440-8330-85ab-367a67388dbd-68c79f65-39b0-832f-a16b-eb10e43d7d34/docusign-contractagreement2026finaldraft
+https://larozada.com/wp-includes/AMkAGU5NTY1MTNmLTY0NWA/secureAAMkAGZjYjgyMDY0LTA2MzktNGI0Yy1hNDg0LTYxNzk5MDE2N2U0YwAuAAAAAADwtzSi/
+https://larozada.com/wp-includes/AMkAGU5NTY1MTNmLTY0NWA/secureAAMkAGZjYjgyMDY0LTA2MzktNGI0Yy1hNDg0LTYxNzk5MDE2N2U0YwAuAAAAAADwtzSi/?1dcc7hAEF0yqnwNCjODmPgY9L7wMASx5XXZFtnthBqls
+https://lavanderia24-7.cl/nestureindiaavidan/sharep-redirect.html
+https://main-node-eight.vercel.app/task/parser/windows?token=912
+https://mapholoba.co.za/zofingentreuhand/sharep-redirect.html
+https://minacu.go.gov.br/ComprovantePDF.exe
+https://moveline-solutions.de/carlyoncicamarkliws/sharep-redirect.html
+https://mycludepagetest.pages.dev/
+https://nwcadvocates.com/bhhhhhhgggf/sharep-redirect.html
+https://odvjetnik-kocijancic.hr/globalchannels/sharep-redirect.html
+https://paicacampinas.org/au10tixweibeldruck/sharep-redirect.html
 https://pastebin.com/raw/3yptBDhL
 https://payment-pdfdocusignform.document360.io/shared/bab41835-d025-4c3f-a999-b2cfb6cf9965
+https://polygon-amoy.gateway.tenderly.co/
+https://polygon-amoy.therpc.io/
+https://polygon-mainnet.g.alchemy.com/v2/demo
+https://polygon-mumbai-bor-rpc.publicnode.com/
+https://polygon-mumbai.g.alchemy.com/v2/demo
+https://polygon-mumbai.gateway.tenderly.co/
+https://polygon-zkevm-mainnet.public.blastapi.io/
+https://polygon-zkevm.drpc.org/
+https://polygon.rpc.hypersync.xyz/
+https://polygontestapi.terminet.io/rpc
+https://prjtmna.s3.us-east-1.amazonaws.com/ScreenConnect.ClientSetup.msi
 https://procon.go.gov.br/ComprovantePDF.exe
+https://pub-39190877e0004c3a84a95c22db10d23b.r2.dev/Secure_Document_Viewer.msi
+https://pub-b42d42acf73b4e5887636c7e58ea9500.r2.dev/msi/1907797257/20260621_150522_cb1eadfc.msi
+https://pub-b42d42acf73b4e5887636c7e58ea9500.r2.dev/msi/1907797257/20260626_181121_3cf54548.msi
+https://pub-b42d42acf73b4e5887636c7e58ea9500.r2.dev/msi/6707110503/20260708_184219_e1bdbdc9.msi
+https://pub-b42d42acf73b4e5887636c7e58ea9500.r2.dev/msi/8405320297/20260630_154034_69eb5426.msi
+https://pub-d7ab35315be7454889d8f97c69fc2074.r2.dev/SSA_STATEMENT_EN_US.zip
+https://public.stackup.sh/api/v1/node/polygon-mainnet
+https://public.stackup.sh/api/v1/node/polygon-mumbai
 https://raw.githubusercontent.com/bluearuhost/hospitalrun-frontend/refs/heads/main/public/fonts/version1/
+https://rl.xnhckn.net/mbarzilay/sharep-redirect.html
+https://rpc.polygon-zkevm.gateway.fm/
+https://rpc.polygonsupernet.public.arianee.net/
+https://rpc.poolz.finance/polygon
 https://servicos.salto.sp.gov.br/j.jar
+https://shaamstrade.com/synergificsoftware/sharep-redirect.html
+https://shell-node-7uxe.vercel.app/activator/windows?id=e
+https://shell-node-7uxe.vercel.app/activator/windows?id=s
+https://shell-node-7uxe.vercel.app/task/parser/windows?token=912
+https://shiwani-impex.com/1765geminilewis/sharep-redirect.html
 https://sit.baer.gob.ve/r.exe
 https://sites.google.com/view/record-evidence
 https://stage-fashion365.vercel.app/static/tinymce4.7.5/plugins/fonts/v1104/
+https://status-handler-sage.vercel.app/api/get-status?requestId=
+https://status-handler-sage.vercel.app/api/update-status?token=undefined
+https://status-handler.vercel.app/api/update-status
+https://stcdubai.com/googlemeet/
 https://steamcommunity.com/profiles/76561198622044578
+https://subdoamin.greendue.space/v2/endpoint/
 https://suporte.camaratunapolis.sc.gov.br/ti/1.exe
 https://suporte.camaratunapolis.sc.gov.br/ti/attvpn.zip
 https://supportaru.serveftp.com/statics/cache/v11/
 https://t.me/scii0n
+https://test6.bluerivers.site/var/v2/css/style/
 https://tisup.camaratunapolis.sc.gov.br/SoftEther.exe
 https://u15518976.ct.sendgrid.net/ls/click?upn=u001.jRrFV8aHiGXJRNBwRfn-2FmjBcKDQbGpZpjNn50TGKvJc-3DPWuB_z6VOBa6jhBhaEHnFGnNj-2B0BRDjmjvc9FpBehzTouJ9LLNgHtzOfeHGxlOGgCJFCJZJvYIiLWgMnJ9B33NDFU-2BSvVqzesWtDrOqX4IlmnkHbHqmegrTTxn1cumIBvHxMCu7628TaVtSVdr3B3DmlvtMOgX1Kqm-2FPLAKprMkm94BdJxRWbsd6gvvcrTLLBLXP5gTtWXtEyrx9w1ehDYCw6o9xQ5vkb0dUxOcawnlUoihpV898HPren9K1NJ-2B7ULBcCH1-2B8mB3PYQ-2FcHRhpfpxY4-2FkspHuwlHnyjpmRkF2jWhU-3D
 https://vspw60m1h1.hithiium.com/l/-YrAiRpNYFw
@@ -46390,6 +46557,10 @@ https://webhook.site/cf25f91c-0a20-4339-834f-02f73e8bc75e
 https://webhook.site/d993e113-a672-48aa-a382-64c5aaac56eb
 https://www.incofar.it/js/jquery/plugins/ajaxfileupload/mag.txt
 https://www.mrtb.gov.ng/apps/attvpn.vip
+https://xn--almassuartma-94b.com.tr/compassotakandla/sharep-redirect.html
+https://yumateamwears.com/wearslvmarkspencers/sharep-redirect.html
+https://zeymart.lk/hanmiglobalmena/sharep-redirect.html
+https://zmcdesign.ro/samsystemsisrela/sharep-redirect.html
 httpsfewapi.surf
 htu.edu.cv
 htubcpi.net
@@ -48325,6 +48496,7 @@ info.usdatacorporation.com
 info360v.github.io
 info4-vault.cesura-wate7y.in.net
 info4pdf.com
+info@shelegcrm.com
 infobaena-formacion.com
 infobhz.com.br
 infobirdrep.com
@@ -74536,6 +74708,7 @@ postil.me
 postil.store
 postil.xyz
 postler-wohnanlagen.de
+postmaster@cio75600.onecommerce.io
 postofficeltdc.com
 postponently.org.uk
 postprocesser.com
@@ -90321,6 +90494,8 @@ support.grovecityelectrician.com
 support.relexa.us
 support.whatsappsignup.com
 support1.mousemod.com
+support@estructurasignaciosalazar.cl
+support@onecommerce.io
 supportablish.com.de
 supportantiqui.net
 supportcreation.com
