@@ -281,7 +281,7 @@ def main():
         tidy(o.write)
     else:
         text = Path(o.input).read_text(encoding="utf-8-sig", errors="replace")
-        tlps = set(re.findall(r"tlp:\s*(amber|red)", text + " tlp:" + o.tlp.removeprefix("TLP:"), re.I))
+        tlps = set(re.findall(r"(?:tlp:\s*|,\"?)(amber|red)\b", text + " tlp:" + o.tlp.removeprefix("TLP:"), re.I))
         if tlps and o.write and not o.allow_restricted:
             sys.exit("Refused: TLP:AMBER/RED data and this repository is public. Ask the owner first.")
         details = " / ".join(x for x in (f"TLP:{o.tlp.upper()}" if o.tlp else "", f"Threat Level: {o.level}" if o.level else "") if x)
